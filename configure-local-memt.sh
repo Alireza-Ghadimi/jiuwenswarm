@@ -34,7 +34,8 @@ model_id = "MemTensor/MemT-1.0-Nano"
 
 try:
     with urlopen(base_url + "/health", timeout=15) as response:
-        health = json.load(response)
+        health_body = response.read()
+        health = json.loads(health_body) if health_body else {"status": "ok"}
     with urlopen(base_url + "/v1/models", timeout=15) as response:
         models = json.load(response)
 except (URLError, TimeoutError, ValueError) as exc:
