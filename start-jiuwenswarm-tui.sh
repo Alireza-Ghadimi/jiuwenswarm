@@ -23,15 +23,18 @@ if ! command -v node >/dev/null 2>&1; then
   echo "Node.js is required to run the terminal UI." >&2
   exit 1
 fi
-if [[ ! -f "$TUI_ENTRY" || ! -d "${TUI_DIR}/node_modules/@mariozechner/pi-tui" ]]; then
+deps_dir="${TUI_DIR}/node_modules/@mariozechner/pi-tui"
+if [[ ! -d "$deps_dir" || ! -f "$TUI_ENTRY" || -n "$(find "$TUI_DIR/src" -type f -newer "$TUI_ENTRY" -print -quit)" ]]; then
   if ! command -v npm >/dev/null 2>&1; then
-    echo "npm is required for the first terminal UI build." >&2
+    echo "npm is required to build the terminal UI." >&2
     exit 1
   fi
-  echo "Building the terminal UI (first run only)..."
+  echo "Building the terminal UI..."
   (
     cd "$TUI_DIR"
-    npm ci --no-audit --no-fund
+    if [[ ! -d "$deps_dir" ]]; then
+      npm ci --no-audit --no-fund
+    fi
     npm run build
   )
 fi

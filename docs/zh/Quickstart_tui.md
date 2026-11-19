@@ -194,6 +194,18 @@ JiuwenSwarm提供两种安装方式：`pip安装`或`源码安装`。
   可在多个终端重复运行 TUI，连接同一 Gateway 实现多窗口并行会话（详见 [TUI 使用指南 — 多窗口 TUI](TUI使用指南.md#多窗口-tui)）。
 ---
 
+## 在 GB10 上使用原生 MemT 对话记忆
+
+安装本地 GB10 环境和模型权重后，运行 `./run-memt-gb10-tui.sh --session my-chat`。
+底栏显示 **MemT: memory on**。输入文本，等待第一轮回复后出现 **MemT memory saved**。
+下次运行同一命令即可继续。每一轮都会创建新的原生模型会话，读取上一轮保存的记忆张量，只发送本轮文本。
+使用其他会话 ID 可获得独立记忆。
+
+输入 `/memt status` 查看当前会话及快照路径。默认目录为 `~/.cache/mem-jiuwen/state/`，也可使用
+`$MEMT_RUNTIME_DIR/state/`。MemT 保存已完成的文本对话轮次，生成或存储失败会在界面中提示。
+输入 `/memt off` 使用 JiuwenSwarm 智能体工具和附件，输入 `/memt on` 返回记忆对话。
+智能体模式以及集成前的对话拥有各自的历史记录。
+
 ## 返回导航
 
 - [返回文档首页](../README.md)

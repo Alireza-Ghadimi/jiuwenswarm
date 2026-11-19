@@ -27,6 +27,7 @@ import { createKeybindingsCommand } from "./builtins/keybindings.js";
 import { createInitCommand } from "./builtins/init.js";
 import { createModelCommand } from "./builtins/model.js";
 import { createMcpCommand } from "./builtins/mcp.js";
+import { createMemTCommand } from "./builtins/memt.js";
 import { createMemoryCommand } from "./builtins/memory.js";
 import { createPluginCommand } from "./builtins/plugin.js";
 import { createReloadPluginsCommand } from "./builtins/reload-plugins.js";
@@ -64,6 +65,7 @@ export interface BuiltinCommandsOptions {
    * The TUI enables this only when JIUWENSWARM_TUI_HARMONYOS_ENABLED=1.
    */
   harmonyosEnabled?: boolean;
+  memtEnabled?: boolean;
   /**
    * 是否激活 /switch 命令。
    * 仅一体机场景（launcher 注入 AGENTOS_TUI_SUPERVISED=1）时为 true，
@@ -134,6 +136,7 @@ export function createBuiltinCommands(options: BuiltinCommandsOptions = {}): Sla
     createSecurityReviewCommand(),
     // /switch 仅在一体机场景（托管模式）激活；否则不注册，命令完全不可见。
     ...(options.switchEnabled ? [createSwitchCommand()] : []),
+    ...(options.memtEnabled ? [createMemTCommand()] : []),
     createMemoryCommand(),
     createPluginCommand(),
     createReloadPluginsCommand(),

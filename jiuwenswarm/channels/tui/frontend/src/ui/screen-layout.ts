@@ -153,11 +153,13 @@ function buildStatusLines(
     const displayTitle = raw.length > 30 ? raw.slice(0, 30) + "..." : raw;
     left.push(displayTitle);
   }
-  left.push(`mode:${formatModeForDisplay(snapshot.mode)}`);
+  left.push(snapshot.memtEnabled
+    ? (snapshot.memtBusy ? "MemT: processing turn" : "MemT: memory on")
+    : `mode:${formatModeForDisplay(snapshot.mode)}`);
   if (snapshot.transcriptFoldMode !== "none") left.push(`fold:${snapshot.transcriptFoldMode}`);
   // agentos 模型：非空表示当前对话走的是手动添加的 AgentOS 模型，
   // 而非启动默认；用户切回 defaults 模型时此字段被清空。
-  if (snapshot.selectedAgentosModel) {
+  if (!snapshot.memtEnabled && snapshot.selectedAgentosModel) {
     const m = snapshot.selectedAgentosModel;
     left.push(`agentos:${m.length > 20 ? m.slice(0, 20) + "…" : m}`);
   }
@@ -204,7 +206,7 @@ function buildStatusLines(
   } else if (snapshot.evolutionStatus === "running") {
     lines.push(padToWidth(palette.text.dim("evolution | running"), width));
   }
-  if (isPlanMode(snapshot.mode)) {
+  if (!snapshot.memtEnabled && isPlanMode(snapshot.mode)) {
     // MODE_ALIASES 已删 plan 别名，/mode 无法退出 plan；plan 态用 /plan 对称退出。
     const planText = "◐ Plan · /plan 退出";
     const planLine = palette.text.accent(planText);

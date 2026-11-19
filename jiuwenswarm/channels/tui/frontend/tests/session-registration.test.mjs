@@ -232,4 +232,12 @@ deferredState.stop();
 normalState.stop();
 retryState.stop();
 
+// A second submission can arrive in the same input burst as a /memt toggle.
+const configureMemT = retryState.getCommandContext().configureMemT;
+const enabled = configureMemT("on");
+assert.equal(retryState.getSnapshot().memtEnabled, true);
+const disabled = configureMemT("off");
+assert.equal(retryState.getSnapshot().memtEnabled, false);
+await Promise.all([enabled, disabled]);
+
 console.log("external session creation tests passed");

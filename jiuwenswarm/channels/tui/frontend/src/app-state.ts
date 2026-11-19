@@ -74,6 +74,7 @@ import {
 } from "./core/tui-trusted-dirs-store.js";
 import { loadTuiConfig } from "./core/tui-config-store.js";
 import { runStatusLineCommand } from "./core/statusline-runner.js";
+import { memtRequest } from "./core/memt.js";
 import { generateCreateToken } from "./core/session-state.js";
 import {
   applyWorkflowUpdate,
@@ -131,6 +132,8 @@ interface VisibleUserRequest {
 }
 
 export interface AppSnapshot {
+  memtEnabled: boolean;
+  memtBusy: boolean;
   connectionStatus: ConnectionStatus;
   sessionId: string;
   mode: ClientMode;
@@ -333,6 +336,9 @@ export class CliPiAppState {
   private readonly bootPersistSession: boolean = false;
   /** 幂等守卫：boot session creation 只在首次 connection.ack 触发一次（重连/重发不重试）。 */
   private bootSessionHandled = false;
+  private memtEnabled = Boolean(process.env.JIUWENSWARM_TUI_MEMT_HELPER);
+  private memtBusy = false;
+  private bootSessionReady = false;
   /** connection.ack 到来时放行启动会话创建；构造期即存在，避免 connected 回调抢跑。 */
   private bootSessionStart: (() => void) | null = null;
   /** 启动会话创建完成前，后续命令与 chat 帧统一排队到该 Promise。 */
@@ -1121,6 +1127,8 @@ export class CliPiAppState {
       (isTeamMode(this.mode) && isTeamWorking(this.teamMemberEvents, this.teamMessageEvents));
     return {
       connectionStatus: this.connectionStatus,
+      memtEnabled: this.memtEnabled,
+      memtBusy: this.memtBusy,
       sessionId: this.sessionId,
       mode: this.mode,
       themeName: this.themeName,
@@ -1242,6 +1250,7 @@ export class CliPiAppState {
       request: this.request,
       askQuestions: this.askQuestions,
       sendMessage: this.sendMessage,
+      configureMemT: this.configureMemT,
       sessionId: snapshot.sessionId,
       preferredLanguage: snapshot.preferredLanguage,
       entries: snapshot.entries,
@@ -2260,6 +2269,51 @@ export class CliPiAppState {
     }
     this.emitChange();
   };
+
+  private readonly configureMemT = async (action: "on" | "off" | "status"): Promise<void> => {
+    if (action !== "status") {
+      this.memtEnabled = action === "on";
+      const mode = this.memtEnabled ? "on (text chat)" : "off (agent tools)";
+      this.addItem(addInfo(this.sessionId, `MemT memory ${mode}.`));
+      return;
+    }
+    if (this.bootSessionCreation) await this.bootSessionCreation;
+    if (!this.bootSessionReady) throw new Error("Waiting for a registered TUI session.");
+    const id = this.sessionId;
+    const status = await memtRequest(id, "status");
+    if (this.sessionId !== id) return;
+    const mode = this.memtEnabled ? "on (text chat)" : "off (agent tools)";
+    const state = status.exists ? "Saved snapshot" : "First completed turn will create";
+    this.addItem(addInfo(id, `MemT memory ${mode}. Session ${id}. ${state}: ${status.path}`));
+  };
+
+  async sendMemTMessage(prompt: string): Promise<void> {
+    if (this.memtBusy) return;
+    this.memtBusy = true;
+    this.emitChange();
+    let id = this.sessionId;
+    try {
+      await this.bootSessionCreation;
+      if (!this.bootSessionReady) throw new Error("Waiting for a registered TUI session.");
+      id = this.sessionId;
+      const turn = generateCreateToken();
+      this.addItem({ kind: "user", sessionId: id, id: `user-${turn}`, content: prompt, at: new Date().toISOString() });
+      const reply = await memtRequest(id, "chat", prompt);
+      if (this.sessionId !== id) return;
+      this.addItem({ kind: "assistant", sessionId: id, id: `memt-${turn}`, content: reply.answer, at: new Date().toISOString() });
+      if (reply.saved) {
+        const operation = reply.restored ? "restored and saved" : "saved";
+        this.addItem(addInfo(id, `MemT memory ${operation}: ${reply.path}`));
+      } else {
+        this.addItem(addError(id, `MemT: ${reply.warning}`));
+      }
+    } catch (error) {
+      if (this.sessionId === id) this.addItem(addError(id, `MemT: ${error instanceof Error ? error.message : error}`));
+    } finally {
+      this.memtBusy = false;
+      this.emitChange();
+    }
+  }
 
   readonly sendMessage = (
     content: string,
@@ -3401,6 +3455,7 @@ export class CliPiAppState {
 
   /** 周期性检查是否满足自动回顾条件。 */
   private checkAutoRecap(): void {
+    if (this.memtEnabled) return;
     // 条件1：空闲时间 >= 5分钟
     if (Date.now() - this.lastActivityAt < AUTO_RECAP_IDLE_THRESHOLD_MS) {
       return;
@@ -3660,6 +3715,7 @@ export class CliPiAppState {
       }
       const placeholderId = this.sessionId;
       const pendingVisibleRequest = this.lastVisibleUserRequest;
+      this.bootSessionReady = true;
       this.updateSession(createdId);
       if (target === null && placeholderId !== createdId) {
         this.entries = this.entries.map((entry) =>

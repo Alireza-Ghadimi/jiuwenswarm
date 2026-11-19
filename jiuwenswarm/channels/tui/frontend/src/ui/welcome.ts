@@ -80,6 +80,7 @@ export function buildWelcomeLines(
   preferredLanguage: PreferredLanguage = "zh",
   selectedAgentosModel: string | null = null,
   selectedAgentosProvider: string = "",
+  memtEnabled = false,
 ): string[] {
   const artWidth = Math.max(...ART_TITLE_RAW.map((line) => visibleWidth(line)));
   const hint = connectionHint(connectionStatus, preferredLanguage);
@@ -87,13 +88,10 @@ export function buildWelcomeLines(
   const version = modelInfo.version || "0.1.0";
   // 若全局选中了 agentos 模型（请求级注入），头部展示该模型作为当前 Model；
   // provider 同步取 agentos 条目的 provider。否则回退到启动默认 modelInfo。
-  const provider = selectedAgentosModel
-    ? (selectedAgentosProvider || modelInfo.provider || "")
-    : (modelInfo.provider || "");
-  const model = selectedAgentosModel
-    ? `${selectedAgentosModel}`
-    : (modelInfo.model || "");
-  const displayMode = formatModeForDisplay(mode);
+  const agentProvider = (selectedAgentosModel && selectedAgentosProvider) || modelInfo.provider;
+  const provider = memtEnabled ? "MemT native" : agentProvider;
+  const model = memtEnabled ? "MemTensor/MemT-1.0-Nano" : (selectedAgentosModel || modelInfo.model);
+  const displayMode = memtEnabled ? "memory chat" : formatModeForDisplay(mode);
   if (width >= artWidth + 6) {
     const coloredArt = ART_TITLE_RAW.map((line, index) => {
       const coloredLine = applyGradient(line, index);

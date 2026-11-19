@@ -7,7 +7,8 @@ export MEMT_PYTHON="${MEMT_PYTHON:-$MEMT_RUNTIME_DIR/memt-venv/bin/python}"
 export JIUWENSWARM_START_CMD="${JIUWENSWARM_START_CMD:-$MEMT_RUNTIME_DIR/swarm-venv/bin/jiuwenswarm-start}"
 export PATH="$MEMT_RUNTIME_DIR/bootstrap/bin:$PATH"
 export GATEWAY_HOST=127.0.0.1
-checkpoint="${MEMT_CHECKPOINT:-$MEMT_RUNTIME_DIR/checkpoint}"
+export MEMT_CHECKPOINT="${MEMT_CHECKPOINT:-$MEMT_RUNTIME_DIR/checkpoint}"
+export JIUWENSWARM_TUI_MEMT_HELPER="$root/jiuwenswarm/channels/tui/memt_chat.py"
 api=http://127.0.0.1:30000
 memt_pid=
 startup_started=$SECONDS
@@ -48,6 +49,18 @@ trap cleanup EXIT
 trap 'exit 130' INT
 trap 'exit 143' TERM
 
+startup_status "Checking the local MemT client and tokenizer"
+if [[ ! -x "$MEMT_PYTHON" ]]; then
+  echo "MemT client Python is missing at $MEMT_PYTHON." >&2
+  exit 1
+fi
+for client_file in config.json tokenizer.json tokenizer_config.json chat_template.jinja; do
+  if [[ ! -r "$MEMT_CHECKPOINT/$client_file" ]]; then
+    echo "Missing MemT client file: $MEMT_CHECKPOINT/$client_file" >&2
+    exit 1
+  fi
+done
+
 if (exec 3<>/dev/tcp/127.0.0.1/30000) 2>/dev/null; then
   startup_status "Checking the MemT server already running on port 30000"
   if ! memt_ready; then
@@ -56,11 +69,11 @@ if (exec 3<>/dev/tcp/127.0.0.1/30000) 2>/dev/null; then
   fi
 else
   startup_status "Checking the Python environments and checkpoint files"
-  if [[ ! -x "$MEMT_PYTHON" || ! -x "$JIUWENSWARM_START_CMD" ]]; then
+  if [[ ! -x "$JIUWENSWARM_START_CMD" ]]; then
     echo "Install the MemT and JiuwenSwarm environments before starting the stack." >&2
     exit 1
   fi
-  python3 - "$checkpoint" <<'PYTHON'
+  python3 - "$MEMT_CHECKPOINT" <<'PYTHON'
 import json
 from pathlib import Path
 import sys
@@ -70,7 +83,6 @@ index = checkpoint / "model.safetensors.index.json"
 if not index.is_file():
     raise SystemExit(f"Missing weight index: {index}")
 files = set(json.loads(index.read_text())["weight_map"].values())
-files.update(("config.json", "tokenizer.json", "tokenizer_config.json", "chat_template.jinja"))
 missing = sorted(name for name in files if not (checkpoint / name).is_file())
 if missing:
     raise SystemExit("Missing checkpoint files: " + ", ".join(missing))
@@ -78,7 +90,7 @@ PYTHON
   mkdir -p "$MEMT_RUNTIME_DIR"
   log_file="$(mktemp "$MEMT_RUNTIME_DIR/memt-server.XXXXXX.log")"
   startup_status "Checkpoint files found. Starting MemT. Log: $log_file"
-  setsid "$root/memt-1.0/inference/start_memt_nano_gb10.sh" "$checkpoint" >"$log_file" 2>&1 &
+  setsid "$root/memt-1.0/inference/start_memt_nano_gb10.sh" "$MEMT_CHECKPOINT" >"$log_file" 2>&1 &
   memt_pid=$!
   deadline=$((SECONDS + 1800))
   last_stage=
@@ -107,5 +119,5 @@ fi
 curl --max-time 10 -fsS "$api/memt/identity" >/dev/null
 startup_status "MemT is ready. Configuring JiuwenSwarm"
 "$root/configure-local-memt.sh" 30000
-startup_status "Preparing the JiuwenSwarm backend and terminal UI"
+startup_status "Native MemT chat enabled. Use /memt status for the snapshot or /memt off for agent tools."
 "$root/start-jiuwenswarm-tui.sh" "$@"

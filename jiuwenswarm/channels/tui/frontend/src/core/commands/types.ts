@@ -49,6 +49,7 @@ export interface CommandContext {
     options?: { logAsUser?: boolean },
     skills?: string[],
   ) => string | null;
+  configureMemT: (action: "status" | "on" | "off") => Promise<void>;
   sessionId: string;
   preferredLanguage: PreferredLanguage;
   entries: HistoryItem[];

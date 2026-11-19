@@ -3487,6 +3487,11 @@ export class AppScreen implements Component, Focusable {
       return;
     }
 
+    if (snapshot.memtBusy) {
+      this.state.addItem(addError(snapshot.sessionId, "MemT is finishing the current turn. Wait for the snapshot result."));
+      return;
+    }
+
     // Intercept /agents create to show tool selector
     if (/^\/agents\s+create/.test(text)) {
       const args = text.replace(/^\/agents\s+create\s*/, "").trim();
@@ -3765,6 +3770,22 @@ export class AppScreen implements Component, Focusable {
       } finally {
         this.clearPendingSubmittedInput();
       }
+      return;
+    }
+
+    if (snapshot.memtEnabled) {
+      if (snapshot.connectionStatus !== "connected" || snapshot.isProcessing || snapshot.isPaused) {
+        this.state.addItem(addError(snapshot.sessionId, "MemT needs a connected, idle session."));
+        return;
+      }
+      if (attachments.length) {
+        this.state.addItem(addError(snapshot.sessionId, "MemT accepts text. Use /memt off for files and agent tools."));
+        return;
+      }
+      this.editor.addToHistory(text);
+      this.editor.setText("");
+      this.transcriptScrollOffset = 0;
+      await this.state.sendMemTMessage(text);
       return;
     }
 

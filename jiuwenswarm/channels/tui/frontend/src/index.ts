@@ -200,6 +200,7 @@ const commandService = new CommandService();
 commandService.register(
   createBuiltinCommands({
     harmonyosEnabled: isHarmonyOSCommandsEnabled(),
+    memtEnabled: Boolean(process.env.JIUWENSWARM_TUI_MEMT_HELPER),
     switchEnabled: supervisionEnv.supervised,
   }),
 );

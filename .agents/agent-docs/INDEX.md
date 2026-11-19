@@ -233,7 +233,9 @@ generated: true
 
 | ID / 文档 | 类型 | 标题 | 作者 | 关联 D |
 |---|---|---|---|---|
+| [F_20261120_0201_gb10-memt-chat](features/F_20261120_0201_gb10-memt-chat.md) | F | GB10 TUI parametric conversation memory | Codex | 无独立 D：Direct implementation of the requested GB10 TUI integration. |
 | [B_20261103_1451_hub-default-url-consistency](bugfix/jiuwenswarm/channels/web/B_20261103_1451_hub-default-url-consistency.md) | B | Swarm Skills Hub 默认地址前后端/文档不一致导致回退域名不可达 | openjiuwen_ai | 无独立 D：纯默认值与文档文案对齐修复，无独立设计；后端默认值（hub_client.DEFAULT_HUB_BASE_URL）与 README 已是正确口径。 |
+| [S_01_gb10-memt-chat](specs/jiuwenswarm/channels/tui/S_01_gb10-memt-chat.md) | S | Native MemT text chat on GB10 | Codex | — |
 
 <a id="module-jiuwenswarm-channels-tui-frontend"></a>
 
