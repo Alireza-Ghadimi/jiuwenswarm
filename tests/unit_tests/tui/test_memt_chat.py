@@ -8,7 +8,7 @@ import pytest
 
 pytest.importorskip("fcntl")
 
-from jiuwenswarm.channels.tui.memt_chat import run_turn, snapshot_path
+from jiuwenswarm.channels.tui.memt_chat import memory_path, run_turn, saved_memory_names, snapshot_path
 
 
 @pytest.fixture
@@ -89,3 +89,33 @@ def test_distinct_session_paths_stay_in_state_directory(monkeypatch, tmp_path):
     paths = {snapshot_path(session) for session in sessions}
     assert len(paths) == len(sessions)
     assert all(path.parent == tmp_path / "state" and path.suffix == ".safetensors" for path in paths)
+
+
+def test_saved_memories_can_be_selected_from_another_session(monkeypatch, tmp_path):
+    monkeypatch.setenv("MEMT_RUNTIME_DIR", str(tmp_path))
+    directory = tmp_path / "state"
+    assert saved_memory_names(directory) == []
+    directory.mkdir()
+    own = snapshot_path("my-chat")
+    other = snapshot_path("user-2")
+    long_name = "x" * 128
+    hashed = snapshot_path(long_name)
+    for path in [own, other, hashed, directory / "unrelated.safetensors", other.with_suffix(".lock")]:
+        path.touch()
+    (directory / "tui-link.safetensors").symlink_to(other)
+
+    handle = "#" + hashed.stem.removeprefix("tuihash-")
+    assert saved_memory_names(directory) == [handle, "my-chat", "user-2"]
+    assert memory_path("my-chat", None) == own
+    assert memory_path("my-chat", "user-2") == other
+    assert memory_path("my-chat", handle) == memory_path("my-chat", long_name) == hashed
+    with pytest.raises(ValueError, match="Invalid memory name"):
+        memory_path("my-chat", "../user-2")
+
+
+def test_explicit_missing_memory_blocks_generation(native_session):
+    path = memory_path("my-chat", "user-2")
+    with pytest.raises(FileNotFoundError, match="Selected memory"):
+        run_turn(path, "Remember this", require_existing=True)
+    native_session.assert_not_called()
+    assert not path.exists()

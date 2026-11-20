@@ -689,6 +689,21 @@ for (const [prefix, title] of headingCases) {
 assert.equal(btwHeadingText.includes("### code comment"), true);
 assert.equal(btwHeadingText.includes("### literal marker"), true);
 
+const memtIdle = { ...teamSnapshot, memtEnabled: true, memtMemory: "user-2", memtStartedAt: null, btwPendingQuestion: null };
+const memtWorking = { ...memtIdle, memtStartedAt: Date.now() - 65_000 };
+const timerScreen = Object.create(AppScreen.prototype);
+timerScreen.tui = { requestRender() {} };
+try {
+  timerScreen.syncAnimationLoop(memtWorking);
+  assert.ok(timerScreen.animationTimer, "native chat must repaint while waiting for a reply");
+  assert.match(buildAppScreenLines(memtWorking, teamLayoutOptions).join("\n"), /MemT: processing turn \(1m \d+s\)/);
+} finally {
+  timerScreen.syncAnimationLoop(memtIdle);
+}
+assert.equal(timerScreen.animationTimer, null);
+assert.match(buildAppScreenLines(memtIdle, teamLayoutOptions).join("\n"), /MemT: memory on/);
+assert.match(buildAppScreenLines(memtIdle, teamLayoutOptions).join("\n"), /memory: user-2/);
+
 const btwLoadingSnapshot = {
   ...teamSnapshot,
   btwActive: true,

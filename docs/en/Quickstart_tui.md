@@ -241,11 +241,18 @@ Suitable for users who perform custom development or adaptation based on JiuwenS
 ## Native MemT chat on GB10
 
 With the local GB10 environments and checkpoint installed, run `./run-memt-gb10-tui.sh --session my-chat`.
-The footer shows **MemT: memory on**. Send plain text and wait for **MemT memory saved** after the first reply.
-Run the same command later to continue. Each turn starts a fresh native model session and reads the previous turn's
-saved memory tensors. Only the current message is sent. A different session ID starts an independent memory.
+The first launch starts the model as the systemd user service `memt-gb10.service`. Exit the TUI with `/exit`.
+You can reopen the same session or start another while the model stays loaded. The launcher also reuses an existing
+JiuwenSwarm gateway. To check the model service, run `systemctl --user status memt-gb10`. To release the GPU,
+run `systemctl --user stop memt-gb10`. The next launch starts the service again.
 
-Use `/memt status` to see the active session and its snapshot path under `~/.cache/mem-jiuwen/state/`
+The footer shows **MemT: memory on**. Send plain text to see a live timer. The **Worked for** line beneath the reply includes time spent saving memory. **MemT memory saved** confirms the first snapshot.
+Run the same command later to continue. Each turn starts a fresh native model session and reads the previous turn's
+saved memory tensors. Only the current message is sent. Each chat defaults to its own memory.
+
+Type `/memt list` to see saved memories, then `/memt use user-2` to select one by name. The footer shows the selected memory. Each completed native turn updates that snapshot, including turns sent from another chat. Use `/memt use my-chat` to switch back. Reopening or changing TUI sessions selects the new session's own memory.
+
+Use `/memt status` to see the active session, selected memory and snapshot path under `~/.cache/mem-jiuwen/state/`
 (or `$MEMT_RUNTIME_DIR/state/`). MemT saves completed text turns. Generation or storage errors appear in the TUI.
 Use `/memt off` for JiuwenSwarm agent tools and attachments, and `/memt on` to return to memory chat.
 Agent turns and chats from before this integration have separate histories.

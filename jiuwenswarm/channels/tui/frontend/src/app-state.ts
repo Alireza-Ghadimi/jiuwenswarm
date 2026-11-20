@@ -74,7 +74,7 @@ import {
 } from "./core/tui-trusted-dirs-store.js";
 import { loadTuiConfig } from "./core/tui-config-store.js";
 import { runStatusLineCommand } from "./core/statusline-runner.js";
-import { memtRequest } from "./core/memt.js";
+import { getMemTStatus, memtChat } from "./core/memt.js";
 import { generateCreateToken } from "./core/session-state.js";
 import {
   applyWorkflowUpdate,
@@ -133,7 +133,8 @@ interface VisibleUserRequest {
 
 export interface AppSnapshot {
   memtEnabled: boolean;
-  memtBusy: boolean;
+  memtMemory: string;
+  memtStartedAt: number | null;
   connectionStatus: ConnectionStatus;
   sessionId: string;
   mode: ClientMode;
@@ -337,7 +338,8 @@ export class CliPiAppState {
   /** 幂等守卫：boot session creation 只在首次 connection.ack 触发一次（重连/重发不重试）。 */
   private bootSessionHandled = false;
   private memtEnabled = Boolean(process.env.JIUWENSWARM_TUI_MEMT_HELPER);
-  private memtBusy = false;
+  private memtStartedAt: number | null = null;
+  private memtSelectedMemory: string | null = null;
   private bootSessionReady = false;
   /** connection.ack 到来时放行启动会话创建；构造期即存在，避免 connected 回调抢跑。 */
   private bootSessionStart: (() => void) | null = null;
@@ -513,6 +515,7 @@ export class CliPiAppState {
     getConnectionStatus: () => this.connectionStatus,
     getSessionId: () => this.sessionId,
     setSessionId: (sessionId) => {
+      if (this.sessionId !== sessionId) this.memtSelectedMemory = null;
       this.sessionId = sessionId;
       this.lastVisibleUserRequest = null;
     },
@@ -633,11 +636,9 @@ export class CliPiAppState {
     },
     addWorkedForEntry: () => {
       if (this.turnStartedAt === null) return;
-      const elapsed = Date.now() - this.turnStartedAt;
+      const startedAt = this.turnStartedAt;
       this.turnStartedAt = null;
-      this.addItem(
-        addInfo(this.sessionId, `Worked for ${formatElapsed(elapsed)}`, undefined, { view: "dim" }),
-      );
+      this.addWorkedForEntry(startedAt);
     },
     setHarnessExtensionReady: (info) => {
       this.harnessExtensionReady = info;
@@ -1128,7 +1129,8 @@ export class CliPiAppState {
     return {
       connectionStatus: this.connectionStatus,
       memtEnabled: this.memtEnabled,
-      memtBusy: this.memtBusy,
+      memtMemory: this.memtSelectedMemory ?? this.sessionId,
+      memtStartedAt: this.memtStartedAt,
       sessionId: this.sessionId,
       mode: this.mode,
       themeName: this.themeName,
@@ -1923,6 +1925,7 @@ export class CliPiAppState {
   };
 
   readonly updateSession = (newId: string): void => {
+    if (this.sessionId !== newId) this.memtSelectedMemory = null;
     this.sessionId = newId;
     this.lastVisibleUserRequest = null;
     this.usageByModel.clear();
@@ -2270,8 +2273,8 @@ export class CliPiAppState {
     this.emitChange();
   };
 
-  private readonly configureMemT = async (action: "on" | "off" | "status"): Promise<void> => {
-    if (action !== "status") {
+  private readonly configureMemT: CommandContext["configureMemT"] = async (action, name) => {
+    if (action === "on" || action === "off") {
       this.memtEnabled = action === "on";
       const mode = this.memtEnabled ? "on (text chat)" : "off (agent tools)";
       this.addItem(addInfo(this.sessionId, `MemT memory ${mode}.`));
@@ -2280,16 +2283,37 @@ export class CliPiAppState {
     if (this.bootSessionCreation) await this.bootSessionCreation;
     if (!this.bootSessionReady) throw new Error("Waiting for a registered TUI session.");
     const id = this.sessionId;
-    const status = await memtRequest(id, "status");
-    if (this.sessionId !== id) return;
+    const target = action === "use" ? name : this.memtSelectedMemory;
+    const selected = target && target !== id ? target : null;
+    if (action === "use" && this.memtStartedAt !== null) throw new Error("Wait for the current MemT turn to finish.");
+    const status = getMemTStatus(id, selected);
+    const active = this.memtSelectedMemory ?? id;
+    if (action === "list") {
+      const names = status.memories.join(", ") || "(none saved yet)";
+      this.addItem(addInfo(id, `Saved MemT memories: ${names}. Selected: ${active}. Switch with /memt use <name>.`));
+      return;
+    }
+    if (action === "use") {
+      if (selected && !status.exists) throw new Error(`No saved MemT memory named ${selected}. Use /memt list.`);
+      this.memtSelectedMemory = selected;
+      this.memtEnabled = true;
+      this.addItem(addInfo(id, `Using MemT memory ${selected ?? id}. New turns will save to ${status.path}`));
+      return;
+    }
     const mode = this.memtEnabled ? "on (text chat)" : "off (agent tools)";
     const state = status.exists ? "Saved snapshot" : "First completed turn will create";
-    this.addItem(addInfo(id, `MemT memory ${mode}. Session ${id}. ${state}: ${status.path}`));
+    this.addItem(addInfo(id, `MemT memory ${mode}. Session ${id}. Selected memory: ${active}. ${state}: ${status.path}`));
   };
 
+  private addWorkedForEntry(startedAt: number): void {
+    const elapsed = formatElapsed(Date.now() - startedAt);
+    this.addItem(addInfo(this.sessionId, `Worked for ${elapsed}`, undefined, { view: "dim" }));
+  }
+
   async sendMemTMessage(prompt: string): Promise<void> {
-    if (this.memtBusy) return;
-    this.memtBusy = true;
+    if (this.memtStartedAt !== null) return;
+    const startedAt = Date.now();
+    this.memtStartedAt = startedAt;
     this.emitChange();
     let id = this.sessionId;
     try {
@@ -2298,9 +2322,10 @@ export class CliPiAppState {
       id = this.sessionId;
       const turn = generateCreateToken();
       this.addItem({ kind: "user", sessionId: id, id: `user-${turn}`, content: prompt, at: new Date().toISOString() });
-      const reply = await memtRequest(id, "chat", prompt);
+      const reply = await memtChat(id, this.memtSelectedMemory, prompt);
       if (this.sessionId !== id) return;
       this.addItem({ kind: "assistant", sessionId: id, id: `memt-${turn}`, content: reply.answer, at: new Date().toISOString() });
+      this.addWorkedForEntry(startedAt);
       if (reply.saved) {
         const operation = reply.restored ? "restored and saved" : "saved";
         this.addItem(addInfo(id, `MemT memory ${operation}: ${reply.path}`));
@@ -2308,9 +2333,12 @@ export class CliPiAppState {
         this.addItem(addError(id, `MemT: ${reply.warning}`));
       }
     } catch (error) {
-      if (this.sessionId === id) this.addItem(addError(id, `MemT: ${error instanceof Error ? error.message : error}`));
+      if (this.sessionId === id) {
+        this.addWorkedForEntry(startedAt);
+        this.addItem(addError(id, `MemT: ${error instanceof Error ? error.message : error}`));
+      }
     } finally {
-      this.memtBusy = false;
+      this.memtStartedAt = null;
       this.emitChange();
     }
   }

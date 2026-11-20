@@ -3487,7 +3487,7 @@ export class AppScreen implements Component, Focusable {
       return;
     }
 
-    if (snapshot.memtBusy) {
+    if (snapshot.memtStartedAt != null) {
       this.state.addItem(addError(snapshot.sessionId, "MemT is finishing the current turn. Wait for the snapshot result."));
       return;
     }
@@ -9359,7 +9359,7 @@ export class AppScreen implements Component, Focusable {
     const hasBtwLoading = snapshot.btwPendingQuestion !== null;
     const runningWorkflow = runningWorkflows[0];
     const shouldAnimate =
-      hasBtwLoading ||
+      snapshot.memtStartedAt != null || hasBtwLoading ||
       (!snapshot.isInterrupted &&
         (snapshot.isProcessing || hasRunningTools || teamWorking || hasRunningWorkflow));
     if (!shouldAnimate) {

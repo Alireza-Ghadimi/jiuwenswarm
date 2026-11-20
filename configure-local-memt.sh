@@ -61,7 +61,8 @@ settings = {
     "MODEL_PROVIDER": "OpenAI",
     "ENDPOINT_PROFILE": "openai_compatible",
 }
-lines = config_path.read_text().splitlines()
+original = config_path.read_text()
+lines = original.splitlines()
 updated = []
 seen = set()
 for line in lines:
@@ -74,7 +75,11 @@ for line in lines:
 for key, value in settings.items():
     if key not in seen:
         updated.append(f"{key}={value}")
-config_path.write_text("\n".join(updated) + "\n")
+configured = "\n".join(updated) + "\n"
+if configured == original:
+    print(f"JiuwenSwarm is already configured for {model_id} at {base_url}/v1")
+    raise SystemExit(0)
+config_path.write_text(configured)
 
 print(f"JiuwenSwarm now points to {model_id} at {base_url}/v1")
 print(f"Previous config saved at {backup_path}")
