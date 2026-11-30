@@ -1,0 +1,17 @@
+{
+  "question_id": "27016adc",
+  "tensor_case": "27016adc",
+  "tensor_sha256": "223752702df339fb081b3b628258e5ee352ebdc2fd719b96829c3a4c813247f4",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "cd3974021716468d96f6f8e0778c2384",
+  "request": "memt|cd3974021716468d96f6f8e0778c2384|query|f5e9d371c3e14078a0b104574de3d5fa",
+  "prompt_sha256": "ccd69c7477ddc0dd912d78469745e0de8a0db51e84e45f5781f5f00b33509a9b",
+  "input_ids_sha256": "e3bac2b0178064c6488f66f4902c2210182e6847281edc85e3f18e10fd8b13bf",
+  "input_tokens": 93,
+  "answer": "I do not have access to your chat history or personal financial details, so I cannot calculate this percentage.",
+  "finish_reason": "eos"
+}

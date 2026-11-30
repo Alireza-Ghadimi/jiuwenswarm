@@ -1,0 +1,56 @@
+{
+  "question": "How often do I see Dr. Johnson?",
+  "case": "2698e78f_abs",
+  "evidence": [
+    {
+      "unit_id": "4dd01e11-a6bd-4699-ba8e-ca3c0f172dad",
+      "score": 0.3,
+      "content": "The user sees Dr. Smith every week."
+    },
+    {
+      "unit_id": "b6d509b6-8e93-4cc0-bb84-1b8e391420f1",
+      "score": 0.125,
+      "content": "Michael is going through tough times."
+    },
+    {
+      "unit_id": "22df9adb-929e-4a23-bc98-0f42cf2e8882",
+      "score": 0.12121212121212122,
+      "content": "On 2023-05-24, the user chose to watch 'To All the Boys: P.S. I Still Love You' for the movie night."
+    },
+    {
+      "unit_id": "ced64209-7242-4410-97f7-83b1ca3ac081",
+      "score": 0.1111111111111111,
+      "content": "The user has a weekly yoga class."
+    },
+    {
+      "unit_id": "4cf49980-152b-46f2-813b-2bbc3070ab3a",
+      "score": 0.1,
+      "content": "The user finds it disappointing that female characters are often subjected to sexualization in the Metal Gear series."
+    },
+    {
+      "unit_id": "ec062e3c-17b0-45e9-bb78-c076bd76ff45",
+      "score": 0.1,
+      "content": "The user finds it frustrating to see female characters reduced to objects of male desire in video games."
+    },
+    {
+      "unit_id": "51d9f55c-82b5-44cb-b314-6b300db7e642",
+      "score": 0.08333333333333333,
+      "content": "The user is particularly interested in improving string bending technique."
+    },
+    {
+      "unit_id": "8b126328-045e-48c7-a817-0e107817eee0",
+      "score": 0.07692307692307693,
+      "content": "On 2023-05-23, the user asked for recommendations for things to do in Chicago during free time between conference sessions."
+    },
+    {
+      "unit_id": "1b98bb06-0944-424f-8fc1-7fcbc9b588ae",
+      "score": 0.07692307692307693,
+      "content": "On 2023-05-23, the user plans to schedule a call with Laura this week to see how she is doing."
+    },
+    {
+      "unit_id": "cc5bf688-763a-4136-acd4-95254a576514",
+      "score": 0.07407407407407407,
+      "content": "On 2023-05-23, the user plans to send Michael a message to check in and see if he needs any help."
+    }
+  ]
+}

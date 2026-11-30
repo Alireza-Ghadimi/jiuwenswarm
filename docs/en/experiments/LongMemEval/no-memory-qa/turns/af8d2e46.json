@@ -1,0 +1,19 @@
+{
+  "question_id": "af8d2e46",
+  "question": "How many shirts did I pack for my 5-day trip to Costa Rica?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal packing list or travel history.",
+  "conversation_id": "lme-nomem-bd68bcc5317f4e1e8f561e370cacccff",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "524e4c12c3fc4531b2d90cebf3903dea",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "total_tokens": 63,
+    "completion_tokens": 21,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.816,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

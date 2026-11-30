@@ -1,0 +1,17 @@
+{
+  "question_id": "f685340e",
+  "tensor_case": "f685340e",
+  "tensor_sha256": "b286d525ba7af29a2a0c40839b1a46a86f5cd3f363180d1b2c310529a60871ff",
+  "arm": "hindsight",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "707e74d8f3f44ebda0569aacefbe7bae",
+  "request": "memt|707e74d8f3f44ebda0569aacefbe7bae|query|48ad7cccef504252aa9cffd47849ef5a",
+  "prompt_sha256": "88f2b708c0b6b6d7e34738a9db8c51d2c74aaa6edd4325d4ca080d04dda642de",
+  "input_ids_sha256": "d9d2a5fbb08c28b7a141fd3e9dbe72ce2d3eaf61d7fdb3b743987d0f93582765",
+  "input_tokens": 4875,
+  "answer": "You previously played tennis every other week on Sunday, and you are currently planning to play on Sunday, July 30, 2023.",
+  "finish_reason": "eos"
+}

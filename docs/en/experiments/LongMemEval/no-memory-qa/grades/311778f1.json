@@ -1,0 +1,10 @@
+{
+  "question_id": "311778f1",
+  "hypothesis": "I do not have access to your personal viewing history or private data, so I cannot determine how many hours you spent watching documentaries on Netflix last month.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "eec4f684a3224adea367ad79082c6206"
+}

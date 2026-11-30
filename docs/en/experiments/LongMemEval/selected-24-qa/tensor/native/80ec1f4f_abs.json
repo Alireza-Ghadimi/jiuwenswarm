@@ -1,0 +1,13 @@
+{
+  "native_session": "a28923eb909c4d7dbb3fedfbfe037271",
+  "request_id": "memt|a28923eb909c4d7dbb3fedfbfe037271|query|6f98cab8c5744e429879eaeeaa537e01",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "77944091a66ef9e83263a64eb7b8e367a20b5aad078209d2a19ba410f59e4297",
+  "memory_updated": false,
+  "input_tokens": 38,
+  "output_tokens": 28,
+  "answer": "I do not have access to your personal calendar or activity history, so I cannot determine how many museums or galleries you visited in December.",
+  "finish_reason": "eos",
+  "prompt_sha256": "51d99f88c8c600b5e8cd240a7335b6da0c00d9bfb5da7fc5d729e5ff12f20da3"
+}

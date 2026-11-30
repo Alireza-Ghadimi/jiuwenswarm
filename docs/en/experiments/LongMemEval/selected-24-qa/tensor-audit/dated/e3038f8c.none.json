@@ -1,0 +1,17 @@
+{
+  "question_id": "e3038f8c",
+  "tensor_case": "e3038f8c",
+  "tensor_sha256": "19f2b0d7c3f6306c0250de59b09fce30bd404a5ec74b1f490882a68c8bcd00cb",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "cc9c9fd161854a22825e6df07ad6c6df",
+  "request": "memt|cc9c9fd161854a22825e6df07ad6c6df|query|8cf76c94e91743fa9352308f66054015",
+  "prompt_sha256": "c91d73c2cb94f3417ecd7ccc5d85f2dbf114a2bf0b25877dd8fd5d01c3765ec8",
+  "input_ids_sha256": "7159807ef88ae482e2e8419087756d3ce3db75cb8ca3b5ce8e5f73c013fc47c5",
+  "input_tokens": 80,
+  "answer": "I do not have access to your personal inventory or chat history, so I cannot determine how many rare items you have.",
+  "finish_reason": "eos"
+}

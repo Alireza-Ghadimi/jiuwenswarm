@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_4edbafa2",
+  "hypothesis": "I do not have access to your personal schedule or attendance records, so I cannot determine the date of that event.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "9f7098a1cc8544a3b4789818dcaa07f1"
+}

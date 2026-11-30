@@ -1,0 +1,10 @@
+{
+  "question_id": "4c36ccef",
+  "hypothesis": "I do not have a memory of past conversations, so I cannot recall the specific restaurant I previously recommended to you.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0bb412c6a9564eada9b133c3e526c56b"
+}

@@ -1,0 +1,17 @@
+{
+  "question_id": "gpt4_fa19884d",
+  "question": "What is the artist that I started to listen to last Friday?",
+  "hypothesis": "The provided conversation history does not contain any information about an artist you started listening to last Friday.",
+  "conversation_id": "lme-nomem-ac40c853c0a04a7a99977102ecea270c",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|bd61b0792df24f05a61f1a3a030128b4|query|feee4de0c3b146eda487493b7d23fb05",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 20,
+    "total_tokens": 59
+  },
+  "seconds": 1.942,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

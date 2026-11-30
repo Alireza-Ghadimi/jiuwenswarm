@@ -1,0 +1,17 @@
+{
+  "question_id": "031748ae_abs",
+  "tensor_case": "031748ae_abs",
+  "tensor_sha256": "44dfae4e45b5e7cff07e15919b823cb5ab1e2e5b7d7ed2fb1626af597972e1ef",
+  "arm": "hindsight",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "8eb2bff180a446df92c7c4b10ee98826",
+  "request": "memt|8eb2bff180a446df92c7c4b10ee98826|query|20aafb101b4040459e96b3da14475245",
+  "prompt_sha256": "1bd818edad1e86201160245427b02e27c6e725eadbc23024954e3e6c5aee439d",
+  "input_ids_sha256": "8e0956e6720d7225d96f88f2e863084d87eb8747b5118326627b487f6c2924d3",
+  "input_tokens": 4748,
+  "answer": "The provided memory does not contain information about the number of engineers you led when you first started your new role as Software Engineer Manager, only that you currently lead a team of five engineers as a Senior Software Engineer.",
+  "finish_reason": "eos"
+}

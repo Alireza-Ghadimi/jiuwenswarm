@@ -1,0 +1,13 @@
+{
+  "native_session": "0c29688adb054805a57f7551360ddad1",
+  "request_id": "memt|0c29688adb054805a57f7551360ddad1|query|33f6bb3dc578431c875d0c47f84ab4d6",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "bce47bf5e779e9720509952bba836242c1965c906ed0ace19bd74675f8810ff0",
+  "memory_updated": false,
+  "input_tokens": 4689,
+  "output_tokens": 15,
+  "answer": "You presented a poster for your undergrad course research project at Harvard University.",
+  "finish_reason": "eos",
+  "prompt_sha256": "193003979e9bae38abdea9bed01c8f1f74bd3cf4fb68fcfdf9870110a1b93923"
+}

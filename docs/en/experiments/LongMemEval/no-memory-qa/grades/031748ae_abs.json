@@ -1,0 +1,10 @@
+{
+  "question_id": "031748ae_abs",
+  "hypothesis": "The number of engineers you lead depends entirely on your specific company's organizational structure and team size, as there is no standard number for a new Software Engineering Manager.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "7796ce95acea4239a810edd46d45b152"
+}

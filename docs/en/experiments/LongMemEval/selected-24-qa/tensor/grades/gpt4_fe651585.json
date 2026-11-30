@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_fe651585",
+  "hypothesis": "Rachel became a parent first, as she gave birth to Jackson in February 2012, while Alex and his wife gave birth to Julia in January 2013.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "958870e4c5a141a88301bc737a9422b3"
+}

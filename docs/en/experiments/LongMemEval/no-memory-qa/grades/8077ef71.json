@@ -1,0 +1,10 @@
+{
+  "question_id": "8077ef71",
+  "hypothesis": "I do not have access to your personal schedule or history, so I cannot determine when you attended a networking event.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0dcbbd18b87d423ca76378b0a44b7a0a"
+}

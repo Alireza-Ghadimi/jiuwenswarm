@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_fa19884d",
+  "hypothesis": "The user did not start listening to a new artist last Friday; they attended a Q&A session for the musical \"Phantom of the Opera\" on Friday, March 31, 2023, where they observed the lead actor's performance.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "62cb45f1ac654b58858f7523b9d2ef1a"
+}

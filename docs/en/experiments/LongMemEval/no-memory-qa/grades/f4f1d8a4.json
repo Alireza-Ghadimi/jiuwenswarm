@@ -1,0 +1,10 @@
+{
+  "question_id": "f4f1d8a4",
+  "hypothesis": "I do not have access to your personal life or gift history, so I cannot know who gave you a stand mixer.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "bbd901d44a734cb4aa143a0d83d134c7"
+}

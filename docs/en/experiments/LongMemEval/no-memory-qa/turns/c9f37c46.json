@@ -1,0 +1,19 @@
+{
+  "question_id": "c9f37c46",
+  "question": "How long had I been watching stand-up comedy specials regularly when I attended the open mic night at the local comedy club?",
+  "hypothesis": "The provided text does not contain information about how long you had been watching stand-up comedy specials before attending the open mic night.",
+  "conversation_id": "lme-nomem-ea815e1cd0104b58a3406836ee631229",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "589b1e53020c452f97c54e71ca629ac4",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 50,
+    "total_tokens": 76,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.048,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

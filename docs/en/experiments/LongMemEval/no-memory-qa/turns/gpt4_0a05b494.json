@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_0a05b494",
+  "question": "Who did I meet first, the woman selling jam at the farmer's market or the tourist from Australia?",
+  "hypothesis": "It is impossible to determine who you met first because this information is not provided in your question.",
+  "conversation_id": "lme-nomem-a8a2b71eb92a45bea9b4196cd15d4b50",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "04090bae3db44ac293f77666e5887a7f",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 47,
+    "total_tokens": 67,
+    "completion_tokens": 20,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.806,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

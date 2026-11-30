@@ -1,0 +1,10 @@
+{
+  "question_id": "a08a253f",
+  "hypothesis": "The provided text does not contain information about your fitness class schedule, so I cannot determine how many days a week you attend.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "6a27cf75b8a5410e81429905cdd698ac"
+}

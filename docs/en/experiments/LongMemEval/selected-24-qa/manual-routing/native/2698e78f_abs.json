@@ -1,0 +1,13 @@
+{
+  "native_session": "52ff0cf09d8b43109fc2ddbfc0d2412a",
+  "request_id": "memt|52ff0cf09d8b43109fc2ddbfc0d2412a|query|63ef1a08fece47f9b74e33390ec4d4db",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "66a610fae1b381007e20f9790c1543e11d150e1c9a4f44880c1d283d5d68f9e1",
+  "memory_updated": false,
+  "input_tokens": 35,
+  "output_tokens": 10,
+  "answer": "You see Dr. Smith every two weeks.",
+  "finish_reason": "eos",
+  "prompt_sha256": "fe1ee3166c7009913aaa092f57ec247897e475cfcb40bda446c8c8195b6f8370"
+}

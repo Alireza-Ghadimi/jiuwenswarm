@@ -1,0 +1,13 @@
+{
+  "native_session": "a40a0c63defe4c8cbf8913d8cd8e17c5",
+  "request_id": "memt|a40a0c63defe4c8cbf8913d8cd8e17c5|query|602040571b2542eb91a3e103ab1112f9",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "123895a858a578887e69d8e0353f043ecb9550df0b3d9c1ca3fe50f57acac798",
+  "memory_updated": false,
+  "input_tokens": 39,
+  "output_tokens": 13,
+  "answer": "You attended the Seattle International Film Festival 2 months ago.",
+  "finish_reason": "eos",
+  "prompt_sha256": "05e31230e0832efd36654ea0d56aa4516bd09d7a89c4a0e5f83a4a632496880d"
+}

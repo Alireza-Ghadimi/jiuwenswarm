@@ -1,0 +1,10 @@
+{
+  "question_id": "a3045048",
+  "hypothesis": "The provided text does not contain information about when you ordered your best friend's gift, so it is impossible to determine the number of days in advance.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "8cfebc8ec0a34bf39760c167060637d2"
+}

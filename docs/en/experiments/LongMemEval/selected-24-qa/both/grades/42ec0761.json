@@ -1,0 +1,10 @@
+{
+  "question_id": "42ec0761",
+  "hypothesis": "Yes, you have a spare screwdriver that you obtained while organizing your computer desk, which you plan to use to clean your laptop fans.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "c58170615bc64fcab1c9b9ecc11b90f7"
+}

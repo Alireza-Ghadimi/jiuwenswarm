@@ -1,0 +1,19 @@
+{
+  "question_id": "ceb54acb",
+  "question": "In our previous chat, you suggested 'sexual compulsions' and a few other options for alternative terms for certain behaviors. Can you remind me what the other four options were?",
+  "hypothesis": "I do not have access to our previous conversation history, so I cannot recall the specific terms I suggested in that prior interaction.",
+  "conversation_id": "lme-nomem-11052c7b09974a5eb96dba7c80a0edc7",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "1bdf127b7f1e4f9894b69c953a6bd41c",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 61,
+    "total_tokens": 87,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.017,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

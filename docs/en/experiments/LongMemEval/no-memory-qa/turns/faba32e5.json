@@ -1,0 +1,19 @@
+{
+  "question_id": "faba32e5",
+  "question": "How long did Alex marinate the BBQ ribs in special sauce?",
+  "hypothesis": "The provided text does not contain information about Alex marinating BBQ ribs, so the duration cannot be determined.",
+  "conversation_id": "lme-nomem-08a323b61eed4997b2bf2b6870945058",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "f13ca2522fce4712bd368cc62db60201",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 61,
+    "completion_tokens": 22,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.913,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

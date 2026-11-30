@@ -1,0 +1,10 @@
+{
+  "question_id": "27016adc",
+  "hypothesis": "The question cannot be answered because it does not provide the specific monetary values for the countryside property's price or the planned renovation costs.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "bbcbb72944cd45bdb8adcc7e7682e67f"
+}

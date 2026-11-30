@@ -1,0 +1,17 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "tensor_case": "gpt4_6dc9b45b",
+  "tensor_sha256": "123895a858a578887e69d8e0353f043ecb9550df0b3d9c1ca3fe50f57acac798",
+  "arm": "hindsight",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "2e55f2a2d1134e69a57a7a3465a3a61c",
+  "request": "memt|2e55f2a2d1134e69a57a7a3465a3a61c|query|48905bed4c34414ab9b2829d7fe1a205",
+  "prompt_sha256": "7b25a5d3c3ace9f254348c4f8d4532a492acb7af881803c1e82eb90addc6c363",
+  "input_ids_sha256": "7e603796c9bc783d8753f1915bf76c0cc22ff5e5925a4b5b19491f6ca4b5adf8",
+  "input_tokens": 4831,
+  "answer": "You attended the Seattle International Film Festival approximately 4 months ago.",
+  "finish_reason": "eos"
+}

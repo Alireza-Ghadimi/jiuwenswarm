@@ -1,0 +1,17 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "tensor_case": "gpt4_6dc9b45b",
+  "tensor_sha256": "123895a858a578887e69d8e0353f043ecb9550df0b3d9c1ca3fe50f57acac798",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "fe8ff195d1b44cafa5e8c3b4e9490106",
+  "request": "memt|fe8ff195d1b44cafa5e8c3b4e9490106|query|538e1855a1a247f885763a97eb247fbf",
+  "prompt_sha256": "fc5d8193d9c2adb565f2d9ad554db9c3a75cf490e857bdf78fdd86972acb28e7",
+  "input_ids_sha256": "a4d5adc3bc2e595f830e36b11fc7e4b0c965094bf104ed327c4ddaa2c5dcd93d",
+  "input_tokens": 83,
+  "answer": "I do not have access to your personal chat history or memory of past events, so I cannot determine when you attended the Seattle International Film Festival.",
+  "finish_reason": "eos"
+}

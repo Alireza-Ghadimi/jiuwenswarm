@@ -1,0 +1,10 @@
+{
+  "question_id": "0a995998",
+  "hypothesis": "The number of items you need to pick up or return depends entirely on your specific order or transaction, as there is no fixed universal quantity.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "7d0977c5250d458a9e5c33e528dda4ea"
+}

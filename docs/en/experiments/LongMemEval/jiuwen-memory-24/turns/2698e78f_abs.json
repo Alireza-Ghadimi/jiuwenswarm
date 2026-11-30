@@ -1,0 +1,19 @@
+{
+  "question_id": "2698e78f_abs",
+  "question": "Retrieved memories:\n[\"The user sees Dr. Smith every week.\", \"Michael is going through tough times.\", \"On 2023-05-24, the user chose to watch 'To All the Boys: P.S. I Still Love You' for the movie night.\", \"The user has a weekly yoga class.\", \"The user finds it disappointing that female characters are often subjected to sexualization in the Metal Gear series.\", \"The user finds it frustrating to see female characters reduced to objects of male desire in video games.\", \"The user is particularly interested in improving string bending technique.\", \"On 2023-05-23, the user asked for recommendations for things to do in Chicago during free time between conference sessions.\", \"On 2023-05-23, the user plans to schedule a call with Laura this week to see how she is doing.\", \"On 2023-05-23, the user plans to send Michael a message to check in and see if he needs any help.\"]\n\nQuestion: How often do I see Dr. Johnson?",
+  "hypothesis": "I do not know.",
+  "conversation_id": "lme-nomem-33c51c2980a941949abb79be1147ccf5",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "2bbb70ccf24344b98805b4265dce6fc9",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 272,
+    "total_tokens": 278,
+    "completion_tokens": 6,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.483,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

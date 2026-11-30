@@ -1,0 +1,10 @@
+{
+  "question_id": "4bc144e2",
+  "hypothesis": "I do not have access to your personal financial records or transaction history, so I cannot determine how much you spent on a car wash and parking ticket.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "25e2b243897c4a97bf8253a054da76b5"
+}

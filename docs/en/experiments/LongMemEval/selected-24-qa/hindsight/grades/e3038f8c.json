@@ -1,0 +1,10 @@
+{
+  "question_id": "e3038f8c",
+  "hypothesis": "You have a total of 99 rare items, comprising 57 rare vinyl records, 25 rare coins, 12 rare figurines, and 5 rare books.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "14e2e9ffec6148d1af1da52016f342a6"
+}

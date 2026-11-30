@@ -1,0 +1,19 @@
+{
+  "question_id": "22d2cb42",
+  "question": "Where did I get my guitar serviced?",
+  "hypothesis": "I do not have access to your personal history or records, so I cannot know where you had your guitar serviced.",
+  "conversation_id": "lme-nomem-30c6c6b108bb4f878b53fa79a80ed113",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "5c82dac5b86b476ba95e60fd559b74cf",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 34,
+    "total_tokens": 58,
+    "completion_tokens": 24,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.92,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

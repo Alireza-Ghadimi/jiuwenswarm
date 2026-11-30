@@ -1,0 +1,10 @@
+{
+  "question_id": "bb7c3b45",
+  "hypothesis": "I do not have access to your personal purchase history or transaction details, so I cannot determine how much you saved on the Jimmy Choo heels.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "089b2ec869c342ff85f3a9fcefb966b2"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "d682f1a2",
+  "hypothesis": "I do not have access to your personal history or past activities, so I cannot determine how many food delivery services you have used.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0fd74684419c4a28bb50a045f86b2277"
+}

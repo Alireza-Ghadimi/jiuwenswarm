@@ -1,0 +1,19 @@
+{
+  "question_id": "c8090214_abs",
+  "question": "How many days before I bought my iPad did I attend the Holiday Market?",
+  "hypothesis": "The question cannot be answered because the specific dates for when you bought your iPad and attended the Holiday Market are not provided.",
+  "conversation_id": "lme-nomem-8224aa9169e944cf8ffe27555acf72c8",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "bc8c57ca09ab4621bef2a3ac6ff02bd6",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 66,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.974,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "eeda8a6d_abs",
+  "question": "How many fish are there in my 30-gallon tank?",
+  "hypothesis": "It is impossible to determine the number of fish in your tank without knowing what you have specifically added, as this depends entirely on your personal choices and the species' adult size.",
+  "conversation_id": "lme-nomem-dd87bcdc21ee4e7e9eaaf45de688afca",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "212d6d469df24d8ebf3b4e982866c10f",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 40,
+    "total_tokens": 76,
+    "completion_tokens": 36,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.344,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

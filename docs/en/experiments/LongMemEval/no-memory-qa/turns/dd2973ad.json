@@ -1,0 +1,19 @@
+{
+  "question_id": "dd2973ad",
+  "question": "What time did I go to bed on the day before I had a doctor's appointment?",
+  "hypothesis": "I do not have access to your personal schedule or history, so I cannot determine what time you went to bed.",
+  "conversation_id": "lme-nomem-0e0a4ecc6752440f8832a88aa0f98cf3",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "75ab8edd71be470a8390213fe6cdfffe",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 44,
+    "total_tokens": 68,
+    "completion_tokens": 24,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.965,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

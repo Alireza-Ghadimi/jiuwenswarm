@@ -1,0 +1,17 @@
+{
+  "question_id": "0977f2af",
+  "tensor_case": "0977f2af",
+  "tensor_sha256": "125c6325bd42095ae751ae26bcbf2b3d4e531a8a5e5767b6c848df32ee62eaf6",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "88e623b6e5eb44acbc0c8c4c1c93a631",
+  "request": "memt|88e623b6e5eb44acbc0c8c4c1c93a631|query|cb8d35c514744a1abc78f87f1bc0e0b3",
+  "prompt_sha256": "dfc7ef77fca20aa0d6f2a27957af04f219beec05764114d395e71a4d10d3ff4b",
+  "input_ids_sha256": "0108d4da248388fdae0135d24b86791e5339c9b82e2fb4ae68334301fd8e826b",
+  "input_tokens": 85,
+  "answer": "You invested in a **blender** before getting the Air Fryer.",
+  "finish_reason": "eos"
+}

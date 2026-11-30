@@ -1,0 +1,10 @@
+{
+  "question_id": "0977f2af",
+  "hypothesis": "The provided conversation does not mention any kitchen gadgets or investments made before the Air Fryer.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "8ab8f08bb9d7448d92bb20ba54f5a695"
+}

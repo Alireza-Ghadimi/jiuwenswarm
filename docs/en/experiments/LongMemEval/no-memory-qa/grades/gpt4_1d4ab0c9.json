@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_1d4ab0c9",
+  "hypothesis": "I cannot answer this question because you have not provided the specific dates for when you started watering your herb garden and when you harvested your first batch.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a237f3dfb393402f97a40883020924f0"
+}

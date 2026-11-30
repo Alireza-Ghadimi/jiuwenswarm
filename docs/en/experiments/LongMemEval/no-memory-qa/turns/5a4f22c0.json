@@ -1,0 +1,19 @@
+{
+  "question_id": "5a4f22c0",
+  "question": "What company is Rachel, an old colleague from my previous company, currently working at?",
+  "hypothesis": "I do not have access to your personal information or professional history, so I cannot identify who Rachel is or where she currently works.",
+  "conversation_id": "lme-nomem-56f73db32a1943e7b4e8f96d2150d3f7",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "3ff758285d8e43dd8ea430431cf34c99",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 43,
+    "total_tokens": 70,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.039,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

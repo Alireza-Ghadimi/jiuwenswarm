@@ -1,0 +1,19 @@
+{
+  "question_id": "6ae235be",
+  "question": "I remember you told me about the refining processes at CITGO's three refineries earlier. Can you remind me what kind of processes are used at the Lake Charles Refinery?",
+  "hypothesis": "The Lake Charles Refinery primarily utilizes fluid catalytic cracking, hydrocracking, and coking processes to convert heavy crude oils into high-value transportation fuels and petrochemical feedstocks.",
+  "conversation_id": "lme-nomem-781031c01e614bdca97e6a616edb9fdb",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "c1f5a854f9b740b0b7c76e08a212b5cb",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 61,
+    "total_tokens": 99,
+    "completion_tokens": 38,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.446,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

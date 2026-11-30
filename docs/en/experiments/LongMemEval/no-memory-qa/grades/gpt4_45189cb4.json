@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_45189cb4",
+  "hypothesis": "I do not have access to your personal viewing history, so I cannot determine the order of the sports events you watched in January.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "abcee375394a481d9d17f0fd4312a2ad"
+}

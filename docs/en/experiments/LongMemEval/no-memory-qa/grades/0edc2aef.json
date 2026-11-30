@@ -1,0 +1,10 @@
+{
+  "question_id": "0edc2aef",
+  "hypothesis": "I would need more details about your budget, preferred location (such as South Beach or Downtown), and specific interests to provide an accurate hotel recommendation.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "c04720d6c63f4503a8a3f634fea4e46d"
+}

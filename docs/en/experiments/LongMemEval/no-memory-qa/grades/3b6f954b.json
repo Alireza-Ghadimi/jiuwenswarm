@@ -1,0 +1,10 @@
+{
+  "question_id": "3b6f954b",
+  "hypothesis": "I do not have access to your personal history or records, so I cannot know where you attended your study abroad program.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a449dd68e8f944619f920323ba0e4e3d"
+}

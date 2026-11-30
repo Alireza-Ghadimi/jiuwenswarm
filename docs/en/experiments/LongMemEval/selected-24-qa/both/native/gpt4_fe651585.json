@@ -1,0 +1,13 @@
+{
+  "native_session": "a67d0ebd794a4eb6bdad98017e3ee3ec",
+  "request_id": "memt|a67d0ebd794a4eb6bdad98017e3ee3ec|query|d280c1bf3e0f475c94a25b0c3bf277e0",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "2150c161ff2e13a2473f800abd05e2bc081f9c0375d466a36ebf77eb8866cabe",
+  "memory_updated": false,
+  "input_tokens": 4603,
+  "output_tokens": 43,
+  "answer": "Alex became a parent first. Alex adopted a baby girl in January 2023, while Rachel's twins, Jackson and Julia, were born on February 12, 2023.",
+  "finish_reason": "eos",
+  "prompt_sha256": "205f389521bf522f87d2671bd58aaae05f1448fe9752c3f53831ddbc61f7f57c"
+}

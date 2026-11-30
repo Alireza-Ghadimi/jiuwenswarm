@@ -1,0 +1,8 @@
+{
+  "case": "a3332713",
+  "chat": "session-031",
+  "question": "What is the total amount I spent on gifts for my coworker and brother?",
+  "answer": "The total amount spent on gifts for your coworker and brother is $175.",
+  "tensor_sha256": "f6d494aa1968223bfa5bfa7c31f2c7e9dd23cf796c973590f1d94e29532b1dc5",
+  "request": "memt|865266111f70411e818d7168265bc5a7|query|ff2da7bed29d4227bdfae2bd9255ff1f"
+}

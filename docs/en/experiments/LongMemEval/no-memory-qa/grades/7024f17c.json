@@ -1,0 +1,10 @@
+{
+  "question_id": "7024f17c",
+  "hypothesis": "I do not have access to your personal activity logs or history, so I cannot determine how many hours of jogging and yoga you did last week.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "20238a10c2ff401a9c67664f46b38d32"
+}

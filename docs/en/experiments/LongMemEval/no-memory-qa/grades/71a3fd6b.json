@@ -1,0 +1,10 @@
+{
+  "question_id": "71a3fd6b",
+  "hypothesis": "The phone number for the Speyer Tourism Board is +49 7222 92020.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "901050c6264142c08cb668645501b778"
+}

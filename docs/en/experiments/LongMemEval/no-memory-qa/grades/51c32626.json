@@ -1,0 +1,10 @@
+{
+  "question_id": "51c32626",
+  "hypothesis": "I do not have access to your personal records or submission history, so I cannot determine when you submitted your research paper.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "969970fb4981450a83f1742164252104"
+}

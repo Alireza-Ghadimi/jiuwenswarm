@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_85da3956",
+  "question": "How many weeks ago did I attend the 'Summer Nights' festival at Universal Studios Hollywood?",
+  "hypothesis": "I do not have access to your personal attendance records or history, so I cannot determine when you attended the 'Summer Nights' festival.",
+  "conversation_id": "lme-nomem-0c14795896e849d1af6646b56072a276",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "d9797a516cb24f4e9a1926f50e642d6b",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 44,
+    "total_tokens": 72,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.084,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

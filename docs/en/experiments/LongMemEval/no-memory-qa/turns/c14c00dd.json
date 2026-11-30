@@ -1,0 +1,19 @@
+{
+  "question_id": "c14c00dd",
+  "question": "What brand of shampoo do I currently use?",
+  "hypothesis": "I do not have access to your personal information or physical surroundings, so I cannot know what brand of shampoo you currently use.",
+  "conversation_id": "lme-nomem-6fbcd71e12a0447fbf811878438bb281",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "8b56e2a45ed84d6b9b4be48a48f77a7e",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 35,
+    "total_tokens": 61,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.011,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

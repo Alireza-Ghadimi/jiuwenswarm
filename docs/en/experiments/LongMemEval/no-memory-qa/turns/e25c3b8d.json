@@ -1,0 +1,19 @@
+{
+  "question_id": "e25c3b8d",
+  "question": "How much did I save on the designer handbag at TK Maxx?",
+  "hypothesis": "I do not have access to your personal purchase history or receipts, so I cannot determine how much you saved on your specific transaction.",
+  "conversation_id": "lme-nomem-fd782a36c9674ce08afecd777882a503",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "96dc68b28a9a4138b05cf32cb02cd3e5",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 68,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.072,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

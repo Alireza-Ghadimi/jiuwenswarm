@@ -1,0 +1,11 @@
+[Unit]
+Description=Report LongMemEval Small benchmark progress every two hours
+
+[Timer]
+OnCalendar=*-*-* 01,03,05,07,09,11,13,15,17,19,21,23:50:00 UTC
+Persistent=true
+AccuracySec=1s
+Unit=lme-small-email.service
+
+[Install]
+WantedBy=timers.target

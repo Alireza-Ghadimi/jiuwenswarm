@@ -1,0 +1,8 @@
+{
+  "question_id": "42ec0761",
+  "answer": "I do not have access to your personal inventory or physical surroundings, so I cannot determine if you have a spare screwdriver.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "08fd531a650c476f993b028a7c8d5baf"
+}

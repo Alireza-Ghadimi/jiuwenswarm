@@ -1,0 +1,10 @@
+{
+  "question_id": "c960da58",
+  "hypothesis": "I do not have access to your personal Spotify account data, so I cannot tell you how many playlists you have.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "383955c71478468e875ed82460ac8071"
+}

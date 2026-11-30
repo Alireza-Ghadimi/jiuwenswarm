@@ -1,0 +1,28 @@
+{
+  "protocol": "text-only, first trajectory, unscored engineering probe",
+  "trajectory_id": "00332982",
+  "prefix_states": 6,
+  "document_tokens": 34129,
+  "snapshot": "/home/alirezaghadimi/.cache/mem-jiuwen/state/lme-v2-probe-5112d4741f23401b959ffd0ca842ad80.safetensors",
+  "chunk_tokens": 2048,
+  "ingest_s": 11.548167488945182,
+  "bytes": 41944024,
+  "sha256": "9f8b47c393add2c141d7b8ebe5589812cc60e936758d7526bb7a90ffcd6e2e3e",
+  "probe_question": "What is the exact title of the company protocol named in the recorded task goal? Give only its title. If the history does not specify the title, answer UNKNOWN.",
+  "empty": {
+    "answer": "UNKNOWN",
+    "input_tokens": 45,
+    "query_s": 0.18843698099954054
+  },
+  "restored": {
+    "answer": "Company Protocol \"Work Assignment: Assign Incidents to Relevant Agents\"",
+    "input_tokens": 45,
+    "query_s": 0.636094301007688
+  },
+  "openjiuwen_tui_helper": {
+    "answer": "Company Protocol \"Assign Work: Assign Incidents to Relevant Agents\"",
+    "restored": true,
+    "saved_copy": true
+  },
+  "frozen_snapshot_unchanged": true
+}

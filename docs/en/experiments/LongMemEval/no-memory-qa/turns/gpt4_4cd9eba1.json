@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_4cd9eba1",
+  "question": "How many weeks have I been accepted into the exchange program when I started attending the pre-departure orientation sessions?",
+  "hypothesis": "The provided text does not contain information regarding the specific timeline of your acceptance or the start of pre-departure orientation sessions.",
+  "conversation_id": "lme-nomem-ac42433a515540bbacd056e18b036903",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "7915ee99e5a84c5b908bab21b0fff5c5",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 49,
+    "total_tokens": 75,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.018,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

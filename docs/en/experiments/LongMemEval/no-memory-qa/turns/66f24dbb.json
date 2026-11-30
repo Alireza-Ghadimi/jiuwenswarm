@@ -1,0 +1,19 @@
+{
+  "question_id": "66f24dbb",
+  "question": "What did I buy for my sister's birthday gift?",
+  "hypothesis": "I do not have access to your personal history or past conversations, so I cannot know what you bought for your sister's birthday gift.",
+  "conversation_id": "lme-nomem-8eb9132959b646f5ae24b0015888ecae",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "3e3eb901ed7c4570b2738ac02af19cb3",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 65,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.036,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

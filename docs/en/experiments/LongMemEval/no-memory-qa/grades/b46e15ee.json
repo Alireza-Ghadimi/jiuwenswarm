@@ -1,0 +1,10 @@
+{
+  "question_id": "b46e15ee",
+  "hypothesis": "I do not have access to your personal history or past activities, so I cannot know which charity event you participated in a month ago.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "fc4f220cfcfa49eabab10078fe4cb3e7"
+}

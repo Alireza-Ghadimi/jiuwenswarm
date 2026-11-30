@@ -1,0 +1,10 @@
+{
+  "question_id": "195a1a1b",
+  "hypothesis": "You can unwind in the evening by reading a book, taking a relaxing bath, practicing light yoga, or enjoying a quiet meal with friends or family.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "d4f95fd8275d466cb14d6df8eecfb379"
+}

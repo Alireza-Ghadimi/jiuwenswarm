@@ -1,0 +1,19 @@
+{
+  "question_id": "09d032c9",
+  "question": "I've been having trouble with the battery life on my phone lately. Any tips?",
+  "hypothesis": "To improve your phone's battery life, reduce screen brightness, disable background app refresh, and enable battery saver mode.",
+  "conversation_id": "lme-nomem-21021770efcc4723a79e0206813cf8fd",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "da2f47c32c6b441dbc285fdcc70fd5f4",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 43,
+    "total_tokens": 67,
+    "completion_tokens": 24,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.941,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

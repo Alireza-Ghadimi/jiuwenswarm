@@ -1,0 +1,10 @@
+{
+  "question_id": "b320f3f8",
+  "hypothesis": "I cannot determine what type of action figure you bought because you have not provided any details about the item.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "73a8f2cbca1b4b748556db35c687fa33"
+}

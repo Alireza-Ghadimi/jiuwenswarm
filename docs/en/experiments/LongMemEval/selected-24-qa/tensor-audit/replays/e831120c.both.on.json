@@ -1,0 +1,18 @@
+{
+  "question_id": "e831120c",
+  "tensor_case": "e831120c",
+  "tensor_sha256": "2e1e43fb0d45dbb0c7ee93d70b53a16e597ef039ce3d2ce6e9bef72accdd13ea",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "8ae55434122949a2aba952e742e4212d",
+  "request": "memt|8ae55434122949a2aba952e742e4212d|query|5fe4bb6b625e472a949c26fb4cc63761",
+  "prompt_sha256": "f446ee3381a2993ffc658852b7cb88e5c30a1aeec1ccdc1598f04c78d6bb33a0",
+  "input_ids_sha256": "b317d44eb1e102833f4fb07faffdb0c328a0d02dbb4b48207a4e70c5b316b417",
+  "input_tokens": 4828,
+  "answer": "It took you approximately two weeks to watch all the Marvel Cinematic Universe movies and about a week and a half to watch the main Star Wars films.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

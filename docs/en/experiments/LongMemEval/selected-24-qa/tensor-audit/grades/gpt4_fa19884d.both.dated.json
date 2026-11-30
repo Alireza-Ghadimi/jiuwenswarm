@@ -1,0 +1,8 @@
+{
+  "question_id": "gpt4_fa19884d",
+  "answer": "Based on the chat history, you started listening to **Jinsang** last Friday (March 17, 2023).",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "f86044f317d846c49b9609ce33db090d"
+}

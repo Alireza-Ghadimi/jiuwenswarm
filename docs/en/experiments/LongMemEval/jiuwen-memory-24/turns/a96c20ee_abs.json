@@ -1,0 +1,19 @@
+{
+  "question_id": "a96c20ee_abs",
+  "question": "Retrieved memories:\n[\"On 2023-05-25, the user asked for a recommended filter for a 5-gallon shrimp tank.\", \"The user has been feeling restless for a few months.\", \"The recommended size for a Twitter card image is 1200x628 pixels.\", \"The user moved to Denver for work a few months ago.\", \"On 2023-05-25, the user asked for the recommended substrate for a shrimp tank, specifying a preference for something gentle on cherry shrimp that prevents excessive digging or burrowing.\", \"On 2023-05-26, the user decided to include a personalized gift tag with a sweet message for the niece's gift and asked for suggestions for the tag or message.\", \"The user decided to go for a staggered setup for the new wheels and tires for drifting, having seen professional drifters use it and because it looks aggressive.\", \"The user is interested in which Assyrian texts have survived to the present day.\", \"On 2023-05-26, the user purchased a scented candle for $20 during an online shopping spree and considers it a potential gift for their niece.\", \"On 2023-05-26, the user asked for recommendations for a gaming mouse to complement their PS5 and gaming style.\"]\n\nQuestion: At which university did I present a poster for my undergrad course research project?",
+  "hypothesis": "I do not know.",
+  "conversation_id": "lme-nomem-ea6684227cb14b30b219aa1a3a238cb4",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "5978079a67f0482b8bbc4e1c55ccf14f",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 346,
+    "total_tokens": 352,
+    "completion_tokens": 6,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.515,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "51a45a95",
+  "hypothesis": "I do not have access to your personal purchase history or transaction records, so I cannot determine where you redeemed a coupon.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "727ac3a92ec04c14b1a051dfe3297631"
+}

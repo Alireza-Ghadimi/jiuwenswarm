@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_e414231f",
+  "hypothesis": "I do not have access to your personal history or activities, so I cannot know which bike you fixed or serviced last weekend.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "865df201d3e240d683705f3098d33451"
+}

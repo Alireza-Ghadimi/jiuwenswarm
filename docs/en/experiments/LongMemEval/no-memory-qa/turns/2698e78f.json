@@ -1,0 +1,19 @@
+{
+  "question_id": "2698e78f",
+  "question": "How often do I see my therapist, Dr. Smith?",
+  "hypothesis": "I do not have access to your personal medical records or appointment schedule, so you should check your calendar, email confirmations, or contact Dr. Smith's office directly to determine your specific appointment frequency.",
+  "conversation_id": "lme-nomem-e255e6a1494148c9b4f557031cb0a6fe",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "7cef17560c6c428d84f54ae59905b96e",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 38,
+    "total_tokens": 79,
+    "completion_tokens": 41,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.539,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

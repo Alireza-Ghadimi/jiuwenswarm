@@ -1,0 +1,10 @@
+{
+  "question_id": "36b9f61e",
+  "hypothesis": "I do not have access to your personal financial records or transaction history, so I cannot determine how much you have spent on luxury items.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "f45af1178b3346baa3e1d6bc929fdb8e"
+}

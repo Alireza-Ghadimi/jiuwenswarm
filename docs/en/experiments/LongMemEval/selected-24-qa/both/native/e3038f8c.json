@@ -1,0 +1,13 @@
+{
+  "native_session": "8cdd44443082407bac13a2b03ce81a84",
+  "request_id": "memt|8cdd44443082407bac13a2b03ce81a84|query|d217bb265f9343ef864626b737e74321",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "19f2b0d7c3f6306c0250de59b09fce30bd404a5ec74b1f490882a68c8bcd00cb",
+  "memory_updated": false,
+  "input_tokens": 4662,
+  "output_tokens": 88,
+  "answer": "Based on the information provided in your history, you have a total of **96** rare items:\n\n*   **57** rare vinyl records\n*   **25** rare coins\n*   **12** rare figurines\n*   **5** valuable books\n\n(Note: The 1967 *Sgt. Pepper's* record is included in the count of 57 vinyl records.)",
+  "finish_reason": "eos",
+  "prompt_sha256": "5857e4e538c58024b59a09dda87bcbb455d83df36ce10c508e642740fc2d91a3"
+}

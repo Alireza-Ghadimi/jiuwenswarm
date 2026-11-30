@@ -1,0 +1,13 @@
+{
+  "native_session": "b73ef4d4f8224dc7adafe02b17a22818",
+  "request_id": "memt|b73ef4d4f8224dc7adafe02b17a22818|query|66b96676d7b747739b98f1980d307d62",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "4ae107f03d43e365a635d21431461de96fe2fc714b228847f0fb07866dc7a5a3",
+  "memory_updated": false,
+  "input_tokens": 4626,
+  "output_tokens": 32,
+  "answer": "You have tried one Italian restaurant in your city, which is the one you have been meaning to try that is known for its chicken tikka masala.",
+  "finish_reason": "eos",
+  "prompt_sha256": "3d5312dce8f23847e554d28298849259ad2ce644e1366eec04e3cb9d530dc638"
+}

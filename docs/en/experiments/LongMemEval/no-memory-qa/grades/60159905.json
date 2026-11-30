@@ -1,0 +1,10 @@
+{
+  "question_id": "60159905",
+  "hypothesis": "I do not have access to your personal schedule or attendance records, so I cannot determine how many dinner parties you have attended.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "007076c2b278445485d53279bbe71dce"
+}

@@ -1,0 +1,17 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "question": "How many months ago did I attend the Seattle International Film Festival?",
+  "hypothesis": "You attended the Seattle International Film Festival 0 months ago, as the session took place on 2021/06/01.",
+  "conversation_id": "lme-nomem-e34eccaa8e98468ba097b7e2b335e99c",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|2192fb2e268b4b7284cd324f14c8d06b|query|a24497e5eff240f69778415bcdd8fda3",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 31,
+    "total_tokens": 70
+  },
+  "seconds": 2.517,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

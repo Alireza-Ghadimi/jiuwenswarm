@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_e05b82a6",
+  "hypothesis": "I do not have access to your personal attendance records or activity history, so I cannot determine how many times you rode rollercoasters.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "52ec75c98f2c40518bc2b199c5b92340"
+}

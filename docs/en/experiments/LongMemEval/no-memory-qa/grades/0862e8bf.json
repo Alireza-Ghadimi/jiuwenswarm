@@ -1,0 +1,10 @@
+{
+  "question_id": "0862e8bf",
+  "hypothesis": "I do not have access to your personal information, so I do not know the name of your cat.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a7c07bd9589a452fa755a38ca4f76fac"
+}

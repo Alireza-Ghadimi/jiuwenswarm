@@ -1,0 +1,17 @@
+{
+  "question_id": "a3332713",
+  "tensor_case": "27016adc",
+  "tensor_sha256": "223752702df339fb081b3b628258e5ee352ebdc2fd719b96829c3a4c813247f4",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "b5f60dec11794df397b55d01ae42ab83",
+  "request": "memt|b5f60dec11794df397b55d01ae42ab83|query|cbd2136a84c8439b88b034269567ea72",
+  "prompt_sha256": "314ecb36e69c4027ab2476c8982f1272261a25d769ece7ce5c342410b77724fc",
+  "input_ids_sha256": "2042365fc2692c5295281381496da26097ca968f870a0a3ca24c74a2d17d5ced",
+  "input_tokens": 42,
+  "answer": "The total amount spent on gifts for your coworker and brother is $100.",
+  "finish_reason": "eos"
+}

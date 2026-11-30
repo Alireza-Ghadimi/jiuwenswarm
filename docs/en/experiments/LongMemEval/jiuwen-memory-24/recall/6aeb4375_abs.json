@@ -1,0 +1,56 @@
+{
+  "question": "How many Italian restaurants have I tried in my city?",
+  "case": "6aeb4375_abs",
+  "evidence": [
+    {
+      "unit_id": "4037c306-72fe-4328-ba7e-6f27d6124424",
+      "score": 0.13333333333333333,
+      "content": "The user is interested in the significance of the Holy Trinity in Catholicism."
+    },
+    {
+      "unit_id": "62d4f382-245a-4fb4-9c5d-7f6064268a41",
+      "score": 0.125,
+      "content": "The user is interested in whether other Christian denominations believe in the Holy Trinity."
+    },
+    {
+      "unit_id": "1e61916c-9b6f-4c42-b01c-c006db8b12ff",
+      "score": 0.125,
+      "content": "The user is located in California."
+    },
+    {
+      "unit_id": "86ab8ba4-45ef-4a38-9ebc-76878f94b314",
+      "score": 0.11764705882352941,
+      "content": "The user is interested in future events that will have a significant impact on society."
+    },
+    {
+      "unit_id": "5fd49f63-3293-4008-9254-64d24ae59a3e",
+      "score": 0.1111111111111111,
+      "content": "The user is interested in the role of a presales engineer in the hi-tech industry, specifically in SaaS software and cloud computing."
+    },
+    {
+      "unit_id": "c806764f-f713-4ba1-a956-2b4bca711633",
+      "score": 0.1111111111111111,
+      "content": "The user is interested in why the Holy Spirit is considered a person in the Trinity."
+    },
+    {
+      "unit_id": "2ad88cf5-f4be-4d05-8b8e-9e14f9f3a441",
+      "score": 0.1111111111111111,
+      "content": "The user is interested in whether marijuana legalization has led to an increase in crime rates."
+    },
+    {
+      "unit_id": "abef4653-8560-47b6-b2c1-06f4d49a1a35",
+      "score": 0.10714285714285714,
+      "content": "On 2023-05-20, the user stated they have tried three different Korean restaurants recently, each with a unique flavor and style."
+    },
+    {
+      "unit_id": "c6af599c-c383-4bee-a545-9ae64e075df1",
+      "score": 0.10526315789473684,
+      "content": "The user is interested in recommendations for software development companies that specialize in designing software for businesses."
+    },
+    {
+      "unit_id": "fbfed69b-fc63-404c-aff6-e8cdd6830190",
+      "score": 0.09523809523809523,
+      "content": "The user is an avid eBirder ranked 10th in their county for the number of species seen in 2023."
+    }
+  ]
+}

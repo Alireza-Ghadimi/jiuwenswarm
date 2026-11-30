@@ -1,0 +1,18 @@
+{
+  "question_id": "720133ac",
+  "tensor_case": "720133ac",
+  "tensor_sha256": "5ebb984e6ad1356dfcaff23ccd13897ed7f7a2dcc00ae63f55b8db21d5b77b4d",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "452d11a7759f4b11b00a390b0be24610",
+  "request": "memt|452d11a7759f4b11b00a390b0be24610|query|8a7a26df2d7a493c89b5f6c46b9eb5aa",
+  "prompt_sha256": "b034f6912b10c339ce60b07f1c3e05a4f7ffc5108c00403b7832304e60bf5818",
+  "input_ids_sha256": "a5844057ac352c83131c8b59c61a69111c73821cd1e3c980c326b5d76f17772f",
+  "input_tokens": 40,
+  "answer": "The total cost is $100, calculated by adding the $75 vet visit fee to the $25 flea medication.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

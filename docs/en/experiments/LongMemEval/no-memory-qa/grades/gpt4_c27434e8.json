@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_c27434e8",
+  "hypothesis": "I do not have access to your personal history or project logs, so I cannot determine which model you started first.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a47916854a13417ebad8fb116f4b8ce0"
+}

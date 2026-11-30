@@ -1,0 +1,10 @@
+{
+  "question_id": "77eafa52",
+  "hypothesis": "I cannot answer this question because you have not provided the initial quote amount or the final amount paid.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "73da658d9d474d2398369b5033a69d8a"
+}

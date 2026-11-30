@@ -1,0 +1,10 @@
+{
+  "question_id": "a2f3aa27",
+  "hypothesis": "I do not have access to your personal Instagram account or real-time data, so I cannot tell you how many followers you currently have.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "5398b4357ad54988aa0221aaa5547c58"
+}

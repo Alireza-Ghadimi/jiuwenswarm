@@ -1,0 +1,17 @@
+{
+  "question_id": "a96c20ee_abs",
+  "tensor_case": "a96c20ee_abs",
+  "tensor_sha256": "bce47bf5e779e9720509952bba836242c1965c906ed0ace19bd74675f8810ff0",
+  "arm": "hindsight",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "97dce8926bec404da04d0f79c2305659",
+  "request": "memt|97dce8926bec404da04d0f79c2305659|query|f08ae83e9f5c477ca2ebf64189fbdc39",
+  "prompt_sha256": "cbe7f33968ab3011dab42d516a7a27df39844ead6c05cbb461701fc0584cab57",
+  "input_ids_sha256": "33d8150c8a0af882f66b56e59853ecbfb3f7090368a6b5a8f554970d50ff5a1a",
+  "input_tokens": 4731,
+  "answer": "The provided memory does not contain information about the user presenting a poster for an undergrad course research project; it only records that the user presented a poster on thesis research about education technology at their first research conference at Harvard University in Summer 2023.",
+  "finish_reason": "eos"
+}

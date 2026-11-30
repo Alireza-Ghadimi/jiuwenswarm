@@ -1,0 +1,10 @@
+{
+  "question_id": "c2ac3c61",
+  "hypothesis": "I do not have access to your personal account history or learning records, so I cannot determine how many online courses you have completed.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "816bac9d45d6455089c16bfa0fa965f7"
+}

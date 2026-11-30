@@ -1,0 +1,17 @@
+{
+  "question_id": "720133ac",
+  "question": "What is the total cost of Lola's vet visit and flea medication?",
+  "hypothesis": "The total cost is $35, calculated by adding the $25 for the flea and tick prevention medication to the $10 for the vet visit.",
+  "conversation_id": "lme-nomem-40c27db0072548f0be6a974646ecf7e6",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|5d2b1a1bdb3c46e88eaf02ede6874a6e|query|90bb77267cc94bf0b688435ced075db7",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 40,
+    "completion_tokens": 33,
+    "total_tokens": 73
+  },
+  "seconds": 2.443,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

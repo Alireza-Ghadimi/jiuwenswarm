@@ -1,0 +1,10 @@
+{
+  "question_id": "28dc39ac",
+  "hypothesis": "I do not have access to your personal gaming history or device data, so I cannot calculate the total number of hours you have spent playing games.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "4bcb0acfca60494f8ccc8fea40cbb025"
+}

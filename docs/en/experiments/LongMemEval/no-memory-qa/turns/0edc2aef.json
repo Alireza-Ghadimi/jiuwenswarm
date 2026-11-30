@@ -1,0 +1,19 @@
+{
+  "question_id": "0edc2aef",
+  "question": "Can you suggest a hotel for my upcoming trip to Miami?",
+  "hypothesis": "I would need more details about your budget, preferred location (such as South Beach or Downtown), and specific interests to provide an accurate hotel recommendation.",
+  "conversation_id": "lme-nomem-b2df4b4b07b3440f851924db97cdade1",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "13ce999db06e4521b259f45adad475b4",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 38,
+    "total_tokens": 68,
+    "completion_tokens": 30,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.144,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

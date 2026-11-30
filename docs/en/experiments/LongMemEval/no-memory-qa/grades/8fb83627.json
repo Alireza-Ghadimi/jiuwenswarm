@@ -1,0 +1,10 @@
+{
+  "question_id": "8fb83627",
+  "hypothesis": "I do not have access to your personal reading history, so I cannot determine how many issues of National Geographic you have finished reading.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "944ab4b2b1fb40c6b7fb542a77345e41"
+}

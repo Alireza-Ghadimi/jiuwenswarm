@@ -1,0 +1,18 @@
+{
+  "question_id": "80ec1f4f_abs",
+  "tensor_case": "80ec1f4f_abs",
+  "tensor_sha256": "77944091a66ef9e83263a64eb7b8e367a20b5aad078209d2a19ba410f59e4297",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "7824a7c78bd948db9f790ae74809eecb",
+  "request": "memt|7824a7c78bd948db9f790ae74809eecb|query|277d43b464e2455f9cc00b0e4f290347",
+  "prompt_sha256": "29b81d14e5db41b8c8830fbf7ccfab25e62dadebe8b4e45c6aa9a3c1a6a27a17",
+  "input_ids_sha256": "c3156ee9adc69206bdbe465ab7698825008bfbc784b091f65f513d26ba96b6ef",
+  "input_tokens": 4776,
+  "answer": "The provided memory does not contain any records of museum or gallery visits in December.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

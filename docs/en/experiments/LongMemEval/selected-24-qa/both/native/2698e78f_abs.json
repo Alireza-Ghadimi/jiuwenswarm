@@ -1,0 +1,13 @@
+{
+  "native_session": "42e6b0b64afa458296fb9ecd67675735",
+  "request_id": "memt|42e6b0b64afa458296fb9ecd67675735|query|74e60e4c08064ea980cd915c671839d4",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "7e24b3118cf01abc7614255bd9f003463de01c76cced5ff196737aed33a0ae83",
+  "memory_updated": false,
+  "input_tokens": 4766,
+  "output_tokens": 17,
+  "answer": "You see Dr. Smith every week for help with boundary-setting and related issues.",
+  "finish_reason": "eos",
+  "prompt_sha256": "9a5cc9228c75b08a5ea5f4973d6092394087e4fb5084085c348144ef9c24196f"
+}

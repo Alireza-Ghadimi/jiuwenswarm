@@ -1,0 +1,10 @@
+{
+  "question_id": "720133ac",
+  "hypothesis": "The total cost is $100, calculated by adding the $50 vet visit fee to the $50 for flea medication.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "e9af2393e0b4456092e867d1fcb3b5c6"
+}

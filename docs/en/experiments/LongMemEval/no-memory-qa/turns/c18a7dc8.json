@@ -1,0 +1,19 @@
+{
+  "question_id": "c18a7dc8",
+  "question": "How many years older am I than when I graduated from college?",
+  "hypothesis": "I cannot answer this question because I do not know your current age or the year you graduated from college.",
+  "conversation_id": "lme-nomem-66359692fe5f4c3c8bd01077cf6f3a98",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "52d5cf199d724895a93536cdff3d4198",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 61,
+    "completion_tokens": 22,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.861,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

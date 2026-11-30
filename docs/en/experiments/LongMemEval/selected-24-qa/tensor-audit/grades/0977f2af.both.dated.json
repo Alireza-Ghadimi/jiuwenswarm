@@ -1,0 +1,8 @@
+{
+  "question_id": "0977f2af",
+  "answer": "You invested in a new Instant Pot before getting the Air Fryer.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "8e106c261ab84ba39f5defcb9ada44b7"
+}

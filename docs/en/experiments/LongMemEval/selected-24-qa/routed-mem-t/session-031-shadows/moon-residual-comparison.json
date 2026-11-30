@@ -1,0 +1,11 @@
+{
+  "gift_question": "What is the total amount I spent on gifts for my coworker and brother?",
+  "other_question": "Why does the Moon always show the same face to Earth?",
+  "screwdriver_alpha": 0.9807740086107809,
+  "moon_alpha": 0.9531559874456925,
+  "screwdriver_residual_max_reproduction_error": 0.0,
+  "screwdriver_residual_norm": 162.29336820353524,
+  "moon_residual_norm": 182.036238253939,
+  "residual_cosine": 0.5367765334223882,
+  "moon_residual_control_cosine": 4.884320934355904e-10
+}

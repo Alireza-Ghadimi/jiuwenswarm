@@ -1,0 +1,10 @@
+{
+  "question_id": "1b9b7252",
+  "hypothesis": "The website you are likely referring to is UCLA Mindful Awareness Research Center (MARC), which offers free guided meditations including \"The Mountain Meditation\" and \"The Body Scan Meditation.\"",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "88b2d1d48b7f49159bf9120c66ec3025"
+}

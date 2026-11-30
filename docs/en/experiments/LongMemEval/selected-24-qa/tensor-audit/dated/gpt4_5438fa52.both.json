@@ -1,0 +1,17 @@
+{
+  "question_id": "gpt4_5438fa52",
+  "tensor_case": "gpt4_5438fa52",
+  "tensor_sha256": "d11c1ec2cd4d9214e52e8c7dde50e4969a37f91d193efe8dcef181c9afcad717",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "de1805860ac348c786969b724105bfbb",
+  "request": "memt|de1805860ac348c786969b724105bfbb|query|e3f76b1b3b06439fa0f6fef0f3e642d6",
+  "prompt_sha256": "0846bc562ddda973a85d807f7729726ab1a6acab09cbcc72123fe6075d65d3d3",
+  "input_ids_sha256": "f5cf84d933dea450e7329cc273b142ed92a3b671d7e431727537186a40baaa4a",
+  "input_tokens": 4737,
+  "answer": "The cultural festival happened first, as it took place on May 26, 2023, while the Spanish classes had only been ongoing for three months as of May 2023.",
+  "finish_reason": "eos"
+}

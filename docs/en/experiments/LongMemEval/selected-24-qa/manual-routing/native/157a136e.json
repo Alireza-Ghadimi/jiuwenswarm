@@ -1,0 +1,13 @@
+{
+  "native_session": "f9fad5c978d04b248e3e87a2806895a3",
+  "request_id": "memt|f9fad5c978d04b248e3e87a2806895a3|query|f425ebbc6d7b4818a75942f5a7b1033f",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "c83f9e386f75d23dabe72d66eb94d18dc960de5670c6aee957cabe107e881cc5",
+  "memory_updated": false,
+  "input_tokens": 36,
+  "output_tokens": 27,
+  "answer": "The provided text does not contain information about your age or your grandma's age, so it is impossible to determine the age difference.",
+  "finish_reason": "eos",
+  "prompt_sha256": "7cf3c16a489671701fa7e723ecea3d874e9cc0da9aff09b7a7cdd6a49fcf9ae5"
+}

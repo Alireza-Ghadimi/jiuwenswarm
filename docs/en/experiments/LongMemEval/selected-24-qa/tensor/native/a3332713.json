@@ -1,0 +1,13 @@
+{
+  "native_session": "4224fbe0be35445eb4a5df607e48b9af",
+  "request_id": "memt|4224fbe0be35445eb4a5df607e48b9af|query|e5445c09666f4a458964a221d936e73b",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "4e5234124ef26a64c7bd914f86ce5ba42bce9f38dc250c1bf3a264a36eb54a8f",
+  "memory_updated": false,
+  "input_tokens": 42,
+  "output_tokens": 19,
+  "answer": "You spent a total of $200 on gifts for your coworker and brother.",
+  "finish_reason": "eos",
+  "prompt_sha256": "314ecb36e69c4027ab2476c8982f1272261a25d769ece7ce5c342410b77724fc"
+}

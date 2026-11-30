@@ -1,0 +1,56 @@
+{
+  "question": "Who became a parent first, Rachel or Alex?",
+  "case": "gpt4_fe651585",
+  "evidence": [
+    {
+      "unit_id": "d151fe81-7493-4d52-820d-8edb352de729",
+      "score": 0.2916666666666667,
+      "content": "Camping U Livanti has a restaurant serving Mediterranean cuisine, a snack bar, a bar, and a grocery store nearby."
+    },
+    {
+      "unit_id": "f8dcb9f8-caf6-45fc-837e-8b55ea380178",
+      "score": 0.28,
+      "content": "Camping Les Castors has a restaurant serving traditional Corsican cuisine, a bar, a snack bar, and a grocery store nearby."
+    },
+    {
+      "unit_id": "8dfde9eb-4084-4c08-b527-bab173332932",
+      "score": 0.2692307692307692,
+      "content": "Camping La Pinède has a restaurant serving Mediterranean cuisine, a pizzeria, a bar, and a grocery store on site."
+    },
+    {
+      "unit_id": "52c5bbbd-c451-47a6-a6de-480997b09e47",
+      "score": 0.25,
+      "content": "Camping Perla di Mare has a restaurant serving French and Corsican cuisine, a snack bar, a bar, and a grocery store on site."
+    },
+    {
+      "unit_id": "657d7cb3-aafa-42b0-8bcf-fdfedc16e3f1",
+      "score": 0.18181818181818182,
+      "content": "Camping Les Castors is located in the south of Corsica, ideal for families with young children, and offers a secure play area, kids' club, mini-farm, and a pool with a children's area."
+    },
+    {
+      "unit_id": "7b88210a-63a4-4557-931d-9c9dd0d96eea",
+      "score": 0.1590909090909091,
+      "content": "On 2023-03-17, the user caught a big walleye near a drop-off using a jig with a curly tail and a St. Croix rod, and also caught three smallmouth bass (two keepers)."
+    },
+    {
+      "unit_id": "f4c498e4-6c85-4631-8064-d27c9bc88211",
+      "score": 0.15384615384615385,
+      "content": "Astronauts on the International Space Station have access to a range of different types of food, including fresh fruits and vegetables, seafood, and specially prepared meals like shrimp cocktail and lasagna, though many meals are prepared using pre-packaged, dehydrated, or irradiated ingredients."
+    },
+    {
+      "unit_id": "a1c76280-ff24-48d6-bc41-b8e7514c8e95",
+      "score": 0.14814814814814814,
+      "content": "On 2023-07-03, the user liked and retweeted a post from a popular comedian, which resulted in gaining new followers."
+    },
+    {
+      "unit_id": "fd255c8e-aa3c-406e-be3e-1f34a5280733",
+      "score": 0.13043478260869565,
+      "content": "On 2023-03-10, the user caught a large walleye with friends Alex and Ryan at Lake Michigan."
+    },
+    {
+      "unit_id": "f2d95206-9b1e-4188-aafe-fcbfc97e145d",
+      "score": 0.12195121951219512,
+      "content": "On 2023-03-17, the user asked the assistant what the next steps in the party planning process are, specifically inquiring about sending out invitations, planning games and activities, or preparing party favors."
+    }
+  ]
+}

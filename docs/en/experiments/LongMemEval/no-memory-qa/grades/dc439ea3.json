@@ -1,0 +1,10 @@
+{
+  "question_id": "dc439ea3",
+  "hypothesis": "I did not mention a specific traditional game in our previous conversation, as powwows primarily feature competitive dance and drumming rather than games.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "5e903068da784d94ae837e3f8083d898"
+}

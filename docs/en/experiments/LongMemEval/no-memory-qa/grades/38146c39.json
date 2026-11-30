@@ -1,0 +1,10 @@
+{
+  "question_id": "38146c39",
+  "hypothesis": "Try adding a pinch of flaky sea salt on top or incorporating a tablespoon of browned butter to deepen the flavor and enhance the chocolate chips.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "e660467e18c54777b0e1ba2dc13da50e"
+}

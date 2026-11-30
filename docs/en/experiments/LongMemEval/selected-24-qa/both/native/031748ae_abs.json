@@ -1,0 +1,13 @@
+{
+  "native_session": "6fbf1f650c1343d786ea049c8811529c",
+  "request_id": "memt|6fbf1f650c1343d786ea049c8811529c|query|89f6b93b453c40049ccd7a7f113a201f",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "44dfae4e45b5e7cff07e15919b823cb5ab1e2e5b7d7ed2fb1626af597972e1ef",
+  "memory_updated": false,
+  "input_tokens": 4706,
+  "output_tokens": 10,
+  "answer": "You lead a team of 5 engineers.",
+  "finish_reason": "eos",
+  "prompt_sha256": "9051ff7a569c335a3c713e755278ccffa5c8a8478d8c73f14b433f8e43fc09a2"
+}

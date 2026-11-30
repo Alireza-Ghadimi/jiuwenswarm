@@ -1,0 +1,10 @@
+{
+  "question_id": "e3038f8c",
+  "hypothesis": "The provided text does not state the total number of rare items you own, only that you have a collection of rare items including a 1967 Sgt. Pepper's vinyl record and 12 rare coins.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "4868d7e9ed5644fd9a78a690746c2cb6"
+}

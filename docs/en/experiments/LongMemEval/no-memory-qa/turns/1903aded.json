@@ -1,0 +1,19 @@
+{
+  "question_id": "1903aded",
+  "question": "I think we discussed work from home jobs for seniors earlier. Can you remind me what was the 7th job in the list you provided?",
+  "hypothesis": "I do not have access to our previous conversation history, so I cannot recall the specific list or the seventh job mentioned earlier.",
+  "conversation_id": "lme-nomem-afcd7f65bda043878c2b414e7c2ecc53",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "fb9781bd252f4d0e9582cb4d5270fbab",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 55,
+    "total_tokens": 81,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.046,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "2698e78f_abs",
+  "hypothesis": "I do not have access to your personal schedule or medical records, so I cannot determine how often you see Dr. Johnson.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "611258052942468fa04103b6a92ffabf"
+}

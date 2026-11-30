@@ -1,0 +1,225 @@
+[
+  {
+    "case": "f685340e",
+    "original": {
+      "session-039": 1,
+      "session-002": 2
+    },
+    "same_export": true,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-039": 1,
+      "session-002": 4
+    }
+  },
+  {
+    "case": "7401057b",
+    "original": {
+      "session-029": 3,
+      "session-011": 6
+    },
+    "same_export": true,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-011": 1,
+      "session-029": 2
+    }
+  },
+  {
+    "case": "6a1eabeb",
+    "original": {
+      "session-040": 1,
+      "session-020": 4
+    },
+    "same_export": true,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-040": 1,
+      "session-020": 4
+    }
+  },
+  {
+    "case": "5c40ec5b",
+    "original": {
+      "session-017": 4,
+      "session-051": 19
+    },
+    "same_export": true,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-017": 1,
+      "session-051": 3
+    }
+  },
+  {
+    "case": "0977f2af",
+    "original": {
+      "session-021": 5,
+      "session-040": 10
+    },
+    "same_export": false,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-040": 5,
+      "session-021": 11
+    }
+  },
+  {
+    "case": "gpt4_5438fa52",
+    "original": {
+      "session-025": 1,
+      "session-004": 8
+    },
+    "same_export": false,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-004": 2,
+      "session-025": 12
+    }
+  },
+  {
+    "case": "gpt4_fa19884d",
+    "original": {
+      "session-028": 2,
+      "session-034": 10
+    },
+    "same_export": false,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-034": 6,
+      "session-028": 9
+    }
+  },
+  {
+    "case": "0db4c65d",
+    "original": {
+      "session-040": 1,
+      "session-030": 2
+    },
+    "same_export": true,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-040": 1,
+      "session-030": 2
+    }
+  },
+  {
+    "case": "gpt4_6dc9b45b",
+    "original": {
+      "session-042": 2
+    },
+    "same_export": false,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-042": 1
+    }
+  },
+  {
+    "case": "gpt4_fe651585",
+    "original": {
+      "session-041": 6,
+      "session-047": 24
+    },
+    "same_export": true,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-041": 5,
+      "session-047": 30
+    }
+  },
+  {
+    "case": "gpt4_1d80365e",
+    "original": {
+      "session-014": 2,
+      "session-033": 3
+    },
+    "same_export": true,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-014": 1,
+      "session-033": 2
+    }
+  },
+  {
+    "case": "a3332713",
+    "original": {
+      "session-035": 12,
+      "session-031": 36
+    },
+    "same_export": false,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-035": 1,
+      "session-031": 2
+    }
+  },
+  {
+    "case": "27016adc",
+    "original": {
+      "session-032": 1,
+      "session-012": 2
+    },
+    "same_export": false,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-032": 1,
+      "session-012": 2
+    }
+  },
+  {
+    "case": "e3038f8c",
+    "original": {
+      "session-010": 7,
+      "session-008": 8,
+      "session-016": 12,
+      "session-011": 13
+    },
+    "same_export": false,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-010": 11,
+      "session-008": 16,
+      "session-011": 18,
+      "session-016": 19
+    }
+  },
+  {
+    "case": "720133ac",
+    "original": {
+      "session-046": 1,
+      "session-023": 11
+    },
+    "same_export": false,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-046": 1,
+      "session-023": 13
+    }
+  },
+  {
+    "case": "157a136e",
+    "original": {
+      "session-038": 3,
+      "session-045": 21
+    },
+    "same_export": false,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-038": 8,
+      "session-045": 21
+    }
+  },
+  {
+    "case": "e831120c",
+    "original": {
+      "session-014": 5,
+      "session-024": 19
+    },
+    "same_export": true,
+    "reproduces_ranking": true,
+    "projected": {
+      "session-024": 1,
+      "session-014": 3
+    }
+  }
+]

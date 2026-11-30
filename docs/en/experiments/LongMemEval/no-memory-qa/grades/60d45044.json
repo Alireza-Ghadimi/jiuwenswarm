@@ -1,0 +1,10 @@
+{
+  "question_id": "60d45044",
+  "hypothesis": "I do not have access to your personal preferences, so I cannot determine what your favorite type of rice is.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "8b18f7c8deb0414883fe593e3fdf3d17"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "chat": "e831120c-session-035",
+    "ingest_seconds": 16.61140491301194,
+    "seconds": 16.631640826002695,
+    "verified": true,
+    "units": 2,
+    "writes": 1,
+    "source_sha256": "dd9f85e379be621722f73409df938d3d76e8b1b2fc693f8d9068a3cb316795d8"
+  },
+  {
+    "chat": "5c40ec5b-session-031",
+    "ingest_seconds": 20.853914788982365,
+    "seconds": 20.905441248964053,
+    "verified": true,
+    "units": 1,
+    "writes": 2,
+    "source_sha256": "1b54c14112c6e62c6576364bce9e3ba43b92517f5be6db411d3e9ad1ced5f496"
+  },
+  {
+    "chat": "80ec1f4f_abs-session-030",
+    "ingest_seconds": 88.13642828696175,
+    "seconds": 88.15933579497505,
+    "verified": true,
+    "units": 8,
+    "writes": 3,
+    "source_sha256": "762f044a9fa73670f39cb3e3f06414a847c9d2caf561fe3b9f0c6004b8ccf126"
+  }
+]

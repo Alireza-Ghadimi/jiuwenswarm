@@ -1,0 +1,19 @@
+{
+  "question_id": "d52b4f67",
+  "question": "Where did I attend my cousin's wedding?",
+  "hypothesis": "I do not have access to your personal history or memories, so I cannot know where you attended your cousin's wedding.",
+  "conversation_id": "lme-nomem-2c14917b52bf4e6d8e1cfe77df843d3e",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "2991b6bf93a344dcaa5b8156eb22c998",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 35,
+    "total_tokens": 60,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.986,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

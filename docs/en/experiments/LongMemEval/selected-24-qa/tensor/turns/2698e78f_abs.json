@@ -1,0 +1,17 @@
+{
+  "question_id": "2698e78f_abs",
+  "question": "How often do I see Dr. Johnson?",
+  "hypothesis": "You see Dr. Johnson every other week.",
+  "conversation_id": "lme-nomem-5fa7399c2510449ab3779ee731c735d4",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|0c8276d609ba41588eb68920f5aa58d2|query|39f8263b2d1249059551dc37655d75b4",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 35,
+    "completion_tokens": 10,
+    "total_tokens": 45
+  },
+  "seconds": 1.383,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

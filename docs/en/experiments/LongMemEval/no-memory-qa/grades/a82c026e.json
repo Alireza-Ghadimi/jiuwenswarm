@@ -1,0 +1,10 @@
+{
+  "question_id": "a82c026e",
+  "hypothesis": "I do not have access to your personal activities or history, so I cannot know which game you beat last weekend.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "45d9a72f74bd4689b3edb29287e522b6"
+}

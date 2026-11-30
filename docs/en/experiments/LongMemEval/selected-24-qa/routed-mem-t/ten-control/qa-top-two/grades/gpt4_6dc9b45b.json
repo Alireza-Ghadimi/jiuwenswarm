@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "hypothesis": "The provided conversation history does not contain any information about you attending the Seattle International Film Festival.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "9e0bd3f00a61463eab538d1107c6a3cb"
+}

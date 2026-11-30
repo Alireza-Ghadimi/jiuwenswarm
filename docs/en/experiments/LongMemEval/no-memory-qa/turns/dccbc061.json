@@ -1,0 +1,19 @@
+{
+  "question_id": "dccbc061",
+  "question": "What was my previous stance on spirituality?",
+  "hypothesis": "I do not have access to your past conversations or personal history, so I cannot know your previous stance on spirituality.",
+  "conversation_id": "lme-nomem-c6b8ec34f0e44d1eaaee6f22583ab78f",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "631bc45921b549e890e2ca1ec91e0109",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 34,
+    "total_tokens": 58,
+    "completion_tokens": 24,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.899,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

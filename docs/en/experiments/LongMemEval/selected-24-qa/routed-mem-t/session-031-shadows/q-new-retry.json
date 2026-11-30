@@ -1,0 +1,14 @@
+{
+  "session": "d774899bf77a482e99d6491e31c0d296",
+  "prompt": "what do you remember",
+  "answer": "",
+  "stop": "eos",
+  "output_ids": [
+    248068,
+    271,
+    248068,
+    198,
+    248046
+  ],
+  "raw_text": "<think>\n\n<think>\n<|im_end|>"
+}

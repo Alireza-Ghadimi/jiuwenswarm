@@ -1,0 +1,10 @@
+{
+  "question_id": "5c40ec5b",
+  "hypothesis": "The provided text does not mention anyone named Alex from Germany, so the number of times you have met up with him is not stated.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "c20159a8b0ec4936810f9a0d9dd00bbc"
+}

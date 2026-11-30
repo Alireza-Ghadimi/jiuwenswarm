@@ -1,0 +1,17 @@
+{
+  "question_id": "031748ae_abs",
+  "tensor_case": "031748ae_abs",
+  "tensor_sha256": "44dfae4e45b5e7cff07e15919b823cb5ab1e2e5b7d7ed2fb1626af597972e1ef",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "7ef51d8ae83f47fc9fb1f7aa1a0594cb",
+  "request": "memt|7ef51d8ae83f47fc9fb1f7aa1a0594cb|query|7e147e44e8be470bafddb69e5fc8427a",
+  "prompt_sha256": "1bd818edad1e86201160245427b02e27c6e725eadbc23024954e3e6c5aee439d",
+  "input_ids_sha256": "8e0956e6720d7225d96f88f2e863084d87eb8747b5118326627b487f6c2924d3",
+  "input_tokens": 4748,
+  "answer": "When you just started your new role as Software Engineer Manager, you led a team of 4 engineers.",
+  "finish_reason": "eos"
+}

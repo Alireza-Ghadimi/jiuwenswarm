@@ -1,0 +1,10 @@
+{
+  "question_id": "0bb5a684",
+  "hypothesis": "The provided text does not contain information about when you attended the workshop or when your team meeting is scheduled, so it is impossible to determine the number of days between these events.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "2b3482cd84824a3ebca83eec73161a04"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "2698e78f_abs",
+  "hypothesis": "You see Dr. Smith every week.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "607095a89ada44728e4628ddea8c7734"
+}

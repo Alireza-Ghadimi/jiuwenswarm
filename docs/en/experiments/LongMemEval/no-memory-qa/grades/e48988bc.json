@@ -1,0 +1,10 @@
+{
+  "question_id": "e48988bc",
+  "hypothesis": "I do not have access to our previous conversation history, so I cannot recall the specific company you are referring to.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a99c646e62d94079bd1c291b252779bb"
+}

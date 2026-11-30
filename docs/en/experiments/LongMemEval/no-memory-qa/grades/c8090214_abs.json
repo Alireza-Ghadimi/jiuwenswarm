@@ -1,0 +1,10 @@
+{
+  "question_id": "c8090214_abs",
+  "hypothesis": "The question cannot be answered because the specific dates for when you bought your iPad and attended the Holiday Market are not provided.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "eadc542d553f4bb78f8a486824da61bf"
+}

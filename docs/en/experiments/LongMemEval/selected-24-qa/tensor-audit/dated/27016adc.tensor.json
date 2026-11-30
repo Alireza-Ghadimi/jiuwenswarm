@@ -1,0 +1,17 @@
+{
+  "question_id": "27016adc",
+  "tensor_case": "27016adc",
+  "tensor_sha256": "223752702df339fb081b3b628258e5ee352ebdc2fd719b96829c3a4c813247f4",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "5e13286a3a1b487a8822b7dcbead9e69",
+  "request": "memt|5e13286a3a1b487a8822b7dcbead9e69|query|610ffa38bf054d6290bc69e8b4016e7e",
+  "prompt_sha256": "ccd69c7477ddc0dd912d78469745e0de8a0db51e84e45f5781f5f00b33509a9b",
+  "input_ids_sha256": "e3bac2b0178064c6488f66f4902c2210182e6847281edc85e3f18e10fd8b13bf",
+  "input_tokens": 93,
+  "answer": "The cost of the renovations is approximately 10% of the countryside property's price.",
+  "finish_reason": "eos"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "8cf4d046",
+  "hypothesis": "I do not have access to your personal academic records, so I cannot calculate your average GPA.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "b690e157124a444893b47e55bdd48e8c"
+}

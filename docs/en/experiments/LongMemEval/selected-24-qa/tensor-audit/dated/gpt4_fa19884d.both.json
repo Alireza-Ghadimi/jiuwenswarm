@@ -1,0 +1,17 @@
+{
+  "question_id": "gpt4_fa19884d",
+  "tensor_case": "gpt4_fa19884d",
+  "tensor_sha256": "7534d26c45c206a44eb537dfe21ec0927e44f1d5cf26d882cf87ea4626f1325e",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "2400ccbf0d69483cb06d65f63292b020",
+  "request": "memt|2400ccbf0d69483cb06d65f63292b020|query|be39336d827b471b8b3638e48bce5201",
+  "prompt_sha256": "ebcfeecc4a2a69de4ca3184f4717f84405984c789f369c88ff101520bb3855a5",
+  "input_ids_sha256": "314d702ff0917164d72b62828c28788663b5d664bb50b981f707dcd43df23fc3",
+  "input_tokens": 4831,
+  "answer": "Based on the chat history, you started listening to **Jinsang** last Friday (March 17, 2023).",
+  "finish_reason": "eos"
+}

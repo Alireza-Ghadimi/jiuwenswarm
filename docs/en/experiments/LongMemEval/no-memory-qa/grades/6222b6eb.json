@@ -1,0 +1,10 @@
+{
+  "question_id": "6222b6eb",
+  "hypothesis": "The SIAC_GEE tool implements the Sen2Cor algorithm for atmospheric correction.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "532bc0548230410d95cfe9f5694e80ba"
+}

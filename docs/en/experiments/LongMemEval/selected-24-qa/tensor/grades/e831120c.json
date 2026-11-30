@@ -1,0 +1,10 @@
+{
+  "question_id": "e831120c",
+  "hypothesis": "It took you 6 weeks to watch all the Marvel Cinematic Universe movies and the main Star Wars films.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "e12ebfac0a5a46f1bbc6243e7911d66e"
+}

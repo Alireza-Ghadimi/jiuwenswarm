@@ -1,0 +1,18 @@
+{
+  "question_id": "f685340e",
+  "tensor_case": "f685340e",
+  "tensor_sha256": "b286d525ba7af29a2a0c40839b1a46a86f5cd3f363180d1b2c310529a60871ff",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "afce42b567134714b42fd93a058b5b8b",
+  "request": "memt|afce42b567134714b42fd93a058b5b8b|query|c469f4a3eab545f2b5249ee7dbe155c5",
+  "prompt_sha256": "4f1b66dbf7bee4e58b878aa0b1ba3de55f2f43bd41ec009ed79ed2d5204a4997",
+  "input_ids_sha256": "47a529e34dae8979236ba8a6e5d0d935cee89d7215066e3f17426032c3801138",
+  "input_tokens": 4833,
+  "answer": "You previously played tennis weekly, but you are now planning to play every other week on Sunday.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

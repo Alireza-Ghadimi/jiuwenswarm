@@ -1,0 +1,10 @@
+{
+  "question_id": "f685340e",
+  "hypothesis": "You play tennis with your friends at the local park every other week.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "b31c2311d4b849c48dd263d908c47f10"
+}

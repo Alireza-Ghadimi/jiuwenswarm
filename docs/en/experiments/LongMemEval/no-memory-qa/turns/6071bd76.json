@@ -1,0 +1,19 @@
+{
+  "question_id": "6071bd76",
+  "question": "For the coffee-to-water ratio in my French press, did I switch to more water per tablespoon of coffee, or less?",
+  "hypothesis": "I cannot determine whether you switched to more or less water per tablespoon of coffee because you have not provided your previous and current measurements.",
+  "conversation_id": "lme-nomem-dfa844fadbc64f7ab3e5757aacdd3b7c",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "3ded26aef97d4e448f0367ac160aa5bd",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 51,
+    "total_tokens": 78,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.089,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

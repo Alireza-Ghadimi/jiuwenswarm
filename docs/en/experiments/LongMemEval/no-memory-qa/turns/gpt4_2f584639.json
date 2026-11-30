@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_2f584639",
+  "question": "Which gift did I buy first, the necklace for my sister or the photo album for my mom?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal purchase history or past conversations.",
+  "conversation_id": "lme-nomem-97cefde71a2448b393138efcbe58a100",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "5ad9b62433484611bc10e052fc563cda",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 46,
+    "total_tokens": 67,
+    "completion_tokens": 21,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.855,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

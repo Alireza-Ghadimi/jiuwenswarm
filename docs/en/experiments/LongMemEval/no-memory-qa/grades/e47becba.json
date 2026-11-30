@@ -1,0 +1,10 @@
+{
+  "question_id": "e47becba",
+  "hypothesis": "I do not have access to your personal academic records, so I cannot know what degree you graduated with.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "13b85bccc6284474b51bbfd69fe3d202"
+}

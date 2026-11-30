@@ -1,0 +1,10 @@
+{
+  "question_id": "35a27287",
+  "hypothesis": "I cannot provide specific recommendations because I do not have access to your current location.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "72cbe002a7534a6698d04e6620d277d7"
+}

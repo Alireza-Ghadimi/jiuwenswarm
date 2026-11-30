@@ -1,0 +1,12 @@
+{
+  "web": {
+    "trajectories": 100,
+    "states": 1737,
+    "memt_document_tokens": 31432048
+  },
+  "enterprise": {
+    "trajectories": 100,
+    "states": 3358,
+    "memt_document_tokens": 34151010
+  }
+}

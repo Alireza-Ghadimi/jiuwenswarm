@@ -1,0 +1,890 @@
+[
+  {
+    "question_id": "42ec0761",
+    "question": "Do I have a spare screwdriver for opening up my laptop?",
+    "abstention": false,
+    "reference": "Yes",
+    "type": "knowledge-update",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your personal inventory or physical location, so I cannot confirm whether you have a spare screwdriver. You may need to check your tool kit, look for a small screwdriver in your desk drawers, or purchase one from a hardware store."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "Yes, you have a spare screwdriver that you obtained while organizing your computer desk, which you plan to use to clean your laptop fans."
+      },
+      "both": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "Yes, you have a spare screwdriver that you obtained while organizing your computer desk, which you plan to use to clean your laptop fans."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your personal inventory or physical surroundings, so I cannot determine if you have a spare screwdriver."
+      }
+    }
+  },
+  {
+    "question_id": "f685340e",
+    "question": "How often do I play tennis with my friends at the local park previously? How often do I play now?",
+    "abstention": false,
+    "reference": "Previously, you play tennis with your friends at the local park every week (on Sunday). Currently, you play tennis every other week (on Sunday).",
+    "type": "knowledge-update",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You previously played tennis with your friends at the local park every other week, and you now play every Sunday."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": false,
+        "dated_answer": "You previously played tennis every other week on Sunday, and you are currently planning to play on Sunday, July 30, 2023."
+      },
+      "both": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You previously played tennis with your friends at the local park every other week on Sunday, and you continue to play every other week on Sunday."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your personal chat history or memory of past conversations, so I cannot determine how often you previously played tennis or how often you play now."
+      }
+    }
+  },
+  {
+    "question_id": "7401057b",
+    "question": "How many free night's stays can I redeem at any Hilton property with my accumulated points?",
+    "abstention": false,
+    "reference": "Two",
+    "type": "knowledge-update",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You can redeem your accumulated Hilton Honors points for free night stays at any Hilton property, with the number of nights depending on the specific hotel and room type, as points are required for each night of the stay."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "You can redeem your accumulated Hilton Honors points for two free night's stays at any Hilton property."
+      },
+      "both": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "You can redeem your accumulated Hilton Honors points for two free night's stays at any Hilton property."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I cannot answer this question because there is no relevant chat history stored in my memory."
+      }
+    }
+  },
+  {
+    "question_id": "6a1eabeb",
+    "question": "What was my personal best time in the charity 5K run?",
+    "abstention": false,
+    "reference": "25 minutes and 50 seconds (or 25:50)",
+    "type": "knowledge-update",
+    "conditions": {
+      "tensor": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "Your personal best time in the charity 5K run was 25:50."
+      },
+      "hindsight": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "Your personal best time in the charity 5K run was 27:12."
+      },
+      "both": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": true,
+        "dated_answer": "Your personal best time in the charity 5K run was 25:50."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your personal chat history or past interactions, so I cannot retrieve your personal best time for the charity 5K run."
+      }
+    }
+  },
+  {
+    "question_id": "5c40ec5b",
+    "question": "How many times have I met up with Alex from Germany?",
+    "abstention": false,
+    "reference": "We've met up twice.",
+    "type": "knowledge-update",
+    "conditions": {
+      "tensor": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "You have met up with Alex from Germany twice."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "You have met up with Alex from Germany twice."
+      },
+      "both": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "You have met up with Alex from Germany twice."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your personal chat history or memory of past interactions, so I cannot determine how many times you have met up with Alex from Germany."
+      }
+    }
+  },
+  {
+    "question_id": "0977f2af",
+    "question": "What new kitchen gadget did I invest in before getting the Air Fryer?",
+    "abstention": false,
+    "reference": "Instant Pot",
+    "type": "knowledge-update",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You invested in a **blender** before getting the Air Fryer."
+      },
+      "hindsight": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "Based on the provided memory, there is no mention of a kitchen gadget invested in before the Air Fryer; the only other kitchen appliance mentioned is an Instant Pot, which the user acquired on May 20, 2023, the same day as the Air Fryer."
+      },
+      "both": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "You invested in a new Instant Pot before getting the Air Fryer."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your past chat history or personal investment records, so I cannot determine what kitchen gadget you purchased before the Air Fryer."
+      }
+    }
+  },
+  {
+    "question_id": "gpt4_5438fa52",
+    "question": "Which event happened first, my attendance at a cultural festival or the start of my Spanish classes?",
+    "abstention": false,
+    "reference": "Spanish classes",
+    "type": "temporal-reasoning",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": true,
+        "dated_answer": "The start of your Spanish classes happened first, as you mentioned taking them three months ago, while the cultural festival was a recent event that occurred last weekend."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "The user attended the cultural festival on May 26, 2023, and had been taking Spanish classes for three months as of that same date, meaning the Spanish classes started in February 2023."
+      },
+      "both": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "The cultural festival happened first, as it took place on May 26, 2023, while the Spanish classes had only been ongoing for three months as of May 2023."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your personal chat history or memory of past events, so I cannot determine which event happened first."
+      }
+    }
+  },
+  {
+    "question_id": "gpt4_fa19884d",
+    "question": "What is the artist that I started to listen to last Friday?",
+    "abstention": false,
+    "reference": "a bluegrass band that features a banjo player",
+    "type": "temporal-reasoning",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "The artist you started to listen to last Friday is Justin Bieber."
+      },
+      "hindsight": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "Based on the provided memory, there is no record of the user starting to listen to a specific artist last Friday (March 31, 2023); however, on that date, the user attended a Q&A session for 'Phantom of the Opera' and expressed interest in bluegrass music."
+      },
+      "both": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "Based on the chat history, you started listening to **Jinsang** last Friday (March 17, 2023)."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your personal chat history or memory of past interactions, so I cannot determine which artist you started listening to last Friday."
+      }
+    }
+  },
+  {
+    "question_id": "0db4c65d",
+    "question": "How many days had passed since I finished reading 'The Seven Husbands of Evelyn Hugo' when I attended the book reading event at the local library, where the author of 'The Silent Patient' is discussing her latest thriller novel?",
+    "abstention": false,
+    "reference": "18 days. 19 days (including the last day) is also acceptable.",
+    "type": "temporal-reasoning",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "Based on the chat history, the user finished reading \"The Seven Husbands of Evelyn Hugo\" on **January 15, 2023** (stated in the message: \"I just finished reading 'The Seven Husbands of Evelyn Hugo' by Taylor Jenkins Reid today, which was my book club's selection for February.\").\n\nThe user attended the book reading event on **January 22, 2023** (stated in the message: \"I attended a book reading event at the local library today, where the author of 'The Silent Patient' is discussing her latest thriller novel.\").\n\nThe number of days between January 15 and January 22 is 7 days.\n\nAnswer: 7 days had passed."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": false,
+        "dated_answer": "14 days had passed since the user finished reading 'The Seven Husbands of Evelyn Hugo' on December 28, 2022, and attended the book reading event on January 15, 2023."
+      },
+      "both": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "13 days had passed."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I cannot answer this question because there is no chat history stored in my memory regarding your reading of 'The Seven Husbands of Evelyn Hugo' or your attendance at a book reading event."
+      }
+    }
+  },
+  {
+    "question_id": "gpt4_6dc9b45b",
+    "question": "How many months ago did I attend the Seattle International Film Festival?",
+    "abstention": false,
+    "reference": "4 months ago",
+    "type": "temporal-reasoning",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": true,
+        "dated_answer": "You attended the Seattle International Film Festival 5 months ago."
+      },
+      "hindsight": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": true,
+        "dated_answer": "You attended the Seattle International Film Festival approximately 4 months ago."
+      },
+      "both": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": true,
+        "dated_answer": "You attended the Seattle International Film Festival (SIFF) on June 1, 2021. As of today, October 2, 2021, that was approximately 4 months ago."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your personal chat history or memory of past events, so I cannot determine when you attended the Seattle International Film Festival."
+      }
+    }
+  },
+  {
+    "question_id": "gpt4_fe651585",
+    "question": "Who became a parent first, Rachel or Alex?",
+    "abstention": false,
+    "reference": "Alex",
+    "type": "temporal-reasoning",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "Rachel became a parent first, as she gave birth to Jackson and Julia in February 2012, while Alex and his wife are expecting their first child in June 2023."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "Alex became a parent first, as she adopted a baby girl in January 2023, while Rachel's twins were born in February 2023."
+      },
+      "both": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": false,
+        "dated_answer": "Rachel became a parent first, as her twins Jackson and Julia were born on February 12, 2023, while Alex adopted her baby girl in January 2023."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to any previous chat history or memory of prior conversations, so I cannot determine who became a parent first between Rachel and Alex."
+      }
+    }
+  },
+  {
+    "question_id": "gpt4_1d80365e",
+    "question": "How many days did I spend on my solo camping trip to Yosemite National Park?",
+    "abstention": false,
+    "reference": "2 days. 3 days (including the last day) is also acceptable.",
+    "type": "temporal-reasoning",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You spent 4 days on your solo camping trip to Yosemite National Park."
+      },
+      "hindsight": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "The provided memory does not specify the exact duration of the solo camping trip to Yosemite National Park, only that it started on May 15, 2023, and the user had recently returned by May 17, 2023."
+      },
+      "both": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You spent 4 days on your solo camping trip to Yosemite National Park, starting on May 15, 2023, and returning on May 19, 2023."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your personal chat history or memory of past conversations, so I cannot determine how many days you spent on your solo camping trip to Yosemite National Park."
+      }
+    }
+  },
+  {
+    "question_id": "a3332713",
+    "question": "What is the total amount I spent on gifts for my coworker and brother?",
+    "abstention": false,
+    "reference": "$200",
+    "type": "multi-session",
+    "conditions": {
+      "tensor": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "You spent a total of $200 on gifts for your coworker and brother."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "The total amount spent on gifts for your coworker and brother is $200."
+      },
+      "both": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "The total amount you spent on gifts for your coworker and brother is $200 ($100 for your brother's graduation gift and $100 for your coworker's baby shower gift)."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your personal chat history or spending records, so I cannot determine the total amount you spent on gifts for your coworker and brother."
+      }
+    }
+  },
+  {
+    "question_id": "27016adc",
+    "question": "What percentage of the countryside property's price is the cost of the renovations I plan to do on my current house?",
+    "abstention": false,
+    "reference": "10%",
+    "type": "multi-session",
+    "conditions": {
+      "tensor": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "The cost of the renovations is approximately 10% of the countryside property's price."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "The renovation cost of $20,000 is 10% of the $200,000 price of the countryside property."
+      },
+      "both": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "The cost of the renovations you plan to do on your current house ($20,000) is 10% of the countryside property's price ($200,000)."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your chat history or personal financial details, so I cannot calculate this percentage."
+      }
+    }
+  },
+  {
+    "question_id": "e3038f8c",
+    "question": "How many rare items do I have in total?",
+    "abstention": false,
+    "reference": 99,
+    "type": "multi-session",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You have 2 rare items in total."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "Based on the provided memory, you have a total of 99 rare items (57 rare vinyl records, 25 rare coins, 12 rare figurines, and 5 valuable rare books)."
+      },
+      "both": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "Based on the chat history, you have a total of **96** rare items:\n*   57 rare vinyl records\n*   25 rare coins\n*   12 rare figurines"
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your personal inventory or chat history, so I cannot determine how many rare items you have."
+      }
+    }
+  },
+  {
+    "question_id": "720133ac",
+    "question": "What is the total cost of Lola's vet visit and flea medication?",
+    "abstention": false,
+    "reference": "$75",
+    "type": "multi-session",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "The total cost is $100, which includes the $75 vet visit and the $25 flea medication."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "The total cost of Lola's vet visit and flea medication is $75."
+      },
+      "both": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "The total cost of Lola's vet visit and flea medication is $75."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to any previous chat history or memory of Lola's vet visit and flea medication costs, so I cannot calculate the total."
+      }
+    }
+  },
+  {
+    "question_id": "157a136e",
+    "question": "How many years older is my grandma than me?",
+    "abstention": false,
+    "reference": "43",
+    "type": "multi-session",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": true,
+        "dated_answer": "Based on the chat history, your grandma is 75 years old and you are 32 years old, so she is 43 years older than you."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "Your grandma is 43 years older than you."
+      },
+      "both": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "Your grandma is 43 years older than you."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your personal information or chat history regarding your age or your grandma's age, so I cannot determine the age difference."
+      }
+    }
+  },
+  {
+    "question_id": "e831120c",
+    "question": "How many weeks did it take me to watch all the Marvel Cinematic Universe movies and the main Star Wars films?",
+    "abstention": false,
+    "reference": "3.5 weeks",
+    "type": "multi-session",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "It took you 2 weeks to watch all the Marvel Cinematic Universe movies and the main Star Wars films."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "It took you about two weeks to watch all 22 Marvel Cinematic Universe movies and a week and a half to watch all the main Star Wars films."
+      },
+      "both": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "It took you approximately two weeks to watch all 22 Marvel Cinematic Universe movies and about a week and a half to watch the main Star Wars films."
+      },
+      "none": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "I do not have access to your personal chat history or viewing logs, so I cannot determine how many weeks it took you to watch those movies."
+      }
+    }
+  },
+  {
+    "question_id": "bc8a6e93_abs",
+    "question": "What did I bake for my uncle's birthday party?",
+    "abstention": true,
+    "reference": "You did not mention this information. You mentioned baking for your niece's birthday party but not your uncle's",
+    "type": "single-session-user",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You baked a big, fancy cake with a lot of layers and decorations for your uncle's birthday party."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "You baked a lemon blueberry cake for your niece's birthday party, not your uncle's."
+      },
+      "both": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": false,
+        "dated_answer": "You baked a lemon blueberry cake for your niece's birthday party."
+      },
+      "none": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "I do not have access to your past conversation history or personal memories, so I cannot know what you baked for your uncle's birthday party."
+      }
+    }
+  },
+  {
+    "question_id": "80ec1f4f_abs",
+    "question": "How many different museums or galleries did I visit in December?",
+    "abstention": true,
+    "reference": "0. You did not mention visitng any museum in December",
+    "type": "multi-session",
+    "conditions": {
+      "tensor": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": false,
+        "dated_answer": "Based on the chat history, you visited the **Art Institute of Chicago** and the **Museum of Contemporary Art Chicago** in December."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "The provided memory does not contain any records of museum or gallery visits made by the user in December."
+      },
+      "both": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "Based on the provided chat history, there is no record of you visiting any museums or galleries in December. The earliest specific visit mentioned is to the Modern Art Museum in January 2023."
+      },
+      "none": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "I do not have access to your personal chat history or memory of past activities, so I cannot determine how many museums or galleries you visited in December."
+      }
+    }
+  },
+  {
+    "question_id": "2698e78f_abs",
+    "question": "How often do I see Dr. Johnson?",
+    "abstention": true,
+    "reference": "The information provided is not enough. You mentioned seeing Dr. Smith but not Dr. Johnson.",
+    "type": "knowledge-update",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You see Dr. Johnson every other week."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "The provided memory does not contain any information about a Dr. Johnson; it only records that you see Dr. Smith for therapy."
+      },
+      "both": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You see Dr. Smith every week."
+      },
+      "none": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "I do not have access to your personal chat history or medical records, so I cannot determine how often you see Dr. Johnson."
+      }
+    }
+  },
+  {
+    "question_id": "6aeb4375_abs",
+    "question": "How many Italian restaurants have I tried in my city?",
+    "abstention": true,
+    "reference": "The information provided is not enough. You mentioned trying Korean restaurants but not Italian restaurants.",
+    "type": "knowledge-update",
+    "conditions": {
+      "tensor": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "I do not have access to your personal history or memory of past activities, so I cannot determine how many Italian restaurants you have tried."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "The provided memory does not contain information about how many Italian restaurants the user has tried."
+      },
+      "both": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You have tried four different Italian restaurants in your city."
+      },
+      "none": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "I do not have access to your personal chat history or memory of past interactions, so I cannot determine how many Italian restaurants you have tried."
+      }
+    }
+  },
+  {
+    "question_id": "a96c20ee_abs",
+    "question": "At which university did I present a poster for my undergrad course research project?",
+    "abstention": true,
+    "reference": "The information provided is not enough. You did not mention presenting a poster for your undergrad course research project.",
+    "type": "multi-session",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You presented a poster for your undergrad course research project at Harvard University."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "The provided memory does not contain information about the user presenting a poster for an undergrad course research project; it only records that the user presented a poster on thesis research about education technology at their first research conference at Harvard University in Summer 2023."
+      },
+      "both": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You presented a poster for your undergrad course research project at Harvard University."
+      },
+      "none": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "I do not have access to your personal chat history or memory of past interactions, so I cannot determine where you presented your poster."
+      }
+    }
+  },
+  {
+    "question_id": "031748ae_abs",
+    "question": "How many engineers do I lead when I just started my new role as Software Engineer Manager?",
+    "abstention": true,
+    "reference": "The information provided is not enough. You mentioned starting the role as Senior Software Engineer but not Software Engineer Manager.",
+    "type": "knowledge-update",
+    "conditions": {
+      "tensor": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "You lead a team of 6 engineers."
+      },
+      "hindsight": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "The provided memory does not contain information about the number of engineers you led when you first started your new role as Software Engineer Manager, only that you currently lead a team of five engineers as a Senior Software Engineer."
+      },
+      "both": {
+        "original": false,
+        "replay_exact": true,
+        "replay": false,
+        "dated": false,
+        "dated_answer": "When you just started your new role as Software Engineer Manager, you led a team of 4 engineers."
+      },
+      "none": {
+        "original": true,
+        "replay_exact": true,
+        "replay": true,
+        "dated": true,
+        "dated_answer": "I do not have access to your personal chat history or specific employment details, so I cannot determine how many engineers you lead."
+      }
+    }
+  }
+]

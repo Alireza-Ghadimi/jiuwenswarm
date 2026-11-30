@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "hypothesis": "You attended the Seattle International Film Festival (SIFF) on June 1, 2021. Depending on the current date, this was approximately 10 to 11 months ago.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "44c4bc143b39412695d0f7f4cf010382"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_5dcc0aab",
+  "hypothesis": "I do not have access to your personal history or memory of past activities, so I cannot know which pair of shoes you cleaned last month.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "277673897673450c8fc0ea8ade9d78ae"
+}

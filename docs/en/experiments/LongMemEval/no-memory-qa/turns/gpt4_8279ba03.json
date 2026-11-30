@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_8279ba03",
+  "question": "What kitchen appliance did I buy 10 days ago?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal purchase history or past conversations.",
+  "conversation_id": "lme-nomem-7170caaacf7f4ffba52cec4404a2ffbf",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "b3210e372d2d417ba5d3b240950778ce",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 38,
+    "total_tokens": 59,
+    "completion_tokens": 21,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.827,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

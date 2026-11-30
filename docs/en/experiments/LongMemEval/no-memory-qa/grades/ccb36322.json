@@ -1,0 +1,10 @@
+{
+  "question_id": "ccb36322",
+  "hypothesis": "I do not have access to your personal data or activity history, so I cannot know which music streaming service you have been using.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "128d70d7553348bab22a9df185a3436e"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "51b23612",
+  "hypothesis": "I do not have a record of a previous conversation in this session, but a prominent Soviet cartoon mocking Western culture is likely \"The Adventures of Captain Vrungel\" or specifically the 1973 animated film \"The Adventures of Buratino,\" though the most famous direct satire is often considered to be the 1980s series \"Nu, Pogodi!\" which, while not explicitly anti-Western, was used to contrast Soviet and Western lifestyles. \n\n*(Note: As an AI, I don't retain memory of past conversations across different sessions, so I cannot recall the specific cartoon you are referring to from a prior interaction.)*",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "3ba6fa5f54cb4453803b93eb32a6788b"
+}

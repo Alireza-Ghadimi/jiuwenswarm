@@ -1,0 +1,10 @@
+{
+  "question_id": "099778bb",
+  "hypothesis": "I do not have access to your company's internal data, so I cannot provide the specific percentage of leadership positions held by women in your organization.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d91eaba49a03481a8bf53a76363463a8"
+}

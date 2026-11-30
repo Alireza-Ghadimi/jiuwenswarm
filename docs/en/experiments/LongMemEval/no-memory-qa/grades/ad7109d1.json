@@ -1,0 +1,10 @@
+{
+  "question_id": "ad7109d1",
+  "hypothesis": "I do not have access to your personal account information, so please check your service provider's website or your account dashboard to find the specific speed of your new internet plan.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "4ae2f1d0d92c4d01a4c5cd752fac1d3a"
+}

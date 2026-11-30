@@ -1,0 +1,13 @@
+{
+  "native_session": "99d58c63e7984c8bb92576c75883ccf2",
+  "request_id": "memt|99d58c63e7984c8bb92576c75883ccf2|query|386b3c7c0ebe46b2802a0cf91b7912c8",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "7534d26c45c206a44eb537dfe21ec0927e44f1d5cf26d882cf87ea4626f1325e",
+  "memory_updated": false,
+  "input_tokens": 39,
+  "output_tokens": 28,
+  "answer": "I do not have access to your personal listening history or past conversations, so I cannot know which artist you started listening to last Friday.",
+  "finish_reason": "eos",
+  "prompt_sha256": "421ad99125017754a7df409aa313807eb8742b6db4692994717d441fbd387d98"
+}

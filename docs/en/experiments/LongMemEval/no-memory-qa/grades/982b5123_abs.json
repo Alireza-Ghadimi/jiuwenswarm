@@ -1,0 +1,10 @@
+{
+  "question_id": "982b5123_abs",
+  "hypothesis": "I do not have access to your personal booking history or private data, so I cannot tell you when you booked your Airbnb in Sacramento.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "da0af378872a45bc9257e971bdc48bc5"
+}

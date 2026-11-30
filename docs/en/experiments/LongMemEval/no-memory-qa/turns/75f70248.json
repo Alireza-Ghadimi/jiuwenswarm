@@ -1,0 +1,19 @@
+{
+  "question_id": "75f70248",
+  "question": "I've been sneezing quite a bit lately. Do you think it might be my living room?",
+  "hypothesis": "While I cannot provide a medical diagnosis, frequent sneezing in a specific room often suggests an environmental trigger like dust, mold, or pet dander, so you should consider cleaning the area and consulting a healthcare professional.",
+  "conversation_id": "lme-nomem-51cc484e61a5420a9efba5dd2b9b9e8f",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "cae6453449fe449990a021fc1118fb80",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 47,
+    "total_tokens": 92,
+    "completion_tokens": 45,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.662,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

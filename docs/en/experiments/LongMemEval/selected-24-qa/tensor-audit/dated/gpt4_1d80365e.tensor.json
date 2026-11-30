@@ -1,0 +1,17 @@
+{
+  "question_id": "gpt4_1d80365e",
+  "tensor_case": "gpt4_1d80365e",
+  "tensor_sha256": "2713e48e1be6205a8be2a83e634e84e5545548c74b457c7867c8f52343c315cb",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "08f40df355d441adaf378e309a7662a8",
+  "request": "memt|08f40df355d441adaf378e309a7662a8|query|7bb0938a87ff493699832c01077a9695",
+  "prompt_sha256": "eae7cddaa7b7dc460f0a138964384d0fa796bf3edcdff9b7573bd2ccad67424e",
+  "input_ids_sha256": "bf6030af4d763b8217c8c55a4386f18d4cdacb32508192ff7a3eca588f3dbff8",
+  "input_tokens": 86,
+  "answer": "You spent 4 days on your solo camping trip to Yosemite National Park.",
+  "finish_reason": "eos"
+}

@@ -1,0 +1,325 @@
+{
+  "metric": "dot_product",
+  "question_tensor_sha256": "7b57b58e8c211d01adbc43a31a07d02fe0da91bcaa4ae74e9327ccace8c46149",
+  "ranking": [
+    {
+      "chat_id": "session-015",
+      "source_session_id": "cbf48918_1",
+      "tensor_path": "cases/0977f2af/session-015/memt.safetensors",
+      "tensor_sha256": "ac3655a3232a674981ee99aa26b5319d3bc86ceb2e7266f2e21801b5b94a7114",
+      "dot_product": 220490.48101500038
+    },
+    {
+      "chat_id": "session-008",
+      "source_session_id": "b1d9eb66_4",
+      "tensor_path": "cases/0977f2af/session-008/memt.safetensors",
+      "tensor_sha256": "fa154fe8b7fda32efe0da875654a1be2f2c02a00f480f642b0ee89c7252c7cb0",
+      "dot_product": 219296.4303360227
+    },
+    {
+      "chat_id": "session-011",
+      "source_session_id": "e0bfe67a_2",
+      "tensor_path": "cases/0977f2af/session-011/memt.safetensors",
+      "tensor_sha256": "4074b7938d8749559a1c6d54ed78b5aa64f0e29ff576c0345e34cab44ac03316",
+      "dot_product": 217799.27944811448
+    },
+    {
+      "chat_id": "session-038",
+      "source_session_id": "e255d6fc_2",
+      "tensor_path": "cases/0977f2af/session-038/memt.safetensors",
+      "tensor_sha256": "d5843a8e86fcb705a84bdd5d45a6d132368247a3f47cdcdf67e215549cb16adc",
+      "dot_product": 217369.9863227545
+    },
+    {
+      "chat_id": "session-021",
+      "source_session_id": "answer_3bf5b73b_1",
+      "tensor_path": "cases/0977f2af/session-021/memt.safetensors",
+      "tensor_sha256": "01fb816d93b03f7dc88a6eebfe1644bfd19828775bacfcddb8c0951e09dbe20c",
+      "dot_product": 217039.54141647022
+    },
+    {
+      "chat_id": "session-042",
+      "source_session_id": "c6a93cd9_2",
+      "tensor_path": "cases/0977f2af/session-042/memt.safetensors",
+      "tensor_sha256": "e007589c4d8916500abfd460f74816209d4e51ff8fd41f41e8f01188742ee954",
+      "dot_product": 216940.08726216404
+    },
+    {
+      "chat_id": "session-043",
+      "source_session_id": "6e4930a9_1",
+      "tensor_path": "cases/0977f2af/session-043/memt.safetensors",
+      "tensor_sha256": "5994074cd168ee63c361a739d02eb85d1c408826d40c4d57bf766509cdb067f0",
+      "dot_product": 216292.60544227745
+    },
+    {
+      "chat_id": "session-003",
+      "source_session_id": "b3642bd9_3",
+      "tensor_path": "cases/0977f2af/session-003/memt.safetensors",
+      "tensor_sha256": "c57abbcb12716b539b4119d1619b1c65537ef5bb153dda99daa63fa12baab422",
+      "dot_product": 215892.01600454815
+    },
+    {
+      "chat_id": "session-032",
+      "source_session_id": "b24eddd9_1",
+      "tensor_path": "cases/0977f2af/session-032/memt.safetensors",
+      "tensor_sha256": "50b89cf42c2acd6f441a838b57ddfac1fd163d9732da927cfe4480aa315b5bad",
+      "dot_product": 215871.30767963678
+    },
+    {
+      "chat_id": "session-040",
+      "source_session_id": "answer_3bf5b73b_2",
+      "tensor_path": "cases/0977f2af/session-040/memt.safetensors",
+      "tensor_sha256": "8d1b1b0ac0e6f1e5d342797a2f1f4bdfc0c6b9226c7c53e7e035e690f7c559f8",
+      "dot_product": 215710.07635278266
+    },
+    {
+      "chat_id": "session-028",
+      "source_session_id": "104be29f_1",
+      "tensor_path": "cases/0977f2af/session-028/memt.safetensors",
+      "tensor_sha256": "cb31eba8e9d4db611475712132bd41dbd12d060791b57df6b74d0cc0b8aecba8",
+      "dot_product": 215532.89264887388
+    },
+    {
+      "chat_id": "session-044",
+      "source_session_id": "2d8a12f3",
+      "tensor_path": "cases/0977f2af/session-044/memt.safetensors",
+      "tensor_sha256": "930d957f2cf4371787f76ef663115fba5e98ffaa7e660d634520daded53f0b44",
+      "dot_product": 215247.50880354294
+    },
+    {
+      "chat_id": "session-019",
+      "source_session_id": "1692563c_1",
+      "tensor_path": "cases/0977f2af/session-019/memt.safetensors",
+      "tensor_sha256": "5dbe64fa2605ed40a9ab47396c2b6c8c0316f7303006c2d197570bd8e7dd2df1",
+      "dot_product": 215225.78098608722
+    },
+    {
+      "chat_id": "session-029",
+      "source_session_id": "149e026c_1",
+      "tensor_path": "cases/0977f2af/session-029/memt.safetensors",
+      "tensor_sha256": "2d59a390373b77d44427e23315ac243fdd6c99d1208782f1465d7f406a0696ef",
+      "dot_product": 215140.57563817356
+    },
+    {
+      "chat_id": "session-035",
+      "source_session_id": "e7989082_2",
+      "tensor_path": "cases/0977f2af/session-035/memt.safetensors",
+      "tensor_sha256": "09c7ec74178394bb470e9d532dea9b066de2a7db0d40e64fe2663bb72a479047",
+      "dot_product": 215005.6419133934
+    },
+    {
+      "chat_id": "session-002",
+      "source_session_id": "497cd65d",
+      "tensor_path": "cases/0977f2af/session-002/memt.safetensors",
+      "tensor_sha256": "52f84c79a9680ae1134b2e1a376d340f3ad7ffdb89237f87d265d156129e2b1a",
+      "dot_product": 214978.24426054774
+    },
+    {
+      "chat_id": "session-031",
+      "source_session_id": "f115a3db_1",
+      "tensor_path": "cases/0977f2af/session-031/memt.safetensors",
+      "tensor_sha256": "362cf576c2b8d0bb10812849cfa8f28875c4365179901e8c3a9b16ad5044ad7c",
+      "dot_product": 214889.19223239622
+    },
+    {
+      "chat_id": "session-007",
+      "source_session_id": "0207968f_1",
+      "tensor_path": "cases/0977f2af/session-007/memt.safetensors",
+      "tensor_sha256": "6912364f1f8bcf7c3cfbb1aa49c184473978164bfdf52e43910299cd8834bbea",
+      "dot_product": 214317.15684111087
+    },
+    {
+      "chat_id": "session-022",
+      "source_session_id": "9b083158_1",
+      "tensor_path": "cases/0977f2af/session-022/memt.safetensors",
+      "tensor_sha256": "0341123f58dd31540109c91655ca8650180de72e4840c5fb6e8430a6d0a10748",
+      "dot_product": 214286.679477298
+    },
+    {
+      "chat_id": "session-027",
+      "source_session_id": "bdf45964_3",
+      "tensor_path": "cases/0977f2af/session-027/memt.safetensors",
+      "tensor_sha256": "294b83bd96856dfb606176a8a8dc14fb07fa2c79ddf47ffb93b34ae79d0bd829",
+      "dot_product": 214276.51682598522
+    },
+    {
+      "chat_id": "session-006",
+      "source_session_id": "ultrachat_554962",
+      "tensor_path": "cases/0977f2af/session-006/memt.safetensors",
+      "tensor_sha256": "a3124c0d2e6ef5f49cec51ff6559ec73d3b01ca29cf68e3e463317e79e757dcc",
+      "dot_product": 213825.37160800648
+    },
+    {
+      "chat_id": "session-017",
+      "source_session_id": "357e33b5",
+      "tensor_path": "cases/0977f2af/session-017/memt.safetensors",
+      "tensor_sha256": "cadaa9412c038d016150e19c9c4458126c7e9da4a6d1449a15d197bd2f9cd7d6",
+      "dot_product": 213519.93877624685
+    },
+    {
+      "chat_id": "session-010",
+      "source_session_id": "fd7a9366_3",
+      "tensor_path": "cases/0977f2af/session-010/memt.safetensors",
+      "tensor_sha256": "bca07116c5638107ed9e738472ee18fcdd6f898e7a49f69308a98af0385755ea",
+      "dot_product": 213467.47360307554
+    },
+    {
+      "chat_id": "session-034",
+      "source_session_id": "809cbce9_3",
+      "tensor_path": "cases/0977f2af/session-034/memt.safetensors",
+      "tensor_sha256": "c06550d9b417ced95cc9f5e961467824b4952d86ba70d9ad3d562deda8de9235",
+      "dot_product": 213393.89175838348
+    },
+    {
+      "chat_id": "session-001",
+      "source_session_id": "sharegpt_l6aWsPc_0",
+      "tensor_path": "cases/0977f2af/session-001/memt.safetensors",
+      "tensor_sha256": "5e4deb26d812fb62603fb9331a9b35553fa63c67737633af16a957591c76b504",
+      "dot_product": 212783.48021093756
+    },
+    {
+      "chat_id": "session-004",
+      "source_session_id": "sharegpt_bmEgv3O_17",
+      "tensor_path": "cases/0977f2af/session-004/memt.safetensors",
+      "tensor_sha256": "65f0528b54c81e79c911da2bdeddc62e464853a1032856d19dfdcbe8be8477b1",
+      "dot_product": 211976.10441890015
+    },
+    {
+      "chat_id": "session-020",
+      "source_session_id": "cb78d607",
+      "tensor_path": "cases/0977f2af/session-020/memt.safetensors",
+      "tensor_sha256": "7b2b33777980e8cbbbb64c421493ceeb8000a2e6d15fe4e573949ecce8611f7c",
+      "dot_product": 210615.52815862602
+    },
+    {
+      "chat_id": "session-030",
+      "source_session_id": "sharegpt_qDHHlQO_27",
+      "tensor_path": "cases/0977f2af/session-030/memt.safetensors",
+      "tensor_sha256": "8eb8ffe408a407a262f59db4b2ba7c1790614e516cba9158e462c1008d4954d7",
+      "dot_product": 209348.44966211123
+    },
+    {
+      "chat_id": "session-033",
+      "source_session_id": "ultrachat_62319",
+      "tensor_path": "cases/0977f2af/session-033/memt.safetensors",
+      "tensor_sha256": "d3bba01dd05c93864e933654878de3f628f7537750600e91d0a5488001c4e73f",
+      "dot_product": 208951.48257285016
+    },
+    {
+      "chat_id": "session-025",
+      "source_session_id": "sharegpt_H2ddZjb_55",
+      "tensor_path": "cases/0977f2af/session-025/memt.safetensors",
+      "tensor_sha256": "c38e698210d9e0c35427d1e95f04b46c1127cf31b5588eae5bc88cce401087fd",
+      "dot_product": 208656.70864863452
+    },
+    {
+      "chat_id": "session-041",
+      "source_session_id": "ultrachat_143766",
+      "tensor_path": "cases/0977f2af/session-041/memt.safetensors",
+      "tensor_sha256": "bde51900fe1a9913fc79cd259adc589dbde689d56ce0023b50f2927212300b7b",
+      "dot_product": 207696.61414029775
+    },
+    {
+      "chat_id": "session-036",
+      "source_session_id": "ultrachat_446621",
+      "tensor_path": "cases/0977f2af/session-036/memt.safetensors",
+      "tensor_sha256": "ec0d8656a21cbf972cde4fb4d46c38ff0802fa689d61dbf76464344e5a5ea9ff",
+      "dot_product": 207493.38473362493
+    },
+    {
+      "chat_id": "session-037",
+      "source_session_id": "sharegpt_FqOC5e9_45",
+      "tensor_path": "cases/0977f2af/session-037/memt.safetensors",
+      "tensor_sha256": "7eff0e7743eb28c6b81b5f277471d3395ddf9de904d5e2cdac8291572df96720",
+      "dot_product": 207379.91978279367
+    },
+    {
+      "chat_id": "session-023",
+      "source_session_id": "ultrachat_449509",
+      "tensor_path": "cases/0977f2af/session-023/memt.safetensors",
+      "tensor_sha256": "a8361eecdc98cfe17fe3d0f5530aedca011d47d2d6fd961de14452b185c26223",
+      "dot_product": 206912.29911983336
+    },
+    {
+      "chat_id": "session-012",
+      "source_session_id": "ultrachat_485564",
+      "tensor_path": "cases/0977f2af/session-012/memt.safetensors",
+      "tensor_sha256": "4b4f02a13e1d557ef394095c71f762ef3eddff45a31235fbc195b9a34051c4af",
+      "dot_product": 205609.0349568953
+    },
+    {
+      "chat_id": "session-014",
+      "source_session_id": "ultrachat_211475",
+      "tensor_path": "cases/0977f2af/session-014/memt.safetensors",
+      "tensor_sha256": "7aa0798cd7c1a6fde85163eca24c6b9bfc601be34b118a73221d5a6eeae0c807",
+      "dot_product": 205492.78701604123
+    },
+    {
+      "chat_id": "session-039",
+      "source_session_id": "ultrachat_379137",
+      "tensor_path": "cases/0977f2af/session-039/memt.safetensors",
+      "tensor_sha256": "4830bb64bb67d352a057d0867ddb945880376498f982fafe5d7a83a1d873fc71",
+      "dot_product": 205282.00732144757
+    },
+    {
+      "chat_id": "session-009",
+      "source_session_id": "sharegpt_n3MgsgL_0",
+      "tensor_path": "cases/0977f2af/session-009/memt.safetensors",
+      "tensor_sha256": "feedd571d3b56d148de54b36ed4bc6a26515862182a10508039236f5218f8a99",
+      "dot_product": 205203.95451981208
+    },
+    {
+      "chat_id": "session-013",
+      "source_session_id": "sharegpt_aFQ1wf6_0",
+      "tensor_path": "cases/0977f2af/session-013/memt.safetensors",
+      "tensor_sha256": "dcc9098b74d1b67574543c3f2f49947575f6494639e0d05b75b0c4ba15723e54",
+      "dot_product": 204834.26706160893
+    },
+    {
+      "chat_id": "session-016",
+      "source_session_id": "ultrachat_68487",
+      "tensor_path": "cases/0977f2af/session-016/memt.safetensors",
+      "tensor_sha256": "d7d0c86bd369a2a18164f5fd9361437bb8d1c3f670b73cbf152b5cf5af4174e7",
+      "dot_product": 204699.3417437973
+    },
+    {
+      "chat_id": "session-005",
+      "source_session_id": "ultrachat_263095",
+      "tensor_path": "cases/0977f2af/session-005/memt.safetensors",
+      "tensor_sha256": "0641aa163fbf00c6a98a9f3cd616850894ea4666ae47dbce7205041e1c6d0105",
+      "dot_product": 202394.24645680079
+    },
+    {
+      "chat_id": "session-018",
+      "source_session_id": "sharegpt_vncOfEw_0",
+      "tensor_path": "cases/0977f2af/session-018/memt.safetensors",
+      "tensor_sha256": "c52d88b54fa3bc84c43f4202cc73c90949ade9ba8dddaa30f1bc84cd2ddff92b",
+      "dot_product": 199167.3285367555
+    },
+    {
+      "chat_id": "session-024",
+      "source_session_id": "sharegpt_9lhSKgl_7",
+      "tensor_path": "cases/0977f2af/session-024/memt.safetensors",
+      "tensor_sha256": "d90cd7f0470e9cbf8eac0dbfd3b48ffd7c535b262e6cbb07b3230f3bf72eff9c",
+      "dot_product": 195081.49593321033
+    },
+    {
+      "chat_id": "session-026",
+      "source_session_id": "sharegpt_9EFuTRi_3",
+      "tensor_path": "cases/0977f2af/session-026/memt.safetensors",
+      "tensor_sha256": "297f536a2ac04a120baf6b45e92a4833f3077255ddb02a13ab3cc3c6470b5a87",
+      "dot_product": 187902.82532833423
+    }
+  ],
+  "native_session": "613b6d89289d4df18a6544fb60241fb7",
+  "request_id": "memt|613b6d89289d4df18a6544fb60241fb7|query|06d9b15d407e4c2d92561fc328cc17e9",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "ac3655a3232a674981ee99aa26b5319d3bc86ceb2e7266f2e21801b5b94a7114",
+  "memory_updated": false,
+  "input_tokens": 41,
+  "output_tokens": 32,
+  "answer": "The provided conversation history does not contain any information about kitchen gadgets or an Air Fryer, so it is impossible to answer this question based on the text.",
+  "finish_reason": "eos",
+  "prompt_sha256": "57b36c2c2911bd29b6cd6c2ebf95b87e1b0908bb4754485dffc08a1dc3786390"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "32260d93",
+  "question": "Can you recommend a show or movie for me to watch tonight?",
+  "hypothesis": "Since I don't know your specific preferences, I recommend the critically acclaimed series *Severance* for a mind-bending thriller or the classic film *The Shawshank Redemption* for an uplifting drama.",
+  "conversation_id": "lme-nomem-8363cff330ab4cf294e19142e5a3a9f3",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "1f8188f8d65647619881e1f7caf316b4",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 82,
+    "completion_tokens": 43,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.615,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

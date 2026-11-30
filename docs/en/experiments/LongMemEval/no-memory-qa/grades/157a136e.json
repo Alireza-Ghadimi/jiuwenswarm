@@ -1,0 +1,10 @@
+{
+  "question_id": "157a136e",
+  "hypothesis": "I cannot determine the age difference because you have not provided your age or your grandma's age.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "b9d76ddb4ffa482b8fd5bef293a97d57"
+}

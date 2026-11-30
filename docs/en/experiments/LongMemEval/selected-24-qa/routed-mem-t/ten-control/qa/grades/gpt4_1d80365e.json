@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_1d80365e",
+  "hypothesis": "The user did not specify the duration of their solo camping trip to Yosemite National Park.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "83d25ba1afcc46c5a98eb3b5fbd6cd75"
+}

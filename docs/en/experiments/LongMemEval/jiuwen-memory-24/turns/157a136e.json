@@ -1,0 +1,19 @@
+{
+  "question_id": "157a136e",
+  "question": "Retrieved memories:\n[\"The user is 32 years old.\", \"The user's grandma is 75 years old and is described as energetic and sharp.\", \"The property the user is considering is zoned for agricultural use.\", \"The user is a flexitarian.\", \"The user is in their 30s.\", \"The user is an intermediate cook.\", \"The user is not getting married soon.\", \"The user is interested in local volunteer opportunities.\", \"The user is interested in spoken word poetry.\", \"The user is interested in events that involve music.\"]\n\nQuestion: How many years older is my grandma than me?",
+  "hypothesis": "Your grandma is 43 years older than you.",
+  "conversation_id": "lme-nomem-d8d6ff639c234c5dbbbdc11e2b1899e5",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "3a8fbe0ac6734fb6b33d8046dbc34ccd",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 168,
+    "total_tokens": 180,
+    "completion_tokens": 12,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.649,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

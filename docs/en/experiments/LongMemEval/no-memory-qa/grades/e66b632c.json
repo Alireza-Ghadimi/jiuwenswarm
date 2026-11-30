@@ -1,0 +1,10 @@
+{
+  "question_id": "e66b632c",
+  "hypothesis": "I do not have access to your personal records or past activities, so I cannot tell you your previous personal best time for the charity 5K run.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "1525754cfc7e42fe91d6a2cfb9c283fe"
+}

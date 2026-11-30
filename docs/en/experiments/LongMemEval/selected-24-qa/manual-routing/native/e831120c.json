@@ -1,0 +1,13 @@
+{
+  "native_session": "0d7b4e2b40874f1b990b378d09c2edbe",
+  "request_id": "memt|0d7b4e2b40874f1b990b378d09c2edbe|query|3047efeb04d74de9814abb455384d205",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "b7b9b8cf59706e5c0865f5d779c60d60ce1f196a4ad9f53793e04fd82ba3360b",
+  "memory_updated": false,
+  "input_tokens": 49,
+  "output_tokens": 27,
+  "answer": "It took you two weeks to watch all the Marvel Cinematic Universe movies and one week to watch all the main Star Wars films.",
+  "finish_reason": "eos",
+  "prompt_sha256": "27df5ae99aca0e2d9cb33573e17b137955bea18396d8309d617e6177fe1e3480"
+}

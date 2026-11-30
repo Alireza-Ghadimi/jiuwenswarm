@@ -1,0 +1,10 @@
+{
+  "question_id": "75f70248",
+  "hypothesis": "While I cannot provide a medical diagnosis, frequent sneezing in a specific room often suggests an environmental trigger like dust, mold, or pet dander, so you should consider cleaning the area and consulting a healthcare professional.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "11c812d9e75d46c99ec9e6035b96a2d3"
+}

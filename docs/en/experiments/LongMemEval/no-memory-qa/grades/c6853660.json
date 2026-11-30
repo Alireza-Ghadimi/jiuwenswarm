@@ -1,0 +1,10 @@
+{
+  "question_id": "c6853660",
+  "hypothesis": "I do not have access to your personal history or past interactions, so I cannot determine whether you recently increased or decreased your coffee limit.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "870639cd8a394278a0dee47f269fdc5e"
+}

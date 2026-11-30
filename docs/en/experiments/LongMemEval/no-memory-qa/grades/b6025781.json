@@ -1,0 +1,10 @@
+{
+  "question_id": "b6025781",
+  "hypothesis": "Consider trying sheet pan fajitas, quinoa stuffed bell peppers, or chicken and vegetable stir-fries for easy, balanced meal prep options.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "c3605eb5766b4ba2ac6841b84ba9cf94"
+}

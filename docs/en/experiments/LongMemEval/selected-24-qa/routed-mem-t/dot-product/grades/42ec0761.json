@@ -1,0 +1,10 @@
+{
+  "question_id": "42ec0761",
+  "hypothesis": "You mentioned earlier that you already have a spare screwdriver that you picked up when you organized your computer desk a while ago.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "ccfe693f4f944ae1b4853b82ca9b2888"
+}

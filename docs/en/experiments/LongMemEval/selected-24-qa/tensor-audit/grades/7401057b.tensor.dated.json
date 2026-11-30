@@ -1,0 +1,8 @@
+{
+  "question_id": "7401057b",
+  "answer": "You can redeem your accumulated Hilton Honors points for free night stays at any Hilton property, with the number of nights depending on the specific hotel and room type, as points are required for each night of the stay.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "055fb0b5f08b426ebabd00787dcd1a8b"
+}

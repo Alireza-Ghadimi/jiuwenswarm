@@ -1,0 +1,10 @@
+{
+  "question_id": "4100d0a0",
+  "hypothesis": "I do not have access to your personal information, so I cannot determine your ethnicity.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0ee5629d751e4ce18c48c3763272bd24"
+}

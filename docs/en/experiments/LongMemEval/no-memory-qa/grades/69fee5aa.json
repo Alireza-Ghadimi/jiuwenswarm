@@ -1,0 +1,10 @@
+{
+  "question_id": "69fee5aa",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal coin collection or any information about its contents.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "fe693d0a059b4235a8ec304db5d3cbb2"
+}

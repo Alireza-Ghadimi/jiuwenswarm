@@ -1,0 +1,10 @@
+{
+  "question_id": "7e00a6cb",
+  "hypothesis": "I do not have a memory of our past conversations, so I cannot recall the specific hostel I recommended previously.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "3fd0a6ebff114ccfb016acad16e1eb58"
+}

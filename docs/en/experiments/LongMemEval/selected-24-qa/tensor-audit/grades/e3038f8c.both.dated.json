@@ -1,0 +1,8 @@
+{
+  "question_id": "e3038f8c",
+  "answer": "Based on the chat history, you have a total of **96** rare items:\n*   57 rare vinyl records\n*   25 rare coins\n*   12 rare figurines",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "26d362b5e8e641ff8bd9b4fbacd41f55"
+}

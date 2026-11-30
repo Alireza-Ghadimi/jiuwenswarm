@@ -1,0 +1,10 @@
+{
+  "question_id": "c8090214",
+  "hypothesis": "The question cannot be answered because the specific dates for when you bought the iPhone 13 Pro and when you attended the Holiday Market are not provided.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "f37a8e7b3b234dbe92105633b9c93d4a"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_fe651585",
+  "question": "Retrieved memories:\n[\"Camping U Livanti has a restaurant serving Mediterranean cuisine, a snack bar, a bar, and a grocery store nearby.\", \"Camping Les Castors has a restaurant serving traditional Corsican cuisine, a bar, a snack bar, and a grocery store nearby.\", \"Camping La Pinède has a restaurant serving Mediterranean cuisine, a pizzeria, a bar, and a grocery store on site.\", \"Camping Perla di Mare has a restaurant serving French and Corsican cuisine, a snack bar, a bar, and a grocery store on site.\", \"Camping Les Castors is located in the south of Corsica, ideal for families with young children, and offers a secure play area, kids' club, mini-farm, and a pool with a children's area.\", \"On 2023-03-17, the user caught a big walleye near a drop-off using a jig with a curly tail and a St. Croix rod, and also caught three smallmouth bass (two keepers).\", \"Astronauts on the International Space Station have access to a range of different types of food, including fresh fruits and vegetables, seafood, and specially prepared meals like shrimp cocktail and lasagna, though many meals are prepared using pre-packaged, dehydrated, or irradiated ingredients.\", \"On 2023-07-03, the user liked and retweeted a post from a popular comedian, which resulted in gaining new followers.\", \"On 2023-03-10, the user caught a large walleye with friends Alex and Ryan at Lake Michigan.\", \"On 2023-03-17, the user asked the assistant what the next steps in the party planning process are, specifically inquiring about sending out invitations, planning games and activities, or preparing party favors.\"]\n\nQuestion: Who became a parent first, Rachel or Alex?",
+  "hypothesis": "I do not know.",
+  "conversation_id": "lme-nomem-e309550781aa4fb9beefc6b1a4b549b7",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "e95091f025d2475b87c1b7cf517183a3",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 442,
+    "total_tokens": 448,
+    "completion_tokens": 6,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.539,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

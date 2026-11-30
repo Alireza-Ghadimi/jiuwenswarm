@@ -1,0 +1,8 @@
+{
+  "question_id": "031748ae_abs",
+  "answer": "When you just started your new role as Software Engineer Manager, you led a team of 4 engineers.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "4c75306261694bb5ab454c27442f762f"
+}

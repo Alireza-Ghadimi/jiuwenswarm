@@ -1,0 +1,13 @@
+{
+  "native_session": "2192fb2e268b4b7284cd324f14c8d06b",
+  "request_id": "memt|2192fb2e268b4b7284cd324f14c8d06b|query|a24497e5eff240f69778415bcdd8fda3",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "933ad1b1cb968df68e5849b0b5bd613f0f5700abb1393c58edb8e5689c1f00bf",
+  "memory_updated": false,
+  "input_tokens": 39,
+  "output_tokens": 31,
+  "answer": "You attended the Seattle International Film Festival 0 months ago, as the session took place on 2021/06/01.",
+  "finish_reason": "eos",
+  "prompt_sha256": "05e31230e0832efd36654ea0d56aa4516bd09d7a89c4a0e5f83a4a632496880d"
+}

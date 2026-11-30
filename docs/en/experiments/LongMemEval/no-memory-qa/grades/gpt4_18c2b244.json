@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_18c2b244",
+  "hypothesis": "The chronological order of the events is: 1. I signed up for the rewards program at ShopRite, 2. I used a Buy One Get One Free coupon on Luvs diapers at Walmart, and 3. I redeemed $12 cashback for a $10 Amazon gift card from Ibotta.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "def0d7ad97294e1d83699891e769afe3"
+}

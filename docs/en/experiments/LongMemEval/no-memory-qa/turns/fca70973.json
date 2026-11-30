@@ -1,0 +1,19 @@
+{
+  "question_id": "fca70973",
+  "question": "I am planning another theme park weekend; do you have any suggestions?",
+  "hypothesis": "To provide specific recommendations, please let me know your preferred location, budget, and whether you are interested in Disney, Universal, or other types of theme parks.",
+  "conversation_id": "lme-nomem-9842fab12f314e7fa5f24c1e026c8829",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "fcdf439cc6da48a3bd7b1d2443a3faad",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 40,
+    "total_tokens": 73,
+    "completion_tokens": 33,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.239,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "94f70d80",
+  "question": "How long did it take me to assemble the IKEA bookshelf?",
+  "hypothesis": "I do not have access to your personal history or activities, so I cannot know how long it took you to assemble the bookshelf.",
+  "conversation_id": "lme-nomem-50a0f9ffba1843e281be9a51a8b37ca6",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "43fd28c362314b7fb132b064f999e641",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 67,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.045,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

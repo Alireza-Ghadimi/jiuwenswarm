@@ -1,0 +1,10 @@
+{
+  "question_id": "157a136e",
+  "hypothesis": "Your grandma is 43 years older than you.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "54aa9951e23147dcaff3f4ecb5f951a8"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "3fe836c9",
+  "question": "How much more was the pre-approval amount than the final sale price of the house?",
+  "hypothesis": "I cannot answer this question because the specific pre-approval amount and final sale price for the house were not provided in your prompt.",
+  "conversation_id": "lme-nomem-c4d130153a984cf293479853ce204fa1",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "c5ee11aeb90e45bb99bd5ce9a334e345",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 44,
+    "total_tokens": 71,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.044,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

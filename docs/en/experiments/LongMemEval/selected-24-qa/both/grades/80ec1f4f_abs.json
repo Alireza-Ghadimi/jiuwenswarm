@@ -1,0 +1,10 @@
+{
+  "question_id": "80ec1f4f_abs",
+  "hypothesis": "Based on the provided memory, there is no record of you visiting any museums or galleries in December. The earliest recorded visit mentioned is to the Modern Art Museum in January 2023.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "abf2bc4e772942ebb3732c0b81d0aa10"
+}

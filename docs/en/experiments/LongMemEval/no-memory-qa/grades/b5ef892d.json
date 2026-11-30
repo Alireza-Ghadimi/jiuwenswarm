@@ -1,0 +1,10 @@
+{
+  "question_id": "b5ef892d",
+  "hypothesis": "I do not have access to your personal travel history or calendar, so I cannot determine how many days you spent camping in the United States this year.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "296654c40b124cc7add95bef8ce6954e"
+}

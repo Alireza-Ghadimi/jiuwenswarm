@@ -1,0 +1,10 @@
+{
+  "question_id": "a96c20ee",
+  "hypothesis": "I do not have access to your personal history or past activities, so I cannot know where you presented your thesis poster.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "f110d5a418da4373b975239322316772"
+}

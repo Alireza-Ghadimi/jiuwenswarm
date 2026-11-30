@@ -1,0 +1,10 @@
+{
+  "question_id": "d851d5ba",
+  "hypothesis": "I do not have access to your personal financial records or past activities, so I cannot determine how much money you have raised for charity.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d6dcf558eb7442b88d0de8a3eb65fffa"
+}

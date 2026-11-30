@@ -1,0 +1,19 @@
+{
+  "question_id": "8e9d538c",
+  "question": "How many skeins of worsted weight yarn did I find in my stash?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal inventory or physical stash.",
+  "conversation_id": "lme-nomem-ba0111e24e394d8ba16b647c6db70bf0",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "e36bc80d286a42e79f320543b30cdc57",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "total_tokens": 62,
+    "completion_tokens": 20,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.827,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_d12ceb0e",
+  "hypothesis": "It is impossible to determine this average without knowing your specific age and the ages of your parents and grandparents.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "69adb739e7af418baa074b645870cbee"
+}

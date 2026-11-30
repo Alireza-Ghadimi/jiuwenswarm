@@ -1,0 +1,13 @@
+{
+  "native_session": "2bb125f8a8ef411c9808ffb09d1ce2ff",
+  "request_id": "memt|2bb125f8a8ef411c9808ffb09d1ce2ff|query|d6ef814345294457868c94361a043dc3",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "5ebb984e6ad1356dfcaff23ccd13897ed7f7a2dcc00ae63f55b8db21d5b77b4d",
+  "memory_updated": false,
+  "input_tokens": 40,
+  "output_tokens": 28,
+  "answer": "The total cost is $100, calculated by adding the $75 vet visit fee to the $25 flea medication.",
+  "finish_reason": "eos",
+  "prompt_sha256": "b034f6912b10c339ce60b07f1c3e05a4f7ffc5108c00403b7832304e60bf5818"
+}

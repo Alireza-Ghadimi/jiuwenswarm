@@ -1,0 +1,10 @@
+{
+  "question_id": "f0853d11",
+  "hypothesis": "I cannot answer this question because the specific dates for the 'Walk for Hunger' and 'Coastal Cleanup' events were not provided in your query.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "c2b467b0ffc04cfa99857f4149457437"
+}

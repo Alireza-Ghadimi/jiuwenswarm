@@ -1,0 +1,10 @@
+{
+  "question_id": "ac031881",
+  "hypothesis": "I cannot identify your specific jumpsuit designation as I do not have access to your personal records or the context of your specific situation.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "e7dfcd91b426448c816b8dc4b4a6ca3a"
+}

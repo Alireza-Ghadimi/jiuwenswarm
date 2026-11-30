@@ -1,0 +1,10 @@
+{
+  "question_id": "bc8a6e93",
+  "hypothesis": "I do not have access to your personal memories or past events, so I cannot know what you baked for your niece's birthday party.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "627636c773514901814b9543ed461400"
+}

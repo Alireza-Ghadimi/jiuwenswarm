@@ -1,0 +1,13 @@
+{
+  "native_session": "c3b7fce021274fdcb5c528101cd6ff5c",
+  "request_id": "memt|c3b7fce021274fdcb5c528101cd6ff5c|query|3c27acf80b254a029394d4843d01c5de",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "90655d169287250941faa00ac8a4cb7d4f29f7a47bc0ad55804d5846d4549d7a",
+  "memory_updated": false,
+  "input_tokens": 49,
+  "output_tokens": 28,
+  "answer": "The provided text does not contain information regarding the cost of renovations for your current house or their percentage relative to the countryside property's price.",
+  "finish_reason": "eos",
+  "prompt_sha256": "c6e18f0f35e6983b3e16cda81d9b10754959ba44d459b24d11bb5e9be7ca9623"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_4929293b",
+  "hypothesis": "I do not have access to your personal history or private information, so I cannot know which relative you are referring to or what event you participated in.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "20fd33c59cce46a3b705ee62d8a29f29"
+}

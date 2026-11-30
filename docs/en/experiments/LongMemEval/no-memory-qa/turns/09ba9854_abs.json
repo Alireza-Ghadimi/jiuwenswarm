@@ -1,0 +1,19 @@
+{
+  "question_id": "09ba9854_abs",
+  "question": "How much will I save by taking the bus from the airport to my hotel instead of a taxi?",
+  "hypothesis": "I cannot provide a specific savings amount because you have not specified which airport, hotel, or city you are traveling from and to.",
+  "conversation_id": "lme-nomem-41453ab275de467aae2a086f6be72e1d",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "122ca823a1cb4c9381ed172c85c966b3",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 46,
+    "total_tokens": 73,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.064,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

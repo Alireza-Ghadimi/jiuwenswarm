@@ -1,0 +1,10 @@
+{
+  "question_id": "eeda8a6d",
+  "hypothesis": "I cannot answer this question because you have not provided the number of fish in either of your aquariums.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "768736e162b84cf594d723d0d4c90c3c"
+}

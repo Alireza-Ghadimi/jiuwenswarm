@@ -1,0 +1,19 @@
+{
+  "question_id": "18dcd5a5",
+  "question": "I'm going back to our previous chat about the Lost Temple of the Djinn one-shot. Can you remind me how many mummies the party will face in the temple?",
+  "hypothesis": "I do not have access to your previous chat history, so I cannot recall the specific details of your \"Lost Temple of the Djinn\" one-shot; please provide the context or the number of mummies you previously decided upon.",
+  "conversation_id": "lme-nomem-65337afc16f94fb3bf3a2e57671601f1",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "30e72b8c769b48999848dcd45bdf99f6",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 61,
+    "total_tokens": 108,
+    "completion_tokens": 47,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.773,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

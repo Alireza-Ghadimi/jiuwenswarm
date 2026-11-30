@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_5438fa52",
+  "hypothesis": "The provided text does not contain information about when you attended a cultural festival or started your Spanish classes, so it is impossible to determine which event happened first.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "2e0214f557f047f38efed031cbec4abc"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "5c40ec5b",
+  "hypothesis": "You have met up with Alex from Germany twice.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "eed3c108a1ce41b9af06ecfdc6e51f43"
+}

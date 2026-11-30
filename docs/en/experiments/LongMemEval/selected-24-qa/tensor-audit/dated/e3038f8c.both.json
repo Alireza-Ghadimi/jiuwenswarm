@@ -1,0 +1,17 @@
+{
+  "question_id": "e3038f8c",
+  "tensor_case": "e3038f8c",
+  "tensor_sha256": "19f2b0d7c3f6306c0250de59b09fce30bd404a5ec74b1f490882a68c8bcd00cb",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "abcc579e4b8148a5a7c7eab013c199ce",
+  "request": "memt|abcc579e4b8148a5a7c7eab013c199ce|query|af7a6c5818504942b27a02863e3a1d4d",
+  "prompt_sha256": "4f17a0c607b532614438f58bc717e0daf2a8aeacddfae1c079e774a529c69731",
+  "input_ids_sha256": "4b761929a5c8ddb01c4fbffae4a8f36b5d9adac8dcee19b1c309ad3f3d86024a",
+  "input_tokens": 4704,
+  "answer": "Based on the chat history, you have a total of **96** rare items:\n*   57 rare vinyl records\n*   25 rare coins\n*   12 rare figurines",
+  "finish_reason": "eos"
+}

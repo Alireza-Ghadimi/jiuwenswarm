@@ -1,0 +1,56 @@
+{
+  "question": "What is the total amount I spent on gifts for my coworker and brother?",
+  "case": "a3332713",
+  "evidence": [
+    {
+      "unit_id": "46138277-505c-48ac-bdeb-7fff6910dc59",
+      "score": 0.2413793103448276,
+      "content": "The user prefers the Classic and Simple style for a personalized photo album because it is clean, elegant, and lets the photos be the focus."
+    },
+    {
+      "unit_id": "fa6397d7-1a30-44f1-b076-1a158982c637",
+      "score": 0.23076923076923078,
+      "content": "On 2023-05-28, the user stated they spent a total of $500 on gifts over the past few months."
+    },
+    {
+      "unit_id": "6b3145b4-5197-4fb8-a92a-e1248d66452e",
+      "score": 0.2222222222222222,
+      "content": "On 2023-05-20, the user is looking for a floor lamp for the dining room and is considering task lighting with a metal shade for a modern, minimalist vibe."
+    },
+    {
+      "unit_id": "0b0b0b01-7e47-4793-86a5-3ca0ca4eb0ca",
+      "score": 0.21428571428571427,
+      "content": "The user is inspired by the entrepreneurial spirit of \"How I Built This\" and the productivity tips on \"The Tim Ferriss Show\"."
+    },
+    {
+      "unit_id": "1430d2c1-044f-4140-b48f-6a917b330452",
+      "score": 0.21428571428571427,
+      "content": "The user is looking for podcasts outside of the true crime genre."
+    },
+    {
+      "unit_id": "96c5723e-6752-4297-a58d-5fd6b32226a1",
+      "score": 0.20833333333333334,
+      "content": "The user is propagating a succulent from a leaf cutting received from a friend and is doing this for the first time."
+    },
+    {
+      "unit_id": "3121eae2-9117-4005-afe5-62e4b6f65478",
+      "score": 0.2,
+      "content": "The user is looking for new kitchen utensils."
+    },
+    {
+      "unit_id": "dfcec433-f950-44fb-ae3e-aa2198d3bf52",
+      "score": 0.19444444444444445,
+      "content": "On 2023-05-20, the user is considering adding low-maintenance plants to the dining room, which has natural light during the day and is darker in the evenings."
+    },
+    {
+      "unit_id": "a599c373-7005-431f-b504-923df0a9439b",
+      "score": 0.19047619047619047,
+      "content": "On 2023-05-20, the user asked for recommendations or deals on dog beds for Max."
+    },
+    {
+      "unit_id": "0e347678-2046-477c-bde6-73e634381db3",
+      "score": 0.18867924528301888,
+      "content": "On 2023-05-30, the user asked the assistant to help with the exchange process for a necklace purchased on 2023-02-05 from a popular online jewelry retailer, as the chain is shorter than expected, and requested guidance on the customer service number."
+    }
+  ]
+}

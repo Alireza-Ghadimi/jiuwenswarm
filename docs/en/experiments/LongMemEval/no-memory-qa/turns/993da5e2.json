@@ -1,0 +1,19 @@
+{
+  "question_id": "993da5e2",
+  "question": "How long had I been using the new area rug when I rearranged my living room furniture?",
+  "hypothesis": "The provided text does not contain information about how long you had been using the new area rug.",
+  "conversation_id": "lme-nomem-61b13b5c9fcf45089e8bfe8019a95dca",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "c529224cc2fa4a41a3931008573ccde0",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 45,
+    "total_tokens": 65,
+    "completion_tokens": 20,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.813,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

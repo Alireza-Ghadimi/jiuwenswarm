@@ -1,0 +1,8 @@
+{
+  "question_id": "720133ac",
+  "answer": "The total cost of Lola's vet visit and flea medication is $75.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "39f3966d4b53477caf03ec6e09a78151"
+}

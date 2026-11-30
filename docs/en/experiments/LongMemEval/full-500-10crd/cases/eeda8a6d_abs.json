@@ -1,0 +1,280 @@
+{
+  "case": "eeda8a6d_abs",
+  "question": "How many fish are there in my 30-gallon tank?",
+  "category": "multi-session",
+  "abstention": true,
+  "candidates": 49,
+  "coefficients": [
+    0.008021263242987147,
+    0.06150357496703512,
+    0.0391593522672223,
+    0.023902109301149544,
+    0.07123448822763782,
+    0.11418286967688346,
+    0.004337645344138114,
+    0.11534131687203024,
+    0.09553469317200199,
+    0.46285691021732434
+  ],
+  "annotated": [
+    {
+      "chat": "session-031",
+      "source_session_id": "answer_3e5fea0e_abs_1",
+      "score": 9648.030926601536,
+      "rank": 1
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "answer_3e5fea0e_abs_2",
+      "score": 9498.53220861503,
+      "rank": 2
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-031",
+      "source_session_id": "answer_3e5fea0e_abs_1",
+      "score": 9648.030926601536
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "answer_3e5fea0e_abs_2",
+      "score": 9498.53220861503
+    },
+    {
+      "chat": "session-044",
+      "source_session_id": "628c958c_5",
+      "score": 8282.96567750466
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "d15d2899_4",
+      "score": 8022.050160281322
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "53e94b90",
+      "score": 7570.756078391613
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "9530353d_2",
+      "score": 7528.085113437981
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "7257e85f_1",
+      "score": 7440.898939629254
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "44e0d6e0",
+      "score": 7421.894493578084
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "sharegpt_GI7HHD8_0",
+      "score": 7409.378514845484
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "99883f38_3",
+      "score": 7316.2419787272565
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "e622a1bd",
+      "score": 7248.628540538187
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "d444f306_2",
+      "score": 7240.710313981681
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "44ba5b71_2",
+      "score": 7170.162690267022
+    },
+    {
+      "chat": "session-049",
+      "source_session_id": "c21e20ce",
+      "score": 7149.301549341023
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "4a9eb139_3",
+      "score": 7122.449037246292
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "a58c0f8d_1",
+      "score": 7053.822249208327
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "5a4c6387",
+      "score": 7045.461715049055
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "da71721f",
+      "score": 6997.190377735302
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "736f6133",
+      "score": 6856.500887997208
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "sharegpt_D2TC9GP_0",
+      "score": 6789.142607118279
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "ultrachat_400460",
+      "score": 6670.208452838346
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "sharegpt_jPlvGky_0",
+      "score": 6522.476536928442
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "sharegpt_l7gyE1o_17",
+      "score": 6520.728074949632
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "sharegpt_q1BFLM4_0",
+      "score": 6463.358540752379
+    },
+    {
+      "chat": "session-047",
+      "source_session_id": "f4eaef47",
+      "score": 6330.133350003128
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "ff687a63_1",
+      "score": 6325.334007313367
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "c8cc60d6_1",
+      "score": 6306.382002748356
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "ultrachat_367297",
+      "score": 6182.128627207813
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "ultrachat_15698",
+      "score": 6124.309415254429
+    },
+    {
+      "chat": "session-024",
+      "source_session_id": "sharegpt_MWlvrvZ_0",
+      "score": 6044.751935165174
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "a0b8b0ad_5",
+      "score": 5900.90048966555
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "ultrachat_518567",
+      "score": 5836.634191903547
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "sharegpt_M9vfBtd_0",
+      "score": 5806.784527528867
+    },
+    {
+      "chat": "session-045",
+      "source_session_id": "sharegpt_u58X6c3_0",
+      "score": 5741.759324647703
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "sharegpt_YpleI8A_285",
+      "score": 5497.171764515906
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "ultrachat_185041",
+      "score": 5459.163097204033
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "ultrachat_103878",
+      "score": 5296.808912429191
+    },
+    {
+      "chat": "session-046",
+      "source_session_id": "ultrachat_529087",
+      "score": 5268.108102678395
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "sharegpt_oFVXmbr_42",
+      "score": 5211.890147594381
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "sharegpt_3owjvgf_0",
+      "score": 5206.413457220171
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "ultrachat_124888",
+      "score": 5185.225971865818
+    },
+    {
+      "chat": "session-042",
+      "source_session_id": "sharegpt_TXDvX38_0",
+      "score": 5133.526513706808
+    },
+    {
+      "chat": "session-048",
+      "source_session_id": "ultrachat_544853",
+      "score": 5123.530382793871
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "sharegpt_P01BTRw_0",
+      "score": 5089.9245535076425
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "sharegpt_2TxYMX9_0",
+      "score": 4974.628910713916
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "sharegpt_ErOTMZ3_223",
+      "score": 4973.290401739007
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "ultrachat_199093",
+      "score": 4967.065743930629
+    },
+    {
+      "chat": "session-043",
+      "source_session_id": "ultrachat_156831",
+      "score": 4618.722794730593
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "sharegpt_zFOHil8_0",
+      "score": 4351.570205236864
+    }
+  ]
+}

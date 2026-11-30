@@ -1,0 +1,18 @@
+{
+  "question_id": "720133ac",
+  "tensor_case": "720133ac",
+  "tensor_sha256": "5ebb984e6ad1356dfcaff23ccd13897ed7f7a2dcc00ae63f55b8db21d5b77b4d",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "413c0576ba054a3285339ead23968267",
+  "request": "memt|413c0576ba054a3285339ead23968267|query|e83b0de6ef974d59affeeca56a9a7d55",
+  "prompt_sha256": "29f14d05f8890a0fda514e0bf78475befc22fb32ace9e17603f3f7f6a3779121",
+  "input_ids_sha256": "2c5608483d0cac92442246fc188cba3ed28556da427d7f38a979d2035bd9ed3d",
+  "input_tokens": 4724,
+  "answer": "The total cost of Lola's vet visit and flea medication is $75.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

@@ -1,0 +1,8 @@
+{
+  "question_id": "031748ae_abs",
+  "answer": "You lead a team of 6 engineers.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "c00b8040af754909bf25ccf5cb9627f8"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "d24813b1",
+  "hypothesis": "Opt for easy-to-eat finger foods like cookies, brownies, or mini tarts that can be prepared in advance and served without requiring plates or utensils.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d63b87eb947b4057a8901e3d9a23b545"
+}

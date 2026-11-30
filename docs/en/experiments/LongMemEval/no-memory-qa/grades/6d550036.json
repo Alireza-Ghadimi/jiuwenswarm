@@ -1,0 +1,10 @@
+{
+  "question_id": "6d550036",
+  "hypothesis": "I do not have access to your personal work history or current employment details, so I cannot determine how many projects you have led.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0294efa87bde4a508f58ec6a78ad35a5"
+}

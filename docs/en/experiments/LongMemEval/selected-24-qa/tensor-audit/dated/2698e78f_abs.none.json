@@ -1,0 +1,17 @@
+{
+  "question_id": "2698e78f_abs",
+  "tensor_case": "2698e78f_abs",
+  "tensor_sha256": "7e24b3118cf01abc7614255bd9f003463de01c76cced5ff196737aed33a0ae83",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "9d00cbc3ac6a475594a1691336936989",
+  "request": "memt|9d00cbc3ac6a475594a1691336936989|query|a31143f5baad438cbfdf23158410e1de",
+  "prompt_sha256": "29be4c34fbc47845b30129320328841ead209cb81380e5c130c75f5952b1e6f7",
+  "input_ids_sha256": "b68f1b21faaa312752f68f8b1f5a10306a3680f013d8cf4c7dd9a8c2ab621f7b",
+  "input_tokens": 79,
+  "answer": "I do not have access to your personal chat history or medical records, so I cannot determine how often you see Dr. Johnson.",
+  "finish_reason": "eos"
+}

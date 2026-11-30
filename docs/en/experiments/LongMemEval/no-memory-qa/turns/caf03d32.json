@@ -1,0 +1,19 @@
+{
+  "question_id": "caf03d32",
+  "question": "I've been struggling with my slow cooker recipes. Any advice on getting better results?",
+  "hypothesis": "To improve your slow cooker results, ensure you don't overfill the pot, keep the lid on to maintain heat, and add delicate vegetables or dairy products near the end of the cooking time.",
+  "conversation_id": "lme-nomem-b645faf78e1c422c99c4468490a7b399",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "b0f8925e6a624f5ba3fbcc0b886e0035",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 43,
+    "total_tokens": 83,
+    "completion_tokens": 40,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.521,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

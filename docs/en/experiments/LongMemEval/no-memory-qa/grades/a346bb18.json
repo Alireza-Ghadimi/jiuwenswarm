@@ -1,0 +1,10 @@
+{
+  "question_id": "a346bb18",
+  "hypothesis": "I cannot answer this question because you have not provided your target time or your actual finish time.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "e2e2c011d4a049888ccfd28ce8eaa03f"
+}

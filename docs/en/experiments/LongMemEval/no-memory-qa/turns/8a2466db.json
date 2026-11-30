@@ -1,0 +1,19 @@
+{
+  "question_id": "8a2466db",
+  "question": "Can you recommend some resources where I can learn more about video editing?",
+  "hypothesis": "For learning video editing, you can explore free tutorials on YouTube channels like Premiere Gal or Film Riot, structured courses on platforms like Udemy or LinkedIn Learning, and official documentation for software such as Adobe Premiere Pro or DaVinci Resolve.",
+  "conversation_id": "lme-nomem-8010a1b0c6b94c0b9dd7ccf4578db94a",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "696d74010c3c43a98ad80b5128d9c1d9",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 40,
+    "total_tokens": 88,
+    "completion_tokens": 48,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.745,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

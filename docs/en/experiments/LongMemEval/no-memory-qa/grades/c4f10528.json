@@ -1,0 +1,10 @@
+{
+  "question_id": "c4f10528",
+  "hypothesis": "You are likely thinking of **Nasi Goreng Kambing Pak Darto**, which is a popular spot located within Cihampelas Walk (Cipaganti) known for its goat fried rice.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "220507c9e3b0410a8ba6475f79847f6e"
+}

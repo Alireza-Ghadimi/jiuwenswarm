@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_8c8961ae",
+  "hypothesis": "I do not have access to your personal history or travel records, so I cannot determine which trip you took first.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "29d5647b511e40528d4cef0f1c28c229"
+}

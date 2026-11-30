@@ -1,0 +1,10 @@
+{
+  "question_id": "9ea5eabc",
+  "hypothesis": "I do not have access to your personal history or travel records, so I cannot know where you went on your most recent family trip.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "dc07d579f1224569a0067f709913019b"
+}

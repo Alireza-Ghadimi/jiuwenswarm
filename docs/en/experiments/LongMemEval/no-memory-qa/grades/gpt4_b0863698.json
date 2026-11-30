@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_b0863698",
+  "hypothesis": "I do not have access to your personal history or calendar, so I cannot determine when you participated in the 5K charity run.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a287be4747bc4d5c891636822f41ea00"
+}

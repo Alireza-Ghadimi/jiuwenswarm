@@ -1,0 +1,10 @@
+{
+  "question_id": "b46e15ed",
+  "hypothesis": "It is impossible to determine the number of months that have passed because the specific dates of your participation are not provided.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "2bd314eb175a43aa9c6003a1a701f46b"
+}

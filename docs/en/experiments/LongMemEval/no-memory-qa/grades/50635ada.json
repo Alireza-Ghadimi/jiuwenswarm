@@ -1,0 +1,10 @@
+{
+  "question_id": "50635ada",
+  "hypothesis": "I do not have access to your personal account information or travel history, so I cannot determine your previous United Airlines frequent flyer status.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "4ba52b68cd444bceab146a8a7b01ac47"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "19b5f2b3",
+  "hypothesis": "I do not have access to your personal travel history or records, so I cannot determine how long you were in Japan.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "845c501870194205949de1a0230e3801"
+}

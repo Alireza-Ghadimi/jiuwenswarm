@@ -1,0 +1,10 @@
+{
+  "question_id": "eace081b",
+  "hypothesis": "I do not have access to your personal plans or itinerary, so I cannot know where you are staying for your birthday trip to Hawaii.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "ad66ac6b0c8e4475a2e18c60354c361a"
+}

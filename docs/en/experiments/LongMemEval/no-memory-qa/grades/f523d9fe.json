@@ -1,0 +1,10 @@
+{
+  "question_id": "f523d9fe",
+  "hypothesis": "I do not have access to your previous conversation history, so I cannot recall which specific show you mentioned.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "06dfed930cd84e7080d761cb319a8eff"
+}

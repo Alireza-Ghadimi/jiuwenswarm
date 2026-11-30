@@ -1,0 +1,18 @@
+{
+  "question_id": "0977f2af",
+  "tensor_case": "0977f2af",
+  "tensor_sha256": "125c6325bd42095ae751ae26bcbf2b3d4e531a8a5e5767b6c848df32ee62eaf6",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "6b043ae4a48449e0b277716dd1f595a8",
+  "request": "memt|6b043ae4a48449e0b277716dd1f595a8|query|acfb274888374153827daf28eddb35ce",
+  "prompt_sha256": "e628760996bbf869c0bf2493fb8ef7f10e9d34354802c275e057f5167737024b",
+  "input_ids_sha256": "0fe434a4ce507a124bbf15b33c078c542719da2ac5894bb6b197cfe1e8a6c59c",
+  "input_tokens": 4651,
+  "answer": "The provided memory does not contain information about a kitchen gadget you invested in before acquiring the Air Fryer.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

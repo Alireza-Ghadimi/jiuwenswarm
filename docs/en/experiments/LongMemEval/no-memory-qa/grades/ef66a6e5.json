@@ -1,0 +1,10 @@
+{
+  "question_id": "ef66a6e5",
+  "hypothesis": "I do not have access to your personal history or past activities, so I cannot determine how many sports you have played competitively.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "724891aa822d487ab1fe057b8e635469"
+}

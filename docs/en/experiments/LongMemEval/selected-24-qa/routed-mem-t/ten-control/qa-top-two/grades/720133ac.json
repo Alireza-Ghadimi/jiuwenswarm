@@ -1,0 +1,10 @@
+{
+  "question_id": "720133ac",
+  "hypothesis": "The total cost is $50, which includes the $25 discounted consultation fee and the $25 flea medication.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "c0e6eb9a539b4a95831b3a9b996048dd"
+}

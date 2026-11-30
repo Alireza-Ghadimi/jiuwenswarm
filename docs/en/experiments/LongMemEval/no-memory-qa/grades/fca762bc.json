@@ -1,0 +1,10 @@
+{
+  "question_id": "fca762bc",
+  "hypothesis": "The language learning app that prominently uses mnemonics to help learners memorize words and phrases is Memrise.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "c34e99e397a042a689fcbf042b870f18"
+}

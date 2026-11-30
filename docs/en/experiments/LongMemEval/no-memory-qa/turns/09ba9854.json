@@ -1,0 +1,19 @@
+{
+  "question_id": "09ba9854",
+  "question": "How much will I save by taking the train from the airport to my hotel instead of a taxi?",
+  "hypothesis": "I cannot provide a specific savings amount because you have not specified the location, distance, or current prices for the train and taxi services.",
+  "conversation_id": "lme-nomem-6ec81faac13940bf956d8108eddbdadc",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "2ea8d76456a54e32ab23d3e98c545f2d",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 46,
+    "total_tokens": 74,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.111,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

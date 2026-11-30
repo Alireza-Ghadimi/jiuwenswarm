@@ -1,0 +1,19 @@
+{
+  "question_id": "505af2f5",
+  "question": "I was thinking of trying a new coffee creamer recipe. Any recommendations?",
+  "hypothesis": "For a simple and delicious option, try mixing equal parts heavy cream and half-and-half with a splash of vanilla extract and a touch of maple syrup.",
+  "conversation_id": "lme-nomem-f3d29ec673884ceda5ffc58ea80a59da",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "850a4acfd6f94da4b5bec29022dfd244",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 72,
+    "completion_tokens": 31,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.193,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_88806d6e",
+  "question": "Who did I meet first, Mark and Sarah or Tom?",
+  "hypothesis": "I do not have access to your personal history or memories, so I cannot know who you met first.",
+  "conversation_id": "lme-nomem-4c347b94b9ff4a9c84895a7a665f7463",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "016636665c954dc290b54836af7fe91c",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 38,
+    "total_tokens": 60,
+    "completion_tokens": 22,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.874,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

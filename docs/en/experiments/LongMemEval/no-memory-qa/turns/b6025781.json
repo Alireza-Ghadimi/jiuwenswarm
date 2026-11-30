@@ -1,0 +1,19 @@
+{
+  "question_id": "b6025781",
+  "question": "I'm planning my meal prep next week, any suggestions for new recipes?",
+  "hypothesis": "Consider trying sheet pan fajitas, quinoa stuffed bell peppers, or chicken and vegetable stir-fries for easy, balanced meal prep options.",
+  "conversation_id": "lme-nomem-2dda1e67788a4c09ae7c4f62d677566c",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "0502ccd9a6c9406f940f18e24232b8db",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 70,
+    "completion_tokens": 29,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.097,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

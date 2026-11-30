@@ -1,0 +1,17 @@
+{
+  "question_id": "42ec0761",
+  "tensor_case": "42ec0761",
+  "tensor_sha256": "2bf3ade7fdd254b7eb66f692e3258775f94fc08fa0e3a23ace8bdd656f5c8dc4",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "d7f27d4934824edca3a488a017814054",
+  "request": "memt|d7f27d4934824edca3a488a017814054|query|59b5ce4d38ef43f58c5773a56824d223",
+  "prompt_sha256": "b10e2782987e5842a8b8249eedf7fec1323c8210568e6a5ea0d38ebb0a9caea9",
+  "input_ids_sha256": "bc890036d354834a8b7953c0c6a9c1e88761dff44ae6f68fa8ef76e02acc8e17",
+  "input_tokens": 83,
+  "answer": "I do not have access to your personal inventory or physical surroundings, so I cannot determine if you have a spare screwdriver.",
+  "finish_reason": "eos"
+}

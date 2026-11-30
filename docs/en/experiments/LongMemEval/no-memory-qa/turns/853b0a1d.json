@@ -1,0 +1,19 @@
+{
+  "question_id": "853b0a1d",
+  "question": "How old was I when my grandma gave me the silver necklace?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal history or specific memories.",
+  "conversation_id": "lme-nomem-58501eefcfcc4632a5c099cfd3ed8475",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "f1d7f7596132426a9b2b94da7b11cd06",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 59,
+    "completion_tokens": 20,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.791,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

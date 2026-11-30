@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_2f8be40d",
+  "hypothesis": "I do not have access to your personal calendar or attendance records, so I cannot determine how many weddings you have attended this year.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "ed29bae310d343b4a9d2942bb7ec8fce"
+}

@@ -1,0 +1,8 @@
+{
+  "question_id": "a3332713",
+  "answer": "You spent a total of $200 on gifts for your coworker and brother.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "66bb7fad53c342e3be50549463c287f4"
+}

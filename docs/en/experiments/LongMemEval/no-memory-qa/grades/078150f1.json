@@ -1,0 +1,10 @@
+{
+  "question_id": "078150f1",
+  "hypothesis": "I cannot answer this question because you have not provided the amount of money you raised or your initial fundraising goal.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "566e8f2ef45b4514bbfc8c39ecc6d2b2"
+}

@@ -1,0 +1,18 @@
+{
+  "question_id": "gpt4_5438fa52",
+  "tensor_case": "gpt4_5438fa52",
+  "tensor_sha256": "d11c1ec2cd4d9214e52e8c7dde50e4969a37f91d193efe8dcef181c9afcad717",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "38bd10b73c224cd2912aa1b7a18de1ad",
+  "request": "memt|38bd10b73c224cd2912aa1b7a18de1ad|query|969cb22f15a34a1aa40a3b84ff16d79c",
+  "prompt_sha256": "285ece19ea49c11e73c5c1cfda7ffaf0f70121f15e68613b885fdd8909c7809b",
+  "input_ids_sha256": "a04452015e765686b34194fdb525b19da1d7c68a2866915c89fb4c4274bf0ab2",
+  "input_tokens": 45,
+  "answer": "The cultural festival happened first, as you attended it in February and started your Spanish classes in March.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

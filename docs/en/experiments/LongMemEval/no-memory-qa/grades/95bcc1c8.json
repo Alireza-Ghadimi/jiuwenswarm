@@ -1,0 +1,10 @@
+{
+  "question_id": "95bcc1c8",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal experiences or memory of the open mic night you attended.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "c0e015ee691d4b789432fb1f1b9fcccf"
+}

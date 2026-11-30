@@ -1,0 +1,13 @@
+{
+  "native_session": "022ecafa488c414cb92776e8474acd4d",
+  "request_id": "memt|022ecafa488c414cb92776e8474acd4d|query|0911432da11d427c82e39b32402ac0e2",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "125c6325bd42095ae751ae26bcbf2b3d4e531a8a5e5767b6c848df32ee62eaf6",
+  "memory_updated": false,
+  "input_tokens": 4651,
+  "output_tokens": 15,
+  "answer": "You invested in a new Instant Pot before getting the Air Fryer.",
+  "finish_reason": "eos",
+  "prompt_sha256": "e628760996bbf869c0bf2493fb8ef7f10e9d34354802c275e057f5167737024b"
+}

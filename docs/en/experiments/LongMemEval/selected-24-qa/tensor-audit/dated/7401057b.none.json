@@ -1,0 +1,17 @@
+{
+  "question_id": "7401057b",
+  "tensor_case": "7401057b",
+  "tensor_sha256": "7b32b20b8a2e8d4748a557d95846cbc9af6f3fd65dc6ad0782332ed06e19a7e0",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "58406adb21cf4da7b3b26de5446130ed",
+  "request": "memt|58406adb21cf4da7b3b26de5446130ed|query|212d7d28eed042a4a7c8ac173dec0556",
+  "prompt_sha256": "95e0d0007bc888ef8e6ea56697e1414156dc9ccd8f1e51552886fbc9678e127f",
+  "input_ids_sha256": "7b9d149c57fbb108aa572a0469accc9f6f97acd1173854bd717bc88ff2161c0d",
+  "input_tokens": 88,
+  "answer": "I cannot answer this question because there is no relevant chat history stored in my memory.",
+  "finish_reason": "eos"
+}

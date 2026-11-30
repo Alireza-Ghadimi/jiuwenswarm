@@ -1,0 +1,10 @@
+{
+  "question_id": "6c49646a",
+  "hypothesis": "I cannot answer this question because you have not provided the specific distances for your four road trips.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "3150026a9b7d47c3bb3c280f57bdf12c"
+}

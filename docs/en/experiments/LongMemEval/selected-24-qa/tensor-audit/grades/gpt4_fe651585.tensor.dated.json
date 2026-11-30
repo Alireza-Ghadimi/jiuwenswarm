@@ -1,0 +1,8 @@
+{
+  "question_id": "gpt4_fe651585",
+  "answer": "Rachel became a parent first, as she gave birth to Jackson and Julia in February 2012, while Alex and his wife are expecting their first child in June 2023.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "b42e62167cb8403f83d9c03f380c432a"
+}

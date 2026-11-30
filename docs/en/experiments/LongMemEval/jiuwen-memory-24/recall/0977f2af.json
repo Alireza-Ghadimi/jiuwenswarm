@@ -1,0 +1,56 @@
+{
+  "question": "What new kitchen gadget did I invest in before getting the Air Fryer?",
+  "case": "0977f2af",
+  "evidence": [
+    {
+      "unit_id": "6ec2bc38-82eb-4048-abb3-82dce0f398ed",
+      "score": 0.20588235294117646,
+      "content": "The user is interested in participating in the \"Art in the Park\" sculpture festival in the nearby city on 2023-06-15 and 2023-06-16."
+    },
+    {
+      "unit_id": "6bdf4397-3973-4c24-aede-d468109ea687",
+      "score": 0.2,
+      "content": "On 2023-05-21, the user acquired an Air Fryer."
+    },
+    {
+      "unit_id": "ec2ffd33-36b8-463f-ac8d-13c2e4ce8ad2",
+      "score": 0.2,
+      "content": "The user is interested in the triathlon option for a new fitness goal."
+    },
+    {
+      "unit_id": "eb5ba877-2584-46d9-be29-b8ee961490cb",
+      "score": 0.18181818181818182,
+      "content": "The user plans to look for a sprint-distance triathlon in the local area, possibly in the spring."
+    },
+    {
+      "unit_id": "aac1ad9a-799d-4ecb-afc2-5ebd276f36b7",
+      "score": 0.16666666666666666,
+      "content": "On 2023-05-21, the user asked for tips on making crispy sweet potato fries in an Air Fryer."
+    },
+    {
+      "unit_id": "8fd265d2-9abf-47a7-a79c-78949daf9e50",
+      "score": 0.16666666666666666,
+      "content": "On 2023-05-21, the assistant advised the user to adjust the cooking time for chicken breast when using the pressure cooker and to monitor the internal temperature of the chicken."
+    },
+    {
+      "unit_id": "4a8e8e03-2406-4312-ba5f-08364e50ac32",
+      "score": 0.16666666666666666,
+      "content": "The user is interested in the qualities required for success in the culinary industry, specifically regarding adaptability and handling ingredient shortages."
+    },
+    {
+      "unit_id": "f9d0c162-f503-417a-9d33-2a4408a8f80f",
+      "score": 0.15384615384615385,
+      "content": "The user works in the IT industry as a software engineer."
+    },
+    {
+      "unit_id": "24ebadc1-8a18-4093-8ebd-c8e1079c40ee",
+      "score": 0.15,
+      "content": "On 2023-05-21, the user started preparing the ingredients for the Korean Chicken Stew."
+    },
+    {
+      "unit_id": "3083a7be-3b6d-4358-9f77-718c7f5f58b5",
+      "score": 0.14814814814814814,
+      "content": "The user is an international student enrolled in a graduate program in marriage and family therapy in the United States and holds a student visa."
+    }
+  ]
+}

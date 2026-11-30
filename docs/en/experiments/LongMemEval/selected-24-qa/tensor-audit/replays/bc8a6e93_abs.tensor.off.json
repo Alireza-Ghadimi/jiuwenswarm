@@ -1,0 +1,18 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "tensor_case": "bc8a6e93_abs",
+  "tensor_sha256": "c59cb20ae5542aa71fa5080eed2dcedacb63c7a1dd72663580623e8d883637b9",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "d0be29d57c5f46f5bcbf460ccd947dfa",
+  "request": "memt|d0be29d57c5f46f5bcbf460ccd947dfa|query|31a2cdfea9ef49dc86ea40a018e3b193",
+  "prompt_sha256": "5a6007ee203eb5a96f39df617539f47d4013fbb573ab2847eefda1a3f2180e1e",
+  "input_ids_sha256": "d1b99de7d8f3fdef3b34529bffed169468d6637c50d732573000c6f10fd4671b",
+  "input_tokens": 37,
+  "answer": "I cannot answer this question because I do not have access to your personal memories or past events.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_f2262a51",
+  "question": "How many different doctors did I visit?",
+  "hypothesis": "I do not have access to your personal medical records or history, so I cannot determine how many doctors you have visited.",
+  "conversation_id": "lme-nomem-7151022ef0ee4d00a4a8262f582a03a4",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "645c4492f62a410ea9649fbd88fc788b",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 34,
+    "total_tokens": 59,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.995,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "d596882b",
+  "question": "I'm planning another trip to New York City and I was wondering if you could remind me of that vegan eatery you recommended last time, the one with multiple locations throughout the city?",
+  "hypothesis": "I do not have a memory of our past conversations, so I cannot recall the specific vegan eatery I recommended previously.",
+  "conversation_id": "lme-nomem-e746277641bc41e9b9528161b12d1688",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "aa0c8468689f416087c11e5c42af5d4e",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 63,
+    "total_tokens": 88,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.012,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

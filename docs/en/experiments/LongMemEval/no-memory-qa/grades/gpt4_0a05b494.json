@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_0a05b494",
+  "hypothesis": "It is impossible to determine who you met first because this information is not provided in your question.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "617b3c4f1f2845b488de3bae808584bb"
+}

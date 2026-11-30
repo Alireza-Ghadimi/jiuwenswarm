@@ -1,0 +1,13 @@
+{
+  "native_session": "74a20cccdedf4a999004a71534cb3ae3",
+  "request_id": "memt|74a20cccdedf4a999004a71534cb3ae3|query|547d2430d7154a308b2cefecf73c50b1",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "223752702df339fb081b3b628258e5ee352ebdc2fd719b96829c3a4c813247f4",
+  "memory_updated": false,
+  "input_tokens": 4721,
+  "output_tokens": 34,
+  "answer": "The cost of the renovations ($20,000) is 10% of the countryside property's price ($200,000).",
+  "finish_reason": "eos",
+  "prompt_sha256": "1038ff0e4ccdf28d7e9e4453be8a0a37a4cd49a891b54dfbcb09f1dfa3ce241e"
+}

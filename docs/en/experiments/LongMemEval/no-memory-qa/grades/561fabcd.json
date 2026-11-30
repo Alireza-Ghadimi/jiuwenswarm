@@ -1,0 +1,10 @@
+{
+  "question_id": "561fabcd",
+  "hypothesis": "I do not have access to our previous conversations, so I do not recall the name we decided on for the Radiation Amplified zombie.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "174c95b3dbb54cb9808d751101379bf1"
+}

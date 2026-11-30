@@ -1,0 +1,10 @@
+{
+  "question_id": "86f00804",
+  "hypothesis": "I do not have access to your physical surroundings or personal activities, so I cannot know which book you are currently reading.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "7b22dca4fbca42b7bcd253c44bd38050"
+}

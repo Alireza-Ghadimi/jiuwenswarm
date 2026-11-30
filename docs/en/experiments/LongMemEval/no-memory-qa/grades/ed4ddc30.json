@@ -1,0 +1,10 @@
+{
+  "question_id": "ed4ddc30",
+  "hypothesis": "I do not have access to your physical refrigerator or personal inventory, so I cannot determine how many dozen eggs you currently have stocked.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "24ce6b5af9dd4fa8b2b309c6dcd97c88"
+}

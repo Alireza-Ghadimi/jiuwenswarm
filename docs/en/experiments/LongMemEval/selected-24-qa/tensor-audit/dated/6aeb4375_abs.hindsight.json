@@ -1,0 +1,17 @@
+{
+  "question_id": "6aeb4375_abs",
+  "tensor_case": "6aeb4375_abs",
+  "tensor_sha256": "4ae107f03d43e365a635d21431461de96fe2fc714b228847f0fb07866dc7a5a3",
+  "arm": "hindsight",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "523e3a789d524f24becb1ee6a364a144",
+  "request": "memt|523e3a789d524f24becb1ee6a364a144|query|dbf6e4422f52482a8a575b5fa678a850",
+  "prompt_sha256": "544cb2e9b5d4e4dd776437fbed0072c65eb568c930b6a3d27f6621f8e98d97d4",
+  "input_ids_sha256": "f58fa66a37e5a3dbfbf069c9de1c556002b9e20d56f57fe0baf461cb23ba472b",
+  "input_tokens": 4668,
+  "answer": "The provided memory does not contain information about how many Italian restaurants the user has tried.",
+  "finish_reason": "eos"
+}

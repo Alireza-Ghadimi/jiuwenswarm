@@ -1,0 +1,18 @@
+{
+  "question_id": "gpt4_5438fa52",
+  "tensor_case": "gpt4_5438fa52",
+  "tensor_sha256": "d11c1ec2cd4d9214e52e8c7dde50e4969a37f91d193efe8dcef181c9afcad717",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "b527d79824294d349068c19d35e01417",
+  "request": "memt|b527d79824294d349068c19d35e01417|query|64180222b4df4ebca8abd1fb86e61c8c",
+  "prompt_sha256": "285ece19ea49c11e73c5c1cfda7ffaf0f70121f15e68613b885fdd8909c7809b",
+  "input_ids_sha256": "a04452015e765686b34194fdb525b19da1d7c68a2866915c89fb4c4274bf0ab2",
+  "input_tokens": 45,
+  "answer": "I do not have access to your personal history, so I cannot determine which event occurred first.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

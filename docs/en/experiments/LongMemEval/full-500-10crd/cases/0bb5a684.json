@@ -1,0 +1,245 @@
+{
+  "case": "0bb5a684",
+  "question": "How many days before the team meeting I was preparing for did I attend the workshop on 'Effective Communication in the Workplace'?",
+  "category": "temporal-reasoning",
+  "abstention": false,
+  "candidates": 42,
+  "coefficients": [
+    -0.025925699450576555,
+    0.04810599122152326,
+    0.10233546741156536,
+    0.09315734069510301,
+    0.18883289657979388,
+    0.07839327301499667,
+    0.006466280774494435,
+    0.09492324478382196,
+    0.21826917513730415,
+    0.22676076092700143
+  ],
+  "annotated": [
+    {
+      "chat": "session-006",
+      "source_session_id": "answer_e936197f_1",
+      "score": 33095.01380438997,
+      "rank": 2
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "answer_e936197f_2",
+      "score": 31795.963679625373,
+      "rank": 3
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-024",
+      "source_session_id": "826d51da_3",
+      "score": 33584.292337822946
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "answer_e936197f_1",
+      "score": 33095.01380438997
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "answer_e936197f_2",
+      "score": 31795.963679625373
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "1a14d6cb_1",
+      "score": 31523.83395498032
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "565929a2_2",
+      "score": 31494.24275351362
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "3c8e7c0e_3",
+      "score": 31389.413851598165
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "fce8bb8a_2",
+      "score": 31358.780825921436
+    },
+    {
+      "chat": "session-042",
+      "source_session_id": "d794dec9_2",
+      "score": 30758.660550781762
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "a126eeab_3",
+      "score": 30748.823834525883
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "7652f851_1",
+      "score": 30633.019223520714
+    },
+    {
+      "chat": "session-031",
+      "source_session_id": "dc7c53fa_4",
+      "score": 29625.839317231632
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "b10d0907_2",
+      "score": 29544.39331452559
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "3548cae3",
+      "score": 29360.417000204467
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "b2d46bf2",
+      "score": 29215.81111272079
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "sharegpt_AzkYB5s_0",
+      "score": 29070.21915338853
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "343117f2_2",
+      "score": 29010.40105862807
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "sharegpt_79vV0aT_377",
+      "score": 28968.869248358198
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "5db74a99",
+      "score": 28954.74323581886
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "c4e5d969_1",
+      "score": 28895.250725711903
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "79a20d73",
+      "score": 28811.27628888235
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "sharegpt_6dPUCcK_13",
+      "score": 28702.657254691272
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "e153da76",
+      "score": 28620.711393834645
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "sharegpt_G4vV1Tn_21",
+      "score": 28283.737094048618
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "abe4ec94_2",
+      "score": 28153.373590443996
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "sharegpt_CcgnSUX_5",
+      "score": 28121.285337716225
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "7743a4f9_1",
+      "score": 28075.018906678557
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "ultrachat_226759",
+      "score": 27734.525593221926
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "ultrachat_62919",
+      "score": 27715.006498268638
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "73ba8380_5",
+      "score": 27596.63204531
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "sharegpt_9iUZNsL_0",
+      "score": 27366.50378422432
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "sharegpt_dC2lLD9_0",
+      "score": 27348.200246080843
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "sharegpt_d3UV0eu_0",
+      "score": 27294.68158028273
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "ultrachat_218081",
+      "score": 27144.277210891374
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "ultrachat_112203",
+      "score": 27119.75205353559
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "sharegpt_inuIr9J_19",
+      "score": 26932.67059245829
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "ultrachat_116758",
+      "score": 26608.646682380466
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "sharegpt_6pxy48o_21",
+      "score": 26234.487431749127
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "ultrachat_472501",
+      "score": 26204.784899474456
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "ultrachat_14853",
+      "score": 25400.90779039975
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "sharegpt_m2FmQoN_9",
+      "score": 25281.547341583537
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "sharegpt_zuIDBpz_0",
+      "score": 24540.12306446105
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "sharegpt_CIPQtDW_0",
+      "score": 23524.35307135554
+    }
+  ]
+}

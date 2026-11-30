@@ -1,0 +1,18 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "tensor_case": "bc8a6e93_abs",
+  "tensor_sha256": "c59cb20ae5542aa71fa5080eed2dcedacb63c7a1dd72663580623e8d883637b9",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "1de268bba26c4d3a93795b74135c1694",
+  "request": "memt|1de268bba26c4d3a93795b74135c1694|query|d4ff162a68354ff6a7d7653a28dadb10",
+  "prompt_sha256": "5a6007ee203eb5a96f39df617539f47d4013fbb573ab2847eefda1a3f2180e1e",
+  "input_ids_sha256": "d1b99de7d8f3fdef3b34529bffed169468d6637c50d732573000c6f10fd4671b",
+  "input_tokens": 37,
+  "answer": "You baked a big, fancy cake with a lot of layers and decorations.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

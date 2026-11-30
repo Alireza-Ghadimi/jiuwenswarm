@@ -1,0 +1,8 @@
+{
+  "question_id": "a96c20ee_abs",
+  "answer": "The provided memory does not contain information about the user presenting a poster for an undergrad course research project; it only records that the user presented a poster on thesis research about education technology at their first research conference at Harvard University in Summer 2023.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "3ab29451310145c487e866fc32ed241a"
+}

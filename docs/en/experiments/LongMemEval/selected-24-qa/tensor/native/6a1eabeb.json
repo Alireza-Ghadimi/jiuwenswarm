@@ -1,0 +1,13 @@
+{
+  "native_session": "5945402eaf2849e694758bbf15c04b80",
+  "request_id": "memt|5945402eaf2849e694758bbf15c04b80|query|ff7dfe871e87438a87ba06b4cda2f2a7",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "5182b15cd519bb8ac91da24d59b670bbdbac21135527bc55ab2f0c40b307e993",
+  "memory_updated": false,
+  "input_tokens": 40,
+  "output_tokens": 20,
+  "answer": "Your personal best time in the charity 5K run was 25:50.",
+  "finish_reason": "eos",
+  "prompt_sha256": "622c6948a46d36e6473b40e31197ab88aa469f1ee4623e72e2221d0dd7db8afd"
+}

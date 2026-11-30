@@ -1,0 +1,19 @@
+{
+  "question_id": "38146c39",
+  "question": "I've been feeling like my chocolate chip cookies need something extra. Any advice?",
+  "hypothesis": "Try adding a pinch of flaky sea salt on top or incorporating a tablespoon of browned butter to deepen the flavor and enhance the chocolate chips.",
+  "conversation_id": "lme-nomem-e6a54472f99247aa86431071c5ee0425",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "f2c57d68f66d4980a7a69d9b334898ea",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "total_tokens": 72,
+    "completion_tokens": 30,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.15,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

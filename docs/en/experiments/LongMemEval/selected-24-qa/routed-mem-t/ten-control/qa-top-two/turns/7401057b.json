@@ -1,0 +1,17 @@
+{
+  "question_id": "7401057b",
+  "question": "How many free night's stays can I redeem at any Hilton property with my accumulated points?",
+  "hypothesis": "You can redeem your accumulated points for two free night's stays at any Hilton property.",
+  "conversation_id": "lme-nomem-c7d083c3e0274725b91b14a67c7257b8",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|35e9f757ccd042bd9ab79f87274d349b|query|f07a2b86f5704e9f9424865d53c128af",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 44,
+    "completion_tokens": 18,
+    "total_tokens": 62
+  },
+  "seconds": 1.907,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

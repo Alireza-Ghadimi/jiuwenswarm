@@ -1,0 +1,18 @@
+{
+  "question_id": "0977f2af",
+  "tensor_case": "0977f2af",
+  "tensor_sha256": "125c6325bd42095ae751ae26bcbf2b3d4e531a8a5e5767b6c848df32ee62eaf6",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "eb8ade4f52dc46c78eaac134a41b09ef",
+  "request": "memt|eb8ade4f52dc46c78eaac134a41b09ef|query|93492a49fc8941bfa7f57a64d54650e3",
+  "prompt_sha256": "e628760996bbf869c0bf2493fb8ef7f10e9d34354802c275e057f5167737024b",
+  "input_ids_sha256": "0fe434a4ce507a124bbf15b33c078c542719da2ac5894bb6b197cfe1e8a6c59c",
+  "input_tokens": 4651,
+  "answer": "You invested in a new Instant Pot before getting the Air Fryer.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

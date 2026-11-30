@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_468eb064",
+  "hypothesis": "I do not have access to your personal schedule or past interactions, so I cannot know who you met with.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "102ca8699a5c447288f10ae2b3e23099"
+}

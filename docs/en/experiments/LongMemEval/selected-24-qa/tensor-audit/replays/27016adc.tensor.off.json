@@ -1,0 +1,18 @@
+{
+  "question_id": "27016adc",
+  "tensor_case": "27016adc",
+  "tensor_sha256": "223752702df339fb081b3b628258e5ee352ebdc2fd719b96829c3a4c813247f4",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "7dd5394b637b454fa3233d710598683d",
+  "request": "memt|7dd5394b637b454fa3233d710598683d|query|a41c0c4a0fb048e2bd6657b646020de5",
+  "prompt_sha256": "c6e18f0f35e6983b3e16cda81d9b10754959ba44d459b24d11bb5e9be7ca9623",
+  "input_ids_sha256": "0a39e5451d4aa54c80115463219dd201b11f5ec660b149e5c7c3562ae9c4a718",
+  "input_tokens": 49,
+  "answer": "The question cannot be answered because it does not provide the specific monetary values for the countryside property's price or the planned renovation costs.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

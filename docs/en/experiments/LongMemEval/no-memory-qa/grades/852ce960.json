@@ -1,0 +1,10 @@
+{
+  "question_id": "852ce960",
+  "hypothesis": "I do not have access to your personal financial records or specific mortgage details, so I cannot tell you the amount you were pre-approved for by Wells Fargo.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "753e84cebb6a42b087a1237b4397ffea"
+}

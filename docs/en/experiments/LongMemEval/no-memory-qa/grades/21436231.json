@@ -1,0 +1,10 @@
+{
+  "question_id": "21436231",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal fishing records or history.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "775ef5093d484a8e8996980a879ee7c1"
+}

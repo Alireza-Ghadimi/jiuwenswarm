@@ -1,0 +1,19 @@
+{
+  "question_id": "8ebdbe50",
+  "question": "What certification did I complete last month?",
+  "hypothesis": "I do not have access to your personal records or history, so I cannot know which certification you completed last month.",
+  "conversation_id": "lme-nomem-6dc3602a29df42f7b86368b66966793a",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "a779076a7a654e74b998977f986114e2",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 34,
+    "total_tokens": 58,
+    "completion_tokens": 24,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.908,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

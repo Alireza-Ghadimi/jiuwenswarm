@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_fa19884d",
+  "hypothesis": "I do not have access to your personal listening history or past conversations, so I cannot know which artist you started listening to last Friday.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "ff663d7dacf04123a0d1f3b1efdec046"
+}

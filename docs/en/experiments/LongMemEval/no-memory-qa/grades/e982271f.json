@@ -1,0 +1,10 @@
+{
+  "question_id": "e982271f",
+  "hypothesis": "I do not have access to your previous chat history, so I cannot recall the specific venue I recommended in that prior conversation.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "73502f1f11494102827e424fb03226da"
+}

@@ -1,0 +1,245 @@
+{
+  "case": "gpt4_65aabe59",
+  "question": "Which device did I set up first, the smart thermostat or the mesh network system?",
+  "category": "temporal-reasoning",
+  "abstention": false,
+  "candidates": 42,
+  "coefficients": [
+    0.0645388936582024,
+    0.08733408944758776,
+    0.2117142017972697,
+    0.01744076902806209,
+    0.11601527044100282,
+    0.1337032420925429,
+    -0.014121860742451921,
+    0.1698622992390347,
+    0.12332772909507855,
+    0.09140552360658141
+  ],
+  "annotated": [
+    {
+      "chat": "session-037",
+      "source_session_id": "answer_30dfe889_2",
+      "score": 17874.801899410966,
+      "rank": 2
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "answer_30dfe889_1",
+      "score": 17580.124399607863,
+      "rank": 3
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-024",
+      "source_session_id": "6a7e3aec",
+      "score": 18552.270230844464
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "answer_30dfe889_2",
+      "score": 17874.801899410966
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "answer_30dfe889_1",
+      "score": 17580.124399607863
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "256cfca1_2",
+      "score": 16523.14892672916
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "507dbf23_3",
+      "score": 15985.747438594046
+    },
+    {
+      "chat": "session-042",
+      "source_session_id": "9b1a5fb0",
+      "score": 15552.82439757226
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "77b8fcd9_1",
+      "score": 15547.354955151552
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "46f07bd0_1",
+      "score": 15523.2552389617
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "a984d15a_1",
+      "score": 15353.168221739881
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "481459ad_2",
+      "score": 15285.931125550022
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "bdefa576_1",
+      "score": 15143.836644912222
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "05a37787",
+      "score": 15074.933221295485
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "10771408_4",
+      "score": 15040.945065996233
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "a3edf982_2",
+      "score": 15013.250841579846
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "78bcce6a",
+      "score": 14870.659301167687
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "ultrachat_190669",
+      "score": 14843.651348864509
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "f0158960",
+      "score": 14770.404125543864
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "70764af1_4",
+      "score": 14760.379550992711
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "ultrachat_123917",
+      "score": 14534.788805520087
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "31cde680",
+      "score": 14423.93700811574
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "sharegpt_F0NKEOn_2",
+      "score": 14402.89434853341
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "sharegpt_E0YL5SX_275",
+      "score": 14315.160227863747
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "ultrachat_16520",
+      "score": 14281.799152588068
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "4a534eb2",
+      "score": 14188.374524859142
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "5711de02_2",
+      "score": 14172.5878309416
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "52fdad30_4",
+      "score": 14159.4061330093
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "59fa667d",
+      "score": 14056.142059567925
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "aaea9770_4",
+      "score": 14055.47713858324
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "ultrachat_19721",
+      "score": 13920.07363798782
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "be74993b_2",
+      "score": 13772.398504934132
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "ultrachat_251565",
+      "score": 13759.952131976228
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "ultrachat_386890",
+      "score": 13622.599951186212
+    },
+    {
+      "chat": "session-031",
+      "source_session_id": "9bec5593_2",
+      "score": 13536.631498194503
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "sharegpt_PEr0L5a_0",
+      "score": 13011.148713909024
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "ultrachat_216833",
+      "score": 12985.42097103941
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "sharegpt_4dxAHri_25",
+      "score": 12981.95629852035
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "ultrachat_509625",
+      "score": 12947.564319113528
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "ultrachat_169466",
+      "score": 12830.42660168327
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "ultrachat_311132",
+      "score": 12499.827804351415
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "sharegpt_RBcKzG0_0",
+      "score": 12317.558146356494
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "ultrachat_297466",
+      "score": 11950.477691240014
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "sharegpt_v2b1TzW_0",
+      "score": 11841.376408590662
+    }
+  ]
+}

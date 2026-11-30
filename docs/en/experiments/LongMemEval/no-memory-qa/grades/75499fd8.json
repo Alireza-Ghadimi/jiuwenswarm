@@ -1,0 +1,10 @@
+{
+  "question_id": "75499fd8",
+  "hypothesis": "I cannot determine your dog's breed because you have not provided a photo or description of the dog.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "4cd5c761d4d4460fa6a97112201c163b"
+}

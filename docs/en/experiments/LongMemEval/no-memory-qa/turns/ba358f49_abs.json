@@ -1,0 +1,19 @@
+{
+  "question_id": "ba358f49_abs",
+  "question": "How old will Rachel be when I get married?",
+  "hypothesis": "I cannot answer this question because I do not know your current age, your planned wedding date, or Rachel's current age.",
+  "conversation_id": "lme-nomem-21801279d77f4525b4a3915d4fe2f086",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "24af7a80e587488f9b7d22d23122c43a",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 62,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.998,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

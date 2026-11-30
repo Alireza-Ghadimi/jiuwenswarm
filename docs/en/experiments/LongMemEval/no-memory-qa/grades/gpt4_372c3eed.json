@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_372c3eed",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal educational history or the specific duration of your studies.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "29db3b41b93c49bbbb066394e016bc4e"
+}

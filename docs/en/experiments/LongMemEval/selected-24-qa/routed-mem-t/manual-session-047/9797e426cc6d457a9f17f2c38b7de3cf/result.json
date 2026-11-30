@@ -1,0 +1,35 @@
+{
+  "case_id": "42ec0761",
+  "chat_id": "session-047",
+  "source_session_id": "answer_e3892371_2",
+  "turn": {
+    "question_id": "42ec0761",
+    "question": "Do I have a spare screwdriver for opening up my laptop?",
+    "hypothesis": "You mentioned earlier that you already have a spare screwdriver that you picked up when you organized your computer desk a while ago.",
+    "conversation_id": "lme-nomem-86f5d04e7ddf45e8a4b94fd35d4ad48f",
+    "model": "MemTensor/MemT-1.0-Nano",
+    "completion_id": "memt|bf69786ed86b4b6a860e372e0c94b46b|query|e9d9161f34fb4c539edcd9e0077171af",
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 26,
+      "total_tokens": 65
+    },
+    "seconds": 2.134,
+    "verified_user_messages": 1,
+    "verified_tools": 0
+  },
+  "native": {
+    "native_session": "bf69786ed86b4b6a860e372e0c94b46b",
+    "request_id": "memt|bf69786ed86b4b6a860e372e0c94b46b|query|e9d9161f34fb4c539edcd9e0077171af",
+    "restored": true,
+    "read_enabled": true,
+    "tensor_sha256": "d75afadff3b272beb7fb56e1d5d593b0150260285a88d71f58658f6f6216302f",
+    "memory_updated": false,
+    "input_tokens": 39,
+    "output_tokens": 26,
+    "answer": "You mentioned earlier that you already have a spare screwdriver that you picked up when you organized your computer desk a while ago.",
+    "finish_reason": "eos",
+    "prompt_sha256": "a03c896c85175fcbc3ff7bc380330a746f206f499462e2d24245246546c82481"
+  }
+}

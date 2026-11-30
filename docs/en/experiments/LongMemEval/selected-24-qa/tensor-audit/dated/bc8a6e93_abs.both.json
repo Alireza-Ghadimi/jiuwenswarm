@@ -1,0 +1,17 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "tensor_case": "bc8a6e93_abs",
+  "tensor_sha256": "c59cb20ae5542aa71fa5080eed2dcedacb63c7a1dd72663580623e8d883637b9",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "807e0bb9ce2d46cfa01f7dde705365a8",
+  "request": "memt|807e0bb9ce2d46cfa01f7dde705365a8|query|d7864d312a6942e8aad4c6281566fb66",
+  "prompt_sha256": "e80c152b43d1fb81480fb9cd27e5b12e30a54b8829058eae559edfd5190f867f",
+  "input_ids_sha256": "a0a471a82489d474317aec877baeeb31235e58f6ceace8ac1d0ea18f8688ab8d",
+  "input_tokens": 4731,
+  "answer": "You baked a lemon blueberry cake for your niece's birthday party.",
+  "finish_reason": "eos"
+}

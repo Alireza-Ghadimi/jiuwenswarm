@@ -1,0 +1,17 @@
+{
+  "question_id": "a96c20ee_abs",
+  "question": "At which university did I present a poster for my undergrad course research project?",
+  "hypothesis": "You presented your poster at Harvard University.",
+  "conversation_id": "lme-nomem-0583dc3d353448009c81acceef314c0f",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|9720d950e44548a8b17751af063caa5c|query|b837c08171ff48bf948da22644148d97",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 9,
+    "total_tokens": 50
+  },
+  "seconds": 1.391,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_2c50253f",
+  "hypothesis": "I do not have access to your personal schedule, so I cannot determine what time you wake up on Tuesdays and Thursdays.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "aecab6af7f8c4ba69723a573e3df82fe"
+}

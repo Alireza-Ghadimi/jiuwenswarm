@@ -1,0 +1,10 @@
+{
+  "question_id": "36580ce8",
+  "hypothesis": "I do not have access to your personal medical history or thoughts, so I cannot know what health issue you initially mistook for a cold.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d231f07851b34aa5a28b5b8b960fd61c"
+}

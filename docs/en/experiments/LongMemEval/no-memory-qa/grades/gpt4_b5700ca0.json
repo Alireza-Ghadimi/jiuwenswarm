@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_b5700ca0",
+  "hypothesis": "I do not have access to your personal schedule or history, so I cannot know where you attended religious activities last week.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "cb8a3d2ba6d640a4b0b3f93721621fc9"
+}

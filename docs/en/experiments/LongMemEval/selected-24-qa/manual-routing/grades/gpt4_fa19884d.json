@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_fa19884d",
+  "hypothesis": "The provided conversation history does not contain any information about what artist you listened to last Friday.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "84fe32a25c294c3b840ad99f94aaf025"
+}

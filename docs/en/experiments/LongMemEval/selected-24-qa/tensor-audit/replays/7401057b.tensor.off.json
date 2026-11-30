@@ -1,0 +1,18 @@
+{
+  "question_id": "7401057b",
+  "tensor_case": "7401057b",
+  "tensor_sha256": "7b32b20b8a2e8d4748a557d95846cbc9af6f3fd65dc6ad0782332ed06e19a7e0",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "2c1474a012fa4a4fb4b97aef733bbdfc",
+  "request": "memt|2c1474a012fa4a4fb4b97aef733bbdfc|query|67f8725f3df44bb0958f6e785178c35e",
+  "prompt_sha256": "051a9b18c351a253f7b1a62cd947e9cee59232e5d12de143b281315bdb38fbd6",
+  "input_ids_sha256": "a5d6516fcadf36e7d8243dffef054eee5ba66d38a7d3f7a89d4e1f683c00aa23",
+  "input_tokens": 44,
+  "answer": "There is no fixed limit to the number of free night stays you can redeem with Hilton Honors points, as it depends entirely on your total point balance and the point cost of the specific hotels you wish to book.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "60036106",
+  "question": "What was the total number of people reached by my Facebook ad campaign and Instagram influencer collaboration?",
+  "hypothesis": "I do not have access to your personal advertising data or campaign analytics, so I cannot provide the specific reach numbers for your Facebook and Instagram efforts.",
+  "conversation_id": "lme-nomem-b7850336196c4143b3c350af7a59649c",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "2f9e137685a14858a708c6aaadec7b75",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 44,
+    "total_tokens": 74,
+    "completion_tokens": 30,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.149,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

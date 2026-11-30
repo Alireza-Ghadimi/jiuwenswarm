@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_1d80365e",
+  "hypothesis": "You spent 3 days on your solo camping trip to Yosemite National Park, which started on May 15, 2023, and ended on May 17, 2023.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "e66d2c3cc2ad4612be0976ea56364c37"
+}

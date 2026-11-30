@@ -1,0 +1,8 @@
+{
+  "question_id": "f685340e",
+  "answer": "You previously played tennis with your friends at the local park every other week on Sunday, and you continue to play every other week on Sunday.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "2ddb6b4a03984f629af44b4800c63516"
+}

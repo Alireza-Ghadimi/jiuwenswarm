@@ -1,0 +1,10 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "hypothesis": "You baked a big, fancy cake with a lot of layers and decorations.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "70ed557943ae4d359918941a37bf2f31"
+}

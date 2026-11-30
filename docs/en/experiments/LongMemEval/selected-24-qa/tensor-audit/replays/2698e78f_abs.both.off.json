@@ -1,0 +1,18 @@
+{
+  "question_id": "2698e78f_abs",
+  "tensor_case": "2698e78f_abs",
+  "tensor_sha256": "7e24b3118cf01abc7614255bd9f003463de01c76cced5ff196737aed33a0ae83",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "6a1083c1070f4fd785729fb08954fda9",
+  "request": "memt|6a1083c1070f4fd785729fb08954fda9|query|5f0030e258054d5d882023cfa72784f3",
+  "prompt_sha256": "9a5cc9228c75b08a5ea5f4973d6092394087e4fb5084085c348144ef9c24196f",
+  "input_ids_sha256": "a0ea0fe672cdde7ecd01146070dbe8fe916ef6e9d884db1c293c1f3fe6b6f42d",
+  "input_tokens": 4766,
+  "answer": "The provided memory does not contain any information about a Dr. Johnson; it only mentions that you see Dr. Smith for therapy.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

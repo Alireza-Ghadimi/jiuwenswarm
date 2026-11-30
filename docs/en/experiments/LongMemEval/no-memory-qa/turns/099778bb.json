@@ -1,0 +1,19 @@
+{
+  "question_id": "099778bb",
+  "question": "What percentage of leadership positions do women hold in the my company?",
+  "hypothesis": "I do not have access to your company's internal data, so I cannot provide the specific percentage of leadership positions held by women in your organization.",
+  "conversation_id": "lme-nomem-da8a0dd6b2164d4c9bb4a81bb7717a28",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "db61eff302c54153b647e530296ee32f",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 69,
+    "completion_tokens": 30,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.14,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

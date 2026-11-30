@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_2655b836",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal history or specific experiences with your car.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "28a04d50920948e1a5ef802586c1f3b5"
+}

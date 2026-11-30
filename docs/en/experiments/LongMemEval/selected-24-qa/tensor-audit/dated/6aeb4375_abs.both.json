@@ -1,0 +1,17 @@
+{
+  "question_id": "6aeb4375_abs",
+  "tensor_case": "6aeb4375_abs",
+  "tensor_sha256": "4ae107f03d43e365a635d21431461de96fe2fc714b228847f0fb07866dc7a5a3",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "01afd9d525ac42bca9660dd693c18a29",
+  "request": "memt|01afd9d525ac42bca9660dd693c18a29|query|99d2bcd7755d455a9fb2406b03dcd23e",
+  "prompt_sha256": "544cb2e9b5d4e4dd776437fbed0072c65eb568c930b6a3d27f6621f8e98d97d4",
+  "input_ids_sha256": "f58fa66a37e5a3dbfbf069c9de1c556002b9e20d56f57fe0baf461cb23ba472b",
+  "input_tokens": 4668,
+  "answer": "You have tried four different Italian restaurants in your city.",
+  "finish_reason": "eos"
+}

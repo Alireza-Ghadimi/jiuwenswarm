@@ -1,0 +1,17 @@
+{
+  "question_id": "0977f2af",
+  "tensor_case": "0977f2af",
+  "tensor_sha256": "125c6325bd42095ae751ae26bcbf2b3d4e531a8a5e5767b6c848df32ee62eaf6",
+  "arm": "hindsight",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "a6db9704721e45c0b6355b7a4c54013d",
+  "request": "memt|a6db9704721e45c0b6355b7a4c54013d|query|59a61493eaa64ad68c524de6eb57e3fc",
+  "prompt_sha256": "861f4a31d642583ecc26856b4e7f41ce2b822e7314721943e91d0ad7f0cc0e83",
+  "input_ids_sha256": "567a90e2538e72202b0d4bb900c65c464ec53043b0392259e8f76dea3b21d24a",
+  "input_tokens": 4693,
+  "answer": "Based on the provided memory, there is no mention of a kitchen gadget invested in before the Air Fryer; the only other kitchen appliance mentioned is an Instant Pot, which the user acquired on May 20, 2023, the same day as the Air Fryer.",
+  "finish_reason": "eos"
+}

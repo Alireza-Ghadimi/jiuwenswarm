@@ -1,0 +1,19 @@
+{
+  "question_id": "2698e78f_abs",
+  "question": "How often do I see Dr. Johnson?",
+  "hypothesis": "I do not have access to your personal schedule or medical records, so I cannot determine how often you see Dr. Johnson.",
+  "conversation_id": "lme-nomem-68b336d514cf4c11b5b571fec0de8d6f",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "db4bdf7cac3748bca79077e926093641",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 35,
+    "total_tokens": 61,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.967,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

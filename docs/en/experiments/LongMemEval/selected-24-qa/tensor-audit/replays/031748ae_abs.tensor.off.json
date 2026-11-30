@@ -1,0 +1,18 @@
+{
+  "question_id": "031748ae_abs",
+  "tensor_case": "031748ae_abs",
+  "tensor_sha256": "44dfae4e45b5e7cff07e15919b823cb5ab1e2e5b7d7ed2fb1626af597972e1ef",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "b45ea2f56a2e480fb7c9a2e1e7b7e1fa",
+  "request": "memt|b45ea2f56a2e480fb7c9a2e1e7b7e1fa|query|2e268180aa0d40168ebcae099a58a04f",
+  "prompt_sha256": "4330eb4a4c45c6244469b22700fbb9c8d1f39ef9872f6986240fcd513fdecd3c",
+  "input_ids_sha256": "a90d3be5ea0ffd508fea3900903c2cc279fe8e3a09b471821a5c8c267aadb87d",
+  "input_tokens": 44,
+  "answer": "The number of engineers you lead depends entirely on your specific company's organizational structure and team size, as there is no standard number for a new Software Engineering Manager.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

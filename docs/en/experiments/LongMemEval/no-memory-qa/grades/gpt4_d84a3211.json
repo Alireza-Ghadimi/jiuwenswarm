@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_d84a3211",
+  "hypothesis": "I do not have access to your personal financial records or transaction history, so I cannot determine how much you have spent on bike-related expenses.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "3139ff40e4d64f8d91eddfcb2bca0375"
+}

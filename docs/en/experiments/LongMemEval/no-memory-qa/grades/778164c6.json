@@ -1,0 +1,10 @@
+{
+  "question_id": "778164c6",
+  "hypothesis": "The Jamaican dish you are likely thinking of is **Jerk Snapper with Mango Salsa** (or sometimes prepared with a pineapple or guava chutney).",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "058a3dea10154db0829b979aac2c8476"
+}

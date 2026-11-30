@@ -1,0 +1,8 @@
+{
+  "question_id": "6aeb4375_abs",
+  "answer": "You have tried four different Italian restaurants in your city.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "3eb05c04cb2a40d0a59a1cb3266b32af"
+}

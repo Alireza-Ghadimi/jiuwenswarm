@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_194be4b3",
+  "hypothesis": "I do not have access to your personal belongings, so I cannot determine how many musical instruments you own.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "743043131cfa4b8080765af79efe414b"
+}

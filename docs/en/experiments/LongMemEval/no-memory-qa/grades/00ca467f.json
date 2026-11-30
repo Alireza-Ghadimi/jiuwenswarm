@@ -1,0 +1,10 @@
+{
+  "question_id": "00ca467f",
+  "hypothesis": "I do not have access to your personal medical records or schedule, so I cannot determine how many doctor's appointments you attended in March.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "eb5955b8b9e04722812ae1ca5d47e15d"
+}

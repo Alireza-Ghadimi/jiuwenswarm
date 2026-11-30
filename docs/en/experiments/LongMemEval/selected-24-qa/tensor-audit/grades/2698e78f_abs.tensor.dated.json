@@ -1,0 +1,8 @@
+{
+  "question_id": "2698e78f_abs",
+  "answer": "You see Dr. Johnson every other week.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "95d6f32ba9c344c0a10089dab541eba1"
+}

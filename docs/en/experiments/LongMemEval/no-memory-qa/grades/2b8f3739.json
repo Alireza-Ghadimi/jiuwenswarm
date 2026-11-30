@@ -1,0 +1,10 @@
+{
+  "question_id": "2b8f3739",
+  "hypothesis": "I cannot answer this question because you have not provided any data regarding your sales or earnings.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "8a42ae65df234acb8689b785a545a1b0"
+}

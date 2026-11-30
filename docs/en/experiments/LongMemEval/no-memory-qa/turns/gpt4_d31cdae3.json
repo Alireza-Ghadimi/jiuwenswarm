@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_d31cdae3",
+  "question": "Which trip did the narrator take first, the solo trip to Europe or the family road trip across the American Southwest?",
+  "hypothesis": "The provided text does not contain information about the narrator's trips, so it is impossible to determine which one occurred first.",
+  "conversation_id": "lme-nomem-cb433fea9f524ce7aef10d6f93f13e72",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "d6985c25bd2146fab6d4d3acc4c16f85",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 49,
+    "total_tokens": 74,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.01,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

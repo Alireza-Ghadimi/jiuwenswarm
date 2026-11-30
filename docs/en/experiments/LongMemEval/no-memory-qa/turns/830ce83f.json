@@ -1,0 +1,19 @@
+{
+  "question_id": "830ce83f",
+  "question": "Where did Rachel move to after her recent relocation?",
+  "hypothesis": "The question cannot be answered as it lacks specific context regarding which Rachel and which recent relocation are being referred to.",
+  "conversation_id": "lme-nomem-2e220466c1d045369e7e6ccd64981e76",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "e0fb50cc682e48ec9329e9852e4e6089",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 59,
+    "completion_tokens": 23,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.887,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

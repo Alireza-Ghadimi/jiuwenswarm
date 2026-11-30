@@ -1,0 +1,10 @@
+{
+  "question_id": "58470ed2",
+  "hypothesis": "Borges stated that the Library has no center and no circumference, as it is infinite and uniform in every direction.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "03a6b32c2174468bb67cbce12063c5ba"
+}

@@ -1,0 +1,17 @@
+{
+  "question_id": "27016adc",
+  "tensor_case": "6a1eabeb",
+  "tensor_sha256": "5182b15cd519bb8ac91da24d59b670bbdbac21135527bc55ab2f0c40b307e993",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "64cb07118c5b45f3b68c64cdeb90bb43",
+  "request": "memt|64cb07118c5b45f3b68c64cdeb90bb43|query|b0467a959a794967a799d993a5f86f10",
+  "prompt_sha256": "c6e18f0f35e6983b3e16cda81d9b10754959ba44d459b24d11bb5e9be7ca9623",
+  "input_ids_sha256": "0a39e5451d4aa54c80115463219dd201b11f5ec660b149e5c7c3562ae9c4a718",
+  "input_tokens": 49,
+  "answer": "The provided text does not contain information about the cost of renovations for your current house or the price of a countryside property, so it is impossible to calculate this percentage.",
+  "finish_reason": "eos"
+}

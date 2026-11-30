@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_31ff4165",
+  "hypothesis": "It is impossible to determine the exact number of health-related devices you use daily without specific information about your personal habits and equipment.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "b83e279ddd2d49d4b2f107d31c8706d8"
+}

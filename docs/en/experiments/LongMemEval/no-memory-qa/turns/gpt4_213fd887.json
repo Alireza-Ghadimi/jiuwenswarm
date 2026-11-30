@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_213fd887",
+  "question": "Which event did I participate in first, the volleyball league or the charity 5K run to raise money for a local children's hospital?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal history or schedule.",
+  "conversation_id": "lme-nomem-a3f962a92e854ec79807c61fd131d056",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "7b4880e8ef424beb825db678b0eb0850",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 54,
+    "total_tokens": 73,
+    "completion_tokens": 19,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.802,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

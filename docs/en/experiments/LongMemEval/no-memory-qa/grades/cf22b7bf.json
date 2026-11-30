@@ -1,0 +1,10 @@
+{
+  "question_id": "cf22b7bf",
+  "hypothesis": "I do not have access to your personal health records or physical history, so I cannot determine how much weight you have lost.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "ad8cc125d9b845b78b375effeec10d0a"
+}

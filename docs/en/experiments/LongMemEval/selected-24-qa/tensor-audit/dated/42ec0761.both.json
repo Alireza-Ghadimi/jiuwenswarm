@@ -1,0 +1,17 @@
+{
+  "question_id": "42ec0761",
+  "tensor_case": "42ec0761",
+  "tensor_sha256": "2bf3ade7fdd254b7eb66f692e3258775f94fc08fa0e3a23ace8bdd656f5c8dc4",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "be973ce76acd46bbbe4314a2ad59c250",
+  "request": "memt|be973ce76acd46bbbe4314a2ad59c250|query|35a70be3c2154b2d9d6fc3a1583c0fee",
+  "prompt_sha256": "614c2ad491e0f27fbe5f3e4856f3eb962b5655c682b60cff5e26438041c1f3be",
+  "input_ids_sha256": "684eafcfe8f6c05569029db7e25b2f2680c82fb026a1ed09dd425b923d0e7fd8",
+  "input_tokens": 4750,
+  "answer": "Yes, you have a spare screwdriver that you obtained while organizing your computer desk, which you plan to use to clean your laptop fans.",
+  "finish_reason": "eos"
+}

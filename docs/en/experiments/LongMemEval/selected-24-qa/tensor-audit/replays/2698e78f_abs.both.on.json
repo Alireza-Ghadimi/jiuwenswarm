@@ -1,0 +1,18 @@
+{
+  "question_id": "2698e78f_abs",
+  "tensor_case": "2698e78f_abs",
+  "tensor_sha256": "7e24b3118cf01abc7614255bd9f003463de01c76cced5ff196737aed33a0ae83",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "a1a207dad4f04230bada3d51ca258aac",
+  "request": "memt|a1a207dad4f04230bada3d51ca258aac|query|e9892850f66b482cba9491e274cee761",
+  "prompt_sha256": "9a5cc9228c75b08a5ea5f4973d6092394087e4fb5084085c348144ef9c24196f",
+  "input_ids_sha256": "a0ea0fe672cdde7ecd01146070dbe8fe916ef6e9d884db1c293c1f3fe6b6f42d",
+  "input_tokens": 4766,
+  "answer": "You see Dr. Smith every week for help with boundary-setting and related issues.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

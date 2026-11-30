@@ -1,0 +1,10 @@
+{
+  "question_id": "8a2466db",
+  "hypothesis": "For learning video editing, you can explore free tutorials on YouTube channels like Premiere Gal or Film Riot, structured courses on platforms like Udemy or LinkedIn Learning, and official documentation for software such as Adobe Premiere Pro or DaVinci Resolve.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "89843945b6e04cd78219eac52eb90a53"
+}

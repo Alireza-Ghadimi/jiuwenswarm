@@ -1,0 +1,10 @@
+{
+  "question_id": "0bc8ad92",
+  "hypothesis": "I do not have access to your personal history or past activities, so I cannot determine how many months have passed since your last museum visit.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "8581b1c7dcb24ff9b18ee650c53e5e68"
+}

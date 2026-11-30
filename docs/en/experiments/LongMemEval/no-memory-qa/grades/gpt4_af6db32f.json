@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_af6db32f",
+  "hypothesis": "I do not have access to your personal viewing history, so I cannot determine when you watched the Super Bowl.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "5e462dc81ad745dfa74f0adf246fb050"
+}

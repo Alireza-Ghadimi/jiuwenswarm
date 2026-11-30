@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_1d80365e",
+  "hypothesis": "The provided conversation does not mention a solo camping trip to Yosemite National Park, so the number of days spent on such a trip cannot be determined from the text.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "f801e37c0a474cec826f823c8650f800"
+}

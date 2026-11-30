@@ -1,0 +1,10 @@
+{
+  "question_id": "6aeb4375_abs",
+  "hypothesis": "The provided text does not contain information about how many Italian restaurants you have tried in your city.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "da3d078d59474bf682d6f077de7f7772"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "6b7dfb22",
+  "hypothesis": "Try stepping away from your usual medium to sketch with charcoal, visiting a museum to study a different era, or setting a random constraint like using only three colors to break your creative routine.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "426585486f9044bd86cd5fbbfb010ed2"
+}

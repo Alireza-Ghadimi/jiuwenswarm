@@ -1,0 +1,8 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "answer": "You baked a lemon blueberry cake for your niece's birthday party.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "bfe3f023c2714621968f789417eabdc9"
+}

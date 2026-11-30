@@ -1,0 +1,19 @@
+{
+  "question_id": "9ea5eabc",
+  "question": "Where did I go on my most recent family trip?",
+  "hypothesis": "I do not have access to your personal history or travel records, so I cannot know where you went on your most recent family trip.",
+  "conversation_id": "lme-nomem-79535f985c414904ab27680fb88acbe8",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "17a111b0a46b41709f84f480011b7bfa",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 65,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.074,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

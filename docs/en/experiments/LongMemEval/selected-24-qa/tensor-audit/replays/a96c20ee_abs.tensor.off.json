@@ -1,0 +1,18 @@
+{
+  "question_id": "a96c20ee_abs",
+  "tensor_case": "a96c20ee_abs",
+  "tensor_sha256": "bce47bf5e779e9720509952bba836242c1965c906ed0ace19bd74675f8810ff0",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "3831c20dd07c4d1595f458f52b0b635c",
+  "request": "memt|3831c20dd07c4d1595f458f52b0b635c|query|68fea9e0b4654f3781d4ff9004003543",
+  "prompt_sha256": "c5e81d7b9b70ee453fe9292e8ee0e08b68f52f55bac2a9a373c8aa82a294c701",
+  "input_ids_sha256": "b56a2f142c1d76077a3addea9045d353846c2e808f91403c1d73f7aa725e7797",
+  "input_tokens": 41,
+  "answer": "I do not have access to your personal history or academic records, so I cannot know where you presented your undergraduate research project.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

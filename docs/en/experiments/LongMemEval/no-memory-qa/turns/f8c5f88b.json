@@ -1,0 +1,19 @@
+{
+  "question_id": "f8c5f88b",
+  "question": "Where did I buy my new tennis racket from?",
+  "hypothesis": "I do not have access to your personal purchase history or private information, so I cannot know where you bought your tennis racket.",
+  "conversation_id": "lme-nomem-800aa14ac8e048eebcce75970240ac22",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "02f33d6f283b4429bd0f70ef6b741b15",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 62,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.97,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

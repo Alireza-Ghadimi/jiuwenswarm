@@ -1,0 +1,19 @@
+{
+  "question_id": "e01b8e2f",
+  "question": "Where did I go on a week-long trip with my family?",
+  "hypothesis": "I do not have access to your personal history or memories, so I cannot know where you went on your trip.",
+  "conversation_id": "lme-nomem-27d7088e86714b1593a84e2089c4be0c",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "fa6ae9c5337b434ab66b51332f3abcf7",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 63,
+    "completion_tokens": 24,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.935,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

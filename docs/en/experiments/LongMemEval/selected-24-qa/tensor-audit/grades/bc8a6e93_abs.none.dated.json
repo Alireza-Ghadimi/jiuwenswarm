@@ -1,0 +1,8 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "answer": "I do not have access to your past conversation history or personal memories, so I cannot know what you baked for your uncle's birthday party.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "5578580cd1484f2faa1c082e673a8a10"
+}

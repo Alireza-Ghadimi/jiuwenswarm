@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_f420262d",
+  "question": "What was the airline that I flied with on Valentine's day?",
+  "hypothesis": "I do not have access to your personal travel history or past interactions, so I cannot know which airline you flew with on Valentine's Day.",
+  "conversation_id": "lme-nomem-b2104027595c4e8081fbcf040357c8d1",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "b1ba696359e54948a0b6140ee702cf9d",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 70,
+    "completion_tokens": 29,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.126,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

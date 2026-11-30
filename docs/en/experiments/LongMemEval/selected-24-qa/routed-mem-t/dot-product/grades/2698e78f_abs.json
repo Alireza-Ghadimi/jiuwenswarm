@@ -1,0 +1,10 @@
+{
+  "question_id": "2698e78f_abs",
+  "hypothesis": "The provided conversation does not contain any information regarding Dr. Johnson or the frequency of your appointments with them.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "c922ae23080e4c64842921db99fbe484"
+}

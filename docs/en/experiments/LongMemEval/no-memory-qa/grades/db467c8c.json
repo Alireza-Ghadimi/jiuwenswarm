@@ -1,0 +1,10 @@
+{
+  "question_id": "db467c8c",
+  "hypothesis": "I do not have access to your personal information or travel history, so I cannot determine how long your parents have been staying with you.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "890bd898f16a4b3882b917157b910635"
+}

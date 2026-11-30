@@ -1,0 +1,19 @@
+{
+  "question_id": "58bf7951",
+  "question": "What play did I attend at the local community theater?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal history or attendance records.",
+  "conversation_id": "lme-nomem-fd10b64d19d64af7aaa9def7c12ab5a3",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "0da981692cfe4b758bc3a7963d235d73",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 57,
+    "completion_tokens": 20,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.769,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

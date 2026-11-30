@@ -1,0 +1,10 @@
+{
+  "question_id": "a3332713",
+  "hypothesis": "You spent a total of $150 on gifts for your coworker ($100 for the baby shower) and your brother ($50 for the birthday present).",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "c73af9fa9cb1451bb6ed0ec5d7fc525f"
+}

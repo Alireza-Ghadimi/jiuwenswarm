@@ -1,0 +1,13 @@
+{
+  "native_session": "1f8827efbf844576b8085cc856fe671d",
+  "request_id": "memt|1f8827efbf844576b8085cc856fe671d|query|d7248759a0834e738de0113c25b2d7bc",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "fd9fed47760113f79807991fd275c8016d3ebb771d0d080603b16789876d5fcd",
+  "memory_updated": false,
+  "input_tokens": 4677,
+  "output_tokens": 11,
+  "answer": "You have met up with Alex from Germany twice.",
+  "finish_reason": "eos",
+  "prompt_sha256": "6aaf0c655b495ee653c0bfa54416960f5be6bfc5ac20e8ea0c1045d32d887304"
+}

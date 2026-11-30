@@ -1,0 +1,10 @@
+{
+  "question_id": "0f05491a",
+  "hypothesis": "You need 300 stars to reach the Gold level on the Starbucks Rewards app.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0faacf5804834a7fab9040f6b2805f8d"
+}

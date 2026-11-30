@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_e061b84f",
+  "hypothesis": "I do not have access to your personal schedule or history, so I cannot determine the order of the sports events you participated in.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "05abd0c206ae4dfebb34f8d964b051bc"
+}

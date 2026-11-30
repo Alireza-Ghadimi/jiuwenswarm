@@ -1,0 +1,19 @@
+{
+  "question_id": "ba61f0b9",
+  "question": "How many women are on the team led by my former manager Rachel?",
+  "hypothesis": "I do not have access to your personal employment history or specific organizational charts, so I cannot determine the number of women on Rachel's team.",
+  "conversation_id": "lme-nomem-1636576637a743ccbb02121f8dcd1e25",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "56804a8274e742a5be029dd0edc4dfe8",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 40,
+    "total_tokens": 69,
+    "completion_tokens": 29,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.101,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

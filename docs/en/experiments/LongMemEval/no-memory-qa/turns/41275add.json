@@ -1,0 +1,19 @@
+{
+  "question_id": "41275add",
+  "question": "I wanted to follow up on our previous conversation about YouTube videos for workplace posture. Can you remind me of the Mayo Clinic video you recommended?",
+  "hypothesis": "I do not have access to your previous conversation history, so I cannot recall the specific Mayo Clinic video we discussed, but I recommend searching the Mayo Clinic YouTube channel for \"ergonomics\" or \"posture\" to find their official educational content.",
+  "conversation_id": "lme-nomem-13e18a8aba5048cb80e2dca6336775e8",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "08c7a3ea450e4cc2b08183d6d98c172b",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 54,
+    "total_tokens": 105,
+    "completion_tokens": 51,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.873,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

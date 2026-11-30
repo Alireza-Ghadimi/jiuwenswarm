@@ -1,0 +1,249 @@
+{
+  "case": "gpt4_468eb063",
+  "question": "How many days ago did I meet Emma?",
+  "category": "temporal-reasoning",
+  "abstention": false,
+  "candidates": 44,
+  "coefficients": [
+    -0.013559537290399345,
+    -0.00018810065381022012,
+    0.09013683117764264,
+    0.008023601208043706,
+    0.23067717454806017,
+    0.07743840354919046,
+    0.017440907775602338,
+    0.00798362473793106,
+    0.14235427087071048,
+    0.38934420061465413
+  ],
+  "annotated": [
+    {
+      "chat": "session-011",
+      "source_session_id": "answer_9b09d95b_1",
+      "score": 1831.8168131607329,
+      "rank": 12
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-036",
+      "source_session_id": "e60a93ff_2",
+      "score": 4032.804826712915
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "sharegpt_4vpTf3p_0",
+      "score": 3420.9227796554087
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "sharegpt_gfhUw40_17",
+      "score": 3401.0479082641114
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "ultrachat_91161",
+      "score": 2442.874659576144
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "47183c60_5",
+      "score": 2419.5051755813192
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "sharegpt_WOxh5jd_0",
+      "score": 2243.587338137634
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "20c1d9fd",
+      "score": 2234.006379880936
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "sharegpt_GGZMs1q_0",
+      "score": 2213.7341737327056
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "3030efec_2",
+      "score": 2045.6903470286034
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "71888aff_2",
+      "score": 1997.1916339829822
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "ultrachat_230811",
+      "score": 1901.0855844379996
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "answer_9b09d95b_1",
+      "score": 1831.8168131607329
+    },
+    {
+      "chat": "session-042",
+      "source_session_id": "ultrachat_323343",
+      "score": 1774.1503885301554
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "320482e0_2",
+      "score": 1767.372916271195
+    },
+    {
+      "chat": "session-043",
+      "source_session_id": "c6a2e4cc",
+      "score": 1737.7190583267347
+    },
+    {
+      "chat": "session-044",
+      "source_session_id": "07954926_1",
+      "score": 1505.5363631043015
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "sharegpt_Sf51OjE_8",
+      "score": 1485.0948239586537
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "6410c263_1",
+      "score": 1451.1601584786204
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "dcb68250_5",
+      "score": 1404.3283451496507
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "sharegpt_hGQUdgE_27",
+      "score": 1386.4640917619197
+    },
+    {
+      "chat": "session-024",
+      "source_session_id": "476eca5e_1",
+      "score": 1216.043085611197
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "d12d5a98_5",
+      "score": 1183.1696455946985
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "23ecf657",
+      "score": 1173.1949835541193
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "7ca763c3_2",
+      "score": 1154.2091963900561
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "146ad010",
+      "score": 1145.6615258915663
+    },
+    {
+      "chat": "session-031",
+      "source_session_id": "ultrachat_138045",
+      "score": 1136.3488857997695
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "deb70f38_3",
+      "score": 1017.044384718576
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "sharegpt_ipLglky_42",
+      "score": 964.8638249368064
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "sharegpt_5jHUxvs_80",
+      "score": 936.4395134450399
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "sharegpt_1rIk8tS_0",
+      "score": 849.0341201308245
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "sharegpt_DhlicnH_1",
+      "score": 798.7681985575638
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "b3aa1a8c_1",
+      "score": 781.1329002012284
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "09287b04_1",
+      "score": 665.7054127016078
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "982514b2_1",
+      "score": 657.2951094439087
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "sharegpt_rcDGgsg_0",
+      "score": 559.823020369788
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "09599d45_3",
+      "score": 482.61237676510126
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "sharegpt_m46gSO3_0",
+      "score": 327.8222760085906
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "d97db962_2",
+      "score": 308.3600739026095
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "sharegpt_8M7HcM3_11",
+      "score": 299.7230739905853
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "ultrachat_108278",
+      "score": 168.38341278243695
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "sharegpt_Ry5bJzy_0",
+      "score": 120.8992213157793
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "ce584ba0",
+      "score": -19.550232619495517
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "sharegpt_WRWOWFP_0",
+      "score": -290.8408904753295
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "559ce9c2",
+      "score": -903.4903015202899
+    }
+  ]
+}

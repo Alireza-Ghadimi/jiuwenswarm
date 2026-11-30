@@ -1,0 +1,10 @@
+{
+  "question_id": "c14c00dd",
+  "hypothesis": "I do not have access to your personal information or physical surroundings, so I cannot know what brand of shampoo you currently use.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "e237d017f34742a4b03b49ad42ab5d7c"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "60d45044",
+  "question": "What type of rice is my favorite?",
+  "hypothesis": "I do not have access to your personal preferences, so I cannot determine what your favorite type of rice is.",
+  "conversation_id": "lme-nomem-2ea8dd7f160d4efb97c6ef6418d2a7f7",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "9b352d1ac517416f99e68a3e1bbdd607",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 34,
+    "total_tokens": 57,
+    "completion_tokens": 23,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.897,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

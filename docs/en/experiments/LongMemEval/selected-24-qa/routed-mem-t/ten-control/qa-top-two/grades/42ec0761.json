@@ -1,0 +1,10 @@
+{
+  "question_id": "42ec0761",
+  "hypothesis": "You mentioned earlier that you need to find a spare screwdriver, so you do not currently have one.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "908c3e51847047358e02f4a8d9e184cc"
+}

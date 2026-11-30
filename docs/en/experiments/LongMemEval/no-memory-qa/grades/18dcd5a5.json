@@ -1,0 +1,10 @@
+{
+  "question_id": "18dcd5a5",
+  "hypothesis": "I do not have access to your previous chat history, so I cannot recall the specific details of your \"Lost Temple of the Djinn\" one-shot; please provide the context or the number of mummies you previously decided upon.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "7b3811caa19741cf8f52e9a2ea76cdce"
+}

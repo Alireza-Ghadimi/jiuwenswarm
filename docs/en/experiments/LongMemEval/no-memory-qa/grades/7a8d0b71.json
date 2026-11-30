@@ -1,0 +1,10 @@
+{
+  "question_id": "7a8d0b71",
+  "hypothesis": "I do not have access to your previous chat history, so I cannot provide the specific influencer marketing budget allocated in that prior conversation.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "2c0650ccc5024a89ba3310f2540d5109"
+}

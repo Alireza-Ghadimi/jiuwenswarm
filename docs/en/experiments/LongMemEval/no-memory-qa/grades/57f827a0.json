@@ -1,0 +1,10 @@
+{
+  "question_id": "57f827a0",
+  "hypothesis": "Start by identifying the room's focal point, such as a window or bed, and ensure there is enough clear walking space around key furniture pieces to maintain functionality and flow.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "c2eb3907649e4796915646f05c3260d4"
+}

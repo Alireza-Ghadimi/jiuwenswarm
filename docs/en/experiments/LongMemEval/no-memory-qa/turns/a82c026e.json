@@ -1,0 +1,19 @@
+{
+  "question_id": "a82c026e",
+  "question": "What game did I finally beat last weekend?",
+  "hypothesis": "I do not have access to your personal activities or history, so I cannot know which game you beat last weekend.",
+  "conversation_id": "lme-nomem-f741189a64cd4ea29f3d7b3d67f1f88c",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "e7cc207f7bc5402d9c5179d65300a69e",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 35,
+    "total_tokens": 59,
+    "completion_tokens": 24,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.962,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

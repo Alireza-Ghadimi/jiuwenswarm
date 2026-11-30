@@ -1,0 +1,10 @@
+{
+  "question_id": "6e984302",
+  "hypothesis": "I do not have access to your personal history or past conversations, so I cannot know what investment you mentioned or purchased.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "79345a0a1b004ccb93bbb1b4348a45ce"
+}

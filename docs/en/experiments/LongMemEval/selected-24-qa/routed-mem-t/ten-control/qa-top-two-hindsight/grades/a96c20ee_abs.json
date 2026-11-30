@@ -1,0 +1,10 @@
+{
+  "question_id": "a96c20ee_abs",
+  "hypothesis": "You presented a poster for your undergrad course research project at Harvard University.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "72390ae908004c4ca6419a8bdc400c70"
+}

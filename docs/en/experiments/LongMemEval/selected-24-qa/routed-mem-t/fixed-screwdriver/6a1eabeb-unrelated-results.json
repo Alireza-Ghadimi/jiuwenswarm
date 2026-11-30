@@ -1,0 +1,1507 @@
+[
+  {
+    "target": null,
+    "question": "Why do pulsars appear to blink at regular intervals?",
+    "alpha": 0.8965110655165129,
+    "ranks": {
+      "raw_dot": {
+        "winner": 23
+      },
+      "residual_dot": {
+        "winner": 37
+      },
+      "raw_cosine": {
+        "winner": 31
+      },
+      "residual_cosine": {
+        "winner": 31
+      }
+    },
+    "scores": [
+      {
+        "session": 40,
+        "raw_dot": 202526.59532116505,
+        "residual_dot": 13658.039589585305,
+        "raw_cosine": 0.41714495956228076,
+        "residual_cosine": 0.06820444205242378
+      },
+      {
+        "session": 23,
+        "raw_dot": 204019.2466017704,
+        "residual_dot": 12942.241870966325,
+        "raw_cosine": 0.4154490434578863,
+        "residual_cosine": 0.06389626764684139
+      },
+      {
+        "session": 36,
+        "raw_dot": 202550.41089072457,
+        "residual_dot": 11910.412917378651,
+        "raw_cosine": 0.46221836154584167,
+        "residual_cosine": 0.06589617983355384
+      },
+      {
+        "session": 20,
+        "raw_dot": 200150.27521600082,
+        "residual_dot": 12627.454867482818,
+        "raw_cosine": 0.4255749452692586,
+        "residual_cosine": 0.06509611048855887
+      },
+      {
+        "session": 29,
+        "raw_dot": 200304.94370718527,
+        "residual_dot": 12997.089505141948,
+        "raw_cosine": 0.4336998593240717,
+        "residual_cosine": 0.06822806862968084
+      },
+      {
+        "session": 4,
+        "raw_dot": 200878.28376267216,
+        "residual_dot": 12476.192883865977,
+        "raw_cosine": 0.4343539100447841,
+        "residual_cosine": 0.06540518544162016
+      },
+      {
+        "session": 19,
+        "raw_dot": 200650.55711325255,
+        "residual_dot": 13193.010437618717,
+        "raw_cosine": 0.41948571945629143,
+        "residual_cosine": 0.06687134705159845
+      },
+      {
+        "session": 1,
+        "raw_dot": 201324.54156584048,
+        "residual_dot": 14432.211884233053,
+        "raw_cosine": 0.4277774108240761,
+        "residual_cosine": 0.07434870009770643
+      },
+      {
+        "session": 18,
+        "raw_dot": 199991.23171973857,
+        "residual_dot": 12243.257703360821,
+        "raw_cosine": 0.41799375478019185,
+        "residual_cosine": 0.0620404849065762
+      },
+      {
+        "session": 22,
+        "raw_dot": 200668.2186930404,
+        "residual_dot": 13371.301419082685,
+        "raw_cosine": 0.42927956583428484,
+        "residual_cosine": 0.06935130764757176
+      },
+      {
+        "session": 32,
+        "raw_dot": 198300.28484949164,
+        "residual_dot": 12007.350005026818,
+        "raw_cosine": 0.4255731871702172,
+        "residual_cosine": 0.06247660830627448
+      },
+      {
+        "session": 6,
+        "raw_dot": 200198.2845771666,
+        "residual_dot": 13759.242556112844,
+        "raw_cosine": 0.41586110090641504,
+        "residual_cosine": 0.06929498875500616
+      },
+      {
+        "session": 35,
+        "raw_dot": 199951.24267438977,
+        "residual_dot": 14072.532936466765,
+        "raw_cosine": 0.4200627139144925,
+        "residual_cosine": 0.07167730286407697
+      },
+      {
+        "session": 26,
+        "raw_dot": 199580.65212449085,
+        "residual_dot": 14160.582988784161,
+        "raw_cosine": 0.4705580191295805,
+        "residual_cosine": 0.08094596967833671
+      },
+      {
+        "session": 14,
+        "raw_dot": 198327.48362353942,
+        "residual_dot": 12856.365625269342,
+        "raw_cosine": 0.41723930572025536,
+        "residual_cosine": 0.06557523901707765
+      },
+      {
+        "session": 38,
+        "raw_dot": 198033.06581320698,
+        "residual_dot": 11965.328148351859,
+        "raw_cosine": 0.4337359937040541,
+        "residual_cosine": 0.06353773385333851
+      },
+      {
+        "session": 28,
+        "raw_dot": 199631.4901325022,
+        "residual_dot": 12800.838451682996,
+        "raw_cosine": 0.4586064922354601,
+        "residual_cosine": 0.07129661672594255
+      },
+      {
+        "session": 16,
+        "raw_dot": 199496.45828890696,
+        "residual_dot": 12864.864039020124,
+        "raw_cosine": 0.424052858964372,
+        "residual_cosine": 0.0662993638339276
+      },
+      {
+        "session": 25,
+        "raw_dot": 197822.23742060957,
+        "residual_dot": 12823.284998345389,
+        "raw_cosine": 0.41851132686317827,
+        "residual_cosine": 0.06577347029305235
+      },
+      {
+        "session": 3,
+        "raw_dot": 199027.25905229792,
+        "residual_dot": 12347.06426260842,
+        "raw_cosine": 0.4198574355601185,
+        "residual_cosine": 0.06314985389556224
+      },
+      {
+        "session": 21,
+        "raw_dot": 198145.33632021814,
+        "residual_dot": 12812.702079237339,
+        "raw_cosine": 0.4262034709894352,
+        "residual_cosine": 0.06681795969541043
+      },
+      {
+        "session": 33,
+        "raw_dot": 198819.342384917,
+        "residual_dot": 12712.14608253658,
+        "raw_cosine": 0.4382069887329134,
+        "residual_cosine": 0.06792957483661807
+      },
+      {
+        "session": 5,
+        "raw_dot": 196057.0229604738,
+        "residual_dot": 12570.560026661635,
+        "raw_cosine": 0.43205489461223984,
+        "residual_cosine": 0.06716306495505515
+      },
+      {
+        "session": 24,
+        "raw_dot": 196388.9159741818,
+        "residual_dot": 13143.739848734274,
+        "raw_cosine": 0.41348159996339684,
+        "residual_cosine": 0.06709304839106259
+      },
+      {
+        "session": 10,
+        "raw_dot": 196492.57203274342,
+        "residual_dot": 14386.599711943047,
+        "raw_cosine": 0.47087979747829445,
+        "residual_cosine": 0.08358751909455683
+      },
+      {
+        "session": 13,
+        "raw_dot": 197002.83937879527,
+        "residual_dot": 14507.046463340364,
+        "raw_cosine": 0.5179562158270652,
+        "residual_cosine": 0.09247384601896795
+      },
+      {
+        "session": 39,
+        "raw_dot": 195040.18550269667,
+        "residual_dot": 12906.057497714006,
+        "raw_cosine": 0.45741445201858644,
+        "residual_cosine": 0.07338355232792046
+      },
+      {
+        "session": 37,
+        "raw_dot": 196584.593138214,
+        "residual_dot": 15104.205220081463,
+        "raw_cosine": 0.41069550195630333,
+        "residual_cosine": 0.07650462679605836
+      },
+      {
+        "session": 15,
+        "raw_dot": 195282.68711116488,
+        "residual_dot": 12233.55289290706,
+        "raw_cosine": 0.45259169178396347,
+        "residual_cosine": 0.06874083350852314
+      },
+      {
+        "session": 9,
+        "raw_dot": 194554.41815584718,
+        "residual_dot": 14692.694779361163,
+        "raw_cosine": 0.5115486496544934,
+        "residual_cosine": 0.09366269645703343
+      },
+      {
+        "session": 27,
+        "raw_dot": 193386.83342964292,
+        "residual_dot": 10868.356424650854,
+        "raw_cosine": 0.4793412814021522,
+        "residual_cosine": 0.06531322936860678
+      },
+      {
+        "session": 11,
+        "raw_dot": 192376.31238466583,
+        "residual_dot": 11465.67708004034,
+        "raw_cosine": 0.48959065738485297,
+        "residual_cosine": 0.07074578780657764
+      },
+      {
+        "session": 30,
+        "raw_dot": 192504.17573656474,
+        "residual_dot": 12974.303910949588,
+        "raw_cosine": 0.5543916233448692,
+        "residual_cosine": 0.09058993052343274
+      },
+      {
+        "session": 34,
+        "raw_dot": 193441.369153548,
+        "residual_dot": 14341.590028673236,
+        "raw_cosine": 0.5068612783570892,
+        "residual_cosine": 0.0911079795242571
+      },
+      {
+        "session": 7,
+        "raw_dot": 189815.1239490269,
+        "residual_dot": 13814.05913483332,
+        "raw_cosine": 0.5082805809522483,
+        "residual_cosine": 0.08968366967101851
+      },
+      {
+        "session": 12,
+        "raw_dot": 189013.37514561065,
+        "residual_dot": 12656.857560909597,
+        "raw_cosine": 0.572018464854527,
+        "residual_cosine": 0.09286728699319863
+      },
+      {
+        "session": 8,
+        "raw_dot": 186879.47559364303,
+        "residual_dot": 12084.343201206699,
+        "raw_cosine": 0.5806229858970384,
+        "residual_cosine": 0.0910280048238228
+      },
+      {
+        "session": 2,
+        "raw_dot": 184072.82329187202,
+        "residual_dot": 14249.919872319984,
+        "raw_cosine": 0.5563455332667493,
+        "residual_cosine": 0.10442072618890748
+      },
+      {
+        "session": 17,
+        "raw_dot": 185151.65127475755,
+        "residual_dot": 12270.5563207128,
+        "raw_cosine": 0.42680123154804456,
+        "residual_cosine": 0.06857750527830732
+      },
+      {
+        "session": 31,
+        "raw_dot": 182914.38348881854,
+        "residual_dot": 14943.435245540517,
+        "raw_cosine": 0.7192035837549126,
+        "residual_cosine": 0.14245371712114724
+      }
+    ]
+  },
+  {
+    "target": null,
+    "question": "How did ancient scribes write cuneiform signs on clay tablets?",
+    "alpha": 0.9390809560537527,
+    "ranks": {
+      "raw_dot": {
+        "winner": 23
+      },
+      "residual_dot": {
+        "winner": 13
+      },
+      "raw_cosine": {
+        "winner": 31
+      },
+      "residual_cosine": {
+        "winner": 31
+      }
+    },
+    "scores": [
+      {
+        "session": 40,
+        "raw_dot": 213342.23876464897,
+        "residual_dot": 15505.457146884937,
+        "raw_cosine": 0.41799294322594804,
+        "residual_cosine": 0.07239645067872302
+      },
+      {
+        "session": 23,
+        "raw_dot": 217901.8411836329,
+        "residual_dot": 17751.744676981703,
+        "raw_cosine": 0.42207991557851915,
+        "residual_cosine": 0.08194367328037873
+      },
+      {
+        "session": 36,
+        "raw_dot": 214777.85072089953,
+        "residual_dot": 15085.511773960821,
+        "raw_cosine": 0.46621980731972906,
+        "residual_cosine": 0.07803723529338079
+      },
+      {
+        "session": 20,
+        "raw_dot": 212451.19403321703,
+        "residual_dot": 16024.048646847536,
+        "raw_cosine": 0.42970083722907454,
+        "residual_cosine": 0.07723601825282699
+      },
+      {
+        "session": 29,
+        "raw_dot": 212130.63157424948,
+        "residual_dot": 15928.65975474225,
+        "raw_cosine": 0.4369061533185068,
+        "residual_cosine": 0.07818161007630257
+      },
+      {
+        "session": 4,
+        "raw_dot": 213775.07161347984,
+        "residual_dot": 16426.904445359665,
+        "raw_cosine": 0.4396984857121758,
+        "residual_cosine": 0.08051823352449021
+      },
+      {
+        "session": 19,
+        "raw_dot": 212304.68205761508,
+        "residual_dot": 15945.909783343908,
+        "raw_cosine": 0.4222051690270602,
+        "residual_cosine": 0.07557077480159935
+      },
+      {
+        "session": 1,
+        "raw_dot": 214893.23819605148,
+        "residual_dot": 19126.521646776968,
+        "raw_cosine": 0.4343412152839255,
+        "residual_cosine": 0.09212656667893786
+      },
+      {
+        "session": 18,
+        "raw_dot": 211925.3209933389,
+        "residual_dot": 15262.330731362772,
+        "raw_cosine": 0.42133627439589644,
+        "residual_cosine": 0.07231151485751013
+      },
+      {
+        "session": 22,
+        "raw_dot": 212545.37630879102,
+        "residual_dot": 16354.86075648483,
+        "raw_cosine": 0.4325142748234081,
+        "residual_cosine": 0.07931151264933879
+      },
+      {
+        "session": 32,
+        "raw_dot": 210425.93533856914,
+        "residual_dot": 15287.075288913393,
+        "raw_cosine": 0.42957336846372995,
+        "residual_cosine": 0.07437090831413894
+      },
+      {
+        "session": 6,
+        "raw_dot": 212590.5081212937,
+        "residual_dot": 17298.603131442753,
+        "raw_cosine": 0.4200674014893592,
+        "residual_cosine": 0.08145668720280201
+      },
+      {
+        "session": 35,
+        "raw_dot": 210900.04786823347,
+        "residual_dot": 16195.081955074047,
+        "raw_cosine": 0.4214575787983153,
+        "residual_cosine": 0.07712602304984516
+      },
+      {
+        "session": 26,
+        "raw_dot": 212002.700155013,
+        "residual_dot": 17778.15292096051,
+        "raw_cosine": 0.47547019382240535,
+        "residual_cosine": 0.09501871230170987
+      },
+      {
+        "session": 14,
+        "raw_dot": 211278.68964774662,
+        "residual_dot": 17000.669549685248,
+        "raw_cosine": 0.4228099221525953,
+        "residual_cosine": 0.08107670673934755
+      },
+      {
+        "session": 38,
+        "raw_dot": 211290.93745917655,
+        "residual_dot": 16387.96783756574,
+        "raw_cosine": 0.4402058259289498,
+        "residual_cosine": 0.08136555986079973
+      },
+      {
+        "session": 28,
+        "raw_dot": 212732.81672151826,
+        "residual_dot": 17030.706904625713,
+        "raw_cosine": 0.46487137377588794,
+        "residual_cosine": 0.0886893733360897
+      },
+      {
+        "session": 16,
+        "raw_dot": 211690.80701367348,
+        "residual_dot": 16197.20665515674,
+        "raw_cosine": 0.42802976173417595,
+        "residual_cosine": 0.0780463667301402
+      },
+      {
+        "session": 25,
+        "raw_dot": 210055.68799023167,
+        "residual_dot": 16272.253757548928,
+        "raw_cosine": 0.4227208958180831,
+        "residual_cosine": 0.07803825984771802
+      },
+      {
+        "session": 3,
+        "raw_dot": 212368.65702280612,
+        "residual_dot": 16824.14838388894,
+        "raw_cosine": 0.4261542957996478,
+        "residual_cosine": 0.0804544625860523
+      },
+      {
+        "session": 21,
+        "raw_dot": 210808.30122024982,
+        "residual_dot": 16675.34063628756,
+        "raw_cosine": 0.431328345098312,
+        "residual_cosine": 0.08130843518930249
+      },
+      {
+        "session": 33,
+        "raw_dot": 211007.77945780667,
+        "residual_dot": 16063.477542309005,
+        "raw_cosine": 0.4423910142201835,
+        "residual_cosine": 0.08025793816851985
+      },
+      {
+        "session": 5,
+        "raw_dot": 207257.99449632352,
+        "residual_dot": 15058.868722354624,
+        "raw_cosine": 0.43446518452017363,
+        "residual_cosine": 0.07522750087433025
+      },
+      {
+        "session": 24,
+        "raw_dot": 209708.27203919739,
+        "residual_dot": 17761.89032465058,
+        "raw_cosine": 0.4199928917455385,
+        "residual_cosine": 0.0847727283145429
+      },
+      {
+        "session": 10,
+        "raw_dot": 209539.8190307666,
+        "residual_dot": 18786.735023658897,
+        "raw_cosine": 0.47765865148634085,
+        "residual_cosine": 0.10205704556207815
+      },
+      {
+        "session": 13,
+        "raw_dot": 210349.55610557654,
+        "residual_dot": 19188.14129449463,
+        "raw_cosine": 0.5260770142931355,
+        "residual_cosine": 0.11436186596374358
+      },
+      {
+        "session": 39,
+        "raw_dot": 207513.25411718598,
+        "residual_dot": 16730.67748716879,
+        "raw_cosine": 0.46293368685526065,
+        "residual_cosine": 0.08894613260491757
+      },
+      {
+        "session": 37,
+        "raw_dot": 208090.4823665387,
+        "residual_dot": 17992.68797743289,
+        "raw_cosine": 0.41353269194540476,
+        "residual_cosine": 0.0852107285292426
+      },
+      {
+        "session": 15,
+        "raw_dot": 206063.0449208208,
+        "residual_dot": 14322.013964746073,
+        "raw_cosine": 0.4542867929337631,
+        "residual_cosine": 0.07524448762573524
+      },
+      {
+        "session": 9,
+        "raw_dot": 206396.4019292975,
+        "residual_dot": 17994.132687453846,
+        "raw_cosine": 0.5162203609824845,
+        "residual_cosine": 0.10725178401393307
+      },
+      {
+        "session": 27,
+        "raw_dot": 205111.65068090393,
+        "residual_dot": 13926.474639107004,
+        "raw_cosine": 0.48361016783780336,
+        "residual_cosine": 0.07825045731645189
+      },
+      {
+        "session": 11,
+        "raw_dot": 205797.92923815688,
+        "residual_dot": 16296.941572271815,
+        "raw_cosine": 0.49820684479923444,
+        "residual_cosine": 0.09401894987766661
+      },
+      {
+        "session": 30,
+        "raw_dot": 204911.4414906743,
+        "residual_dot": 16856.78143683498,
+        "raw_cosine": 0.5613450234404663,
+        "residual_cosine": 0.11004718108411221
+      },
+      {
+        "session": 34,
+        "raw_dot": 205320.09567106422,
+        "residual_dot": 17715.950818069046,
+        "raw_cosine": 0.5117506210172885,
+        "residual_cosine": 0.1052281619547664
+      },
+      {
+        "session": 7,
+        "raw_dot": 200894.15704601156,
+        "residual_dot": 16535.86568940839,
+        "raw_cosine": 0.5117138522247238,
+        "residual_cosine": 0.10037542619613178
+      },
+      {
+        "session": 12,
+        "raw_dot": 202763.43543632125,
+        "residual_dot": 18032.813015028787,
+        "raw_cosine": 0.5837062117045682,
+        "residual_cosine": 0.12371112370833551
+      },
+      {
+        "session": 8,
+        "raw_dot": 199118.19936824637,
+        "residual_dot": 16023.10287661832,
+        "raw_cosine": 0.5884786856701045,
+        "residual_cosine": 0.11285141283992874
+      },
+      {
+        "session": 2,
+        "raw_dot": 195466.9545767486,
+        "residual_dot": 17580.18817042303,
+        "raw_cosine": 0.5619729889818703,
+        "residual_cosine": 0.12044983591458575
+      },
+      {
+        "session": 17,
+        "raw_dot": 196774.17239161476,
+        "residual_dot": 15683.999445724801,
+        "raw_cosine": 0.43147270953421846,
+        "residual_cosine": 0.08195635858548156
+      },
+      {
+        "session": 31,
+        "raw_dot": 194791.49967277853,
+        "residual_dot": 18844.6266010566,
+        "raw_cosine": 0.7285529979067473,
+        "residual_cosine": 0.16796518905191096
+      }
+    ]
+  },
+  {
+    "target": null,
+    "question": "Why can a piece of pumice float on water?",
+    "alpha": 0.9297477124639433,
+    "ranks": {
+      "raw_dot": {
+        "winner": 23
+      },
+      "residual_dot": {
+        "winner": 10
+      },
+      "raw_cosine": {
+        "winner": 31
+      },
+      "residual_cosine": {
+        "winner": 31
+      }
+    },
+    "scores": [
+      {
+        "session": 40,
+        "raw_dot": 208242.2122534025,
+        "residual_dot": 12371.670947227753,
+        "raw_cosine": 0.4177267220478278,
+        "residual_cosine": 0.06336022116862056
+      },
+      {
+        "session": 23,
+        "raw_dot": 210871.6797352491,
+        "residual_dot": 12710.814887599332,
+        "raw_cosine": 0.41819942576265345,
+        "residual_cosine": 0.06435812805155681
+      },
+      {
+        "session": 36,
+        "raw_dot": 209643.472240092,
+        "residual_dot": 11935.81544167335,
+        "raw_cosine": 0.4659227966622281,
+        "residual_cosine": 0.06772508297247784
+      },
+      {
+        "session": 20,
+        "raw_dot": 206274.37788135253,
+        "residual_dot": 11799.462846947634,
+        "raw_cosine": 0.42715323231706626,
+        "residual_cosine": 0.06238288896517253
+      },
+      {
+        "session": 29,
+        "raw_dot": 206734.169956933,
+        "residual_dot": 12482.190580978644,
+        "raw_cosine": 0.4359417151536629,
+        "residual_cosine": 0.06720039223400663
+      },
+      {
+        "session": 4,
+        "raw_dot": 207585.03779635034,
+        "residual_dot": 12198.254752674067,
+        "raw_cosine": 0.43714482785292225,
+        "residual_cosine": 0.06558308334286907
+      },
+      {
+        "session": 19,
+        "raw_dot": 206749.00923034624,
+        "residual_dot": 12341.78778662198,
+        "raw_cosine": 0.42095803027086703,
+        "residual_cosine": 0.06415614659620705
+      },
+      {
+        "session": 1,
+        "raw_dot": 207679.03472486287,
+        "residual_dot": 13857.984751646965,
+        "raw_cosine": 0.42976627880610285,
+        "residual_cosine": 0.07321576314410394
+      },
+      {
+        "session": 18,
+        "raw_dot": 206783.57060566987,
+        "residual_dot": 12075.154716364812,
+        "raw_cosine": 0.4209140463026401,
+        "residual_cosine": 0.0627530628252957
+      },
+      {
+        "session": 22,
+        "raw_dot": 206471.64659125617,
+        "residual_dot": 12231.00961519673,
+        "raw_cosine": 0.43017046861947966,
+        "residual_cosine": 0.06505898954774733
+      },
+      {
+        "session": 32,
+        "raw_dot": 205025.0418072489,
+        "residual_dot": 11825.60824660863,
+        "raw_cosine": 0.42852521321025,
+        "residual_cosine": 0.06310413140036314
+      },
+      {
+        "session": 6,
+        "raw_dot": 206587.988918111,
+        "residual_dot": 13237.03148447787,
+        "raw_cosine": 0.4179377167244029,
+        "residual_cosine": 0.06836942612851203
+      },
+      {
+        "session": 35,
+        "raw_dot": 205160.94297925878,
+        "residual_dot": 12391.091214847784,
+        "raw_cosine": 0.4197621384014483,
+        "residual_cosine": 0.06472662552363156
+      },
+      {
+        "session": 26,
+        "raw_dot": 205460.30944404445,
+        "residual_dot": 13166.101607236611,
+        "raw_cosine": 0.4717818512825039,
+        "residual_cosine": 0.07718543030040581
+      },
+      {
+        "session": 14,
+        "raw_dot": 205056.08630220528,
+        "residual_dot": 12708.937060536831,
+        "raw_cosine": 0.4201395127210826,
+        "residual_cosine": 0.06648059949097634
+      },
+      {
+        "session": 38,
+        "raw_dot": 204562.83515898997,
+        "residual_dot": 11596.947583377801,
+        "raw_cosine": 0.43634804818450196,
+        "residual_cosine": 0.06315603148895459
+      },
+      {
+        "session": 28,
+        "raw_dot": 207332.7716340628,
+        "residual_dot": 13575.686284074372,
+        "raw_cosine": 0.4638714610987616,
+        "residual_cosine": 0.07754545152508535
+      },
+      {
+        "session": 16,
+        "raw_dot": 206243.3067956362,
+        "residual_dot": 12692.658580010575,
+        "raw_cosine": 0.4269560969500961,
+        "residual_cosine": 0.06708428408460973
+      },
+      {
+        "session": 25,
+        "raw_dot": 203419.04846442628,
+        "residual_dot": 11561.56955169229,
+        "raw_cosine": 0.4191237548381589,
+        "residual_cosine": 0.0608180216384017
+      },
+      {
+        "session": 3,
+        "raw_dot": 206985.87105347498,
+        "residual_dot": 13384.820517738666,
+        "raw_cosine": 0.4252541287711484,
+        "residual_cosine": 0.07020777736352164
+      },
+      {
+        "session": 21,
+        "raw_dot": 204942.80375232457,
+        "residual_dot": 12739.27233058895,
+        "raw_cosine": 0.42932319374033534,
+        "residual_cosine": 0.06813356834136286
+      },
+      {
+        "session": 33,
+        "raw_dot": 206000.116610462,
+        "residual_dot": 12993.307524920265,
+        "raw_cosine": 0.4421877260789439,
+        "residual_cosine": 0.07120717719029312
+      },
+      {
+        "session": 5,
+        "raw_dot": 201864.62463941338,
+        "residual_dot": 11575.708214154287,
+        "raw_cosine": 0.4332467315051213,
+        "residual_cosine": 0.06342894420221881
+      },
+      {
+        "session": 24,
+        "raw_dot": 201801.82247773503,
+        "residual_dot": 11763.138160823422,
+        "raw_cosine": 0.41379272406756445,
+        "residual_cosine": 0.0615808669603298
+      },
+      {
+        "session": 10,
+        "raw_dot": 203217.45435800398,
+        "residual_dot": 14360.20795020135,
+        "raw_cosine": 0.47428946488600215,
+        "residual_cosine": 0.08556734072465243
+      },
+      {
+        "session": 13,
+        "raw_dot": 203612.77871397242,
+        "residual_dot": 14351.259757095315,
+        "raw_cosine": 0.52136772773195,
+        "residual_cosine": 0.09381968587283367
+      },
+      {
+        "session": 39,
+        "raw_dot": 200459.10956788177,
+        "residual_dot": 11572.663632501737,
+        "raw_cosine": 0.4578572846686677,
+        "residual_cosine": 0.06748426102822844
+      },
+      {
+        "session": 37,
+        "raw_dot": 202022.74894555064,
+        "residual_dot": 13814.279400178648,
+        "raw_cosine": 0.4110449296376863,
+        "residual_cosine": 0.07175994374826926
+      },
+      {
+        "session": 15,
+        "raw_dot": 201217.94002923963,
+        "residual_dot": 11382.565552724529,
+        "raw_cosine": 0.45418008192543935,
+        "residual_cosine": 0.06559434213310979
+      },
+      {
+        "session": 9,
+        "raw_dot": 200192.34381076545,
+        "residual_dot": 13662.548114358322,
+        "raw_cosine": 0.5126392561273906,
+        "residual_cosine": 0.0893225133973702
+      },
+      {
+        "session": 27,
+        "raw_dot": 200342.87241900142,
+        "residual_dot": 11057.828397472156,
+        "raw_cosine": 0.48362682019724273,
+        "residual_cosine": 0.06815083197151418
+      },
+      {
+        "session": 11,
+        "raw_dot": 200545.74340941908,
+        "residual_dot": 12928.149116128081,
+        "raw_cosine": 0.4970653906894891,
+        "residual_cosine": 0.08180903400458377
+      },
+      {
+        "session": 30,
+        "raw_dot": 197671.60071413592,
+        "residual_dot": 11485.959423272181,
+        "raw_cosine": 0.5544205699699915,
+        "residual_cosine": 0.0822483451196788
+      },
+      {
+        "session": 34,
+        "raw_dot": 198713.37003621744,
+        "residual_dot": 12973.76641427761,
+        "raw_cosine": 0.5070904092241987,
+        "residual_cosine": 0.08452578587000843
+      },
+      {
+        "session": 7,
+        "raw_dot": 195454.63228878085,
+        "residual_dot": 12928.622602873906,
+        "raw_cosine": 0.5097265125100994,
+        "residual_cosine": 0.08608120715426824
+      },
+      {
+        "session": 12,
+        "raw_dot": 195006.39691636167,
+        "residual_dot": 12111.756637742168,
+        "raw_cosine": 0.5747578607623983,
+        "residual_cosine": 0.09113979187486866
+      },
+      {
+        "session": 8,
+        "raw_dot": 194058.76802134214,
+        "residual_dot": 12783.398670554005,
+        "raw_cosine": 0.5871978256796951,
+        "residual_cosine": 0.09875573759414365
+      },
+      {
+        "session": 2,
+        "raw_dot": 189413.04902070953,
+        "residual_dot": 13294.245735389473,
+        "raw_cosine": 0.5575494321726719,
+        "residual_cosine": 0.09990840366277995
+      },
+      {
+        "session": 17,
+        "raw_dot": 190723.41149026307,
+        "residual_dot": 11433.039324257586,
+        "raw_cosine": 0.42817433453187403,
+        "residual_cosine": 0.06553045104296557
+      },
+      {
+        "session": 31,
+        "raw_dot": 187797.7103852226,
+        "residual_dot": 13599.52041836808,
+        "raw_cosine": 0.7191389787731222,
+        "residual_cosine": 0.1329569256105708
+      }
+    ]
+  },
+  {
+    "target": null,
+    "question": "Why do timekeepers occasionally add a leap second?",
+    "alpha": 0.9086722686598386,
+    "ranks": {
+      "raw_dot": {
+        "winner": 23
+      },
+      "residual_dot": {
+        "winner": 9
+      },
+      "raw_cosine": {
+        "winner": 31
+      },
+      "residual_cosine": {
+        "winner": 31
+      }
+    },
+    "scores": [
+      {
+        "session": 40,
+        "raw_dot": 204154.28452376806,
+        "residual_dot": 12723.72039690191,
+        "raw_cosine": 0.4175818209056272,
+        "residual_cosine": 0.06521917188908348
+      },
+      {
+        "session": 23,
+        "raw_dot": 205758.2081443184,
+        "residual_dot": 12089.237329153379,
+        "raw_cosine": 0.4160848850168939,
+        "residual_cosine": 0.06126349260331177
+      },
+      {
+        "session": 36,
+        "raw_dot": 204547.69061179104,
+        "residual_dot": 11321.654571839801,
+        "raw_cosine": 0.4635395473517388,
+        "residual_cosine": 0.06429544258866352
+      },
+      {
+        "session": 20,
+        "raw_dot": 201698.94678845993,
+        "residual_dot": 11632.37300259242,
+        "raw_cosine": 0.425894113327946,
+        "residual_cosine": 0.061552316890307164
+      },
+      {
+        "session": 29,
+        "raw_dot": 202375.82237743225,
+        "residual_dot": 12527.130740966948,
+        "raw_cosine": 0.4351453892667073,
+        "residual_cosine": 0.06750026033249874
+      },
+      {
+        "session": 4,
+        "raw_dot": 203219.5337183279,
+        "residual_dot": 12261.762058621885,
+        "raw_cosine": 0.43636945497312646,
+        "residual_cosine": 0.06598114612155577
+      },
+      {
+        "session": 19,
+        "raw_dot": 202909.71700997345,
+        "residual_dot": 12909.302324496286,
+        "raw_cosine": 0.42126735170251134,
+        "residual_cosine": 0.06716388467857638
+      },
+      {
+        "session": 1,
+        "raw_dot": 202521.73382665057,
+        "residual_dot": 13094.203322047659,
+        "raw_cosine": 0.4273374085224032,
+        "residual_cosine": 0.06923990026095289
+      },
+      {
+        "session": 18,
+        "raw_dot": 202878.93781367596,
+        "residual_dot": 12584.156125280615,
+        "raw_cosine": 0.4210890487061534,
+        "residual_cosine": 0.06545444734718044
+      },
+      {
+        "session": 22,
+        "raw_dot": 202163.88054499024,
+        "residual_dot": 12326.274222284299,
+        "raw_cosine": 0.42948038365696134,
+        "residual_cosine": 0.06562203143439718
+      },
+      {
+        "session": 32,
+        "raw_dot": 200425.22840999396,
+        "residual_dot": 11605.2235768306,
+        "raw_cosine": 0.42715102566390406,
+        "residual_cosine": 0.06198129646419895
+      },
+      {
+        "session": 6,
+        "raw_dot": 201072.73809775064,
+        "residual_dot": 12104.644114497609,
+        "raw_cosine": 0.4147814118626072,
+        "residual_cosine": 0.06257432841297488
+      },
+      {
+        "session": 35,
+        "raw_dot": 202230.93548624212,
+        "residual_dot": 13830.77472096097,
+        "raw_cosine": 0.4219060603196383,
+        "residual_cosine": 0.07230906710783233
+      },
+      {
+        "session": 26,
+        "raw_dot": 202163.14335716583,
+        "residual_dot": 14227.84465842401,
+        "raw_cosine": 0.47334181288089194,
+        "residual_cosine": 0.08348146872390781
+      },
+      {
+        "session": 14,
+        "raw_dot": 199972.33386266476,
+        "residual_dot": 11985.293844499964,
+        "raw_cosine": 0.4177826249427392,
+        "residual_cosine": 0.06274905985447339
+      },
+      {
+        "session": 38,
+        "raw_dot": 200470.20941305291,
+        "residual_dot": 11878.456550189574,
+        "raw_cosine": 0.4360293698895988,
+        "residual_cosine": 0.06474466541319873
+      },
+      {
+        "session": 28,
+        "raw_dot": 201187.05737099808,
+        "residual_dot": 11822.04154077393,
+        "raw_cosine": 0.45897532182934736,
+        "residual_cosine": 0.06758648426119507
+      },
+      {
+        "session": 16,
+        "raw_dot": 200971.91232495647,
+        "residual_dot": 11808.654145623677,
+        "raw_cosine": 0.4242270110780656,
+        "residual_cosine": 0.06246567444176632
+      },
+      {
+        "session": 25,
+        "raw_dot": 199678.2381522856,
+        "residual_dot": 12169.76865053321,
+        "raw_cosine": 0.41950871705690285,
+        "residual_cosine": 0.06407235014182487
+      },
+      {
+        "session": 3,
+        "raw_dot": 200502.46244000952,
+        "residual_dot": 11289.944451333755,
+        "raw_cosine": 0.4200366092673282,
+        "residual_cosine": 0.059270326086653766
+      },
+      {
+        "session": 21,
+        "raw_dot": 199684.36192483897,
+        "residual_dot": 11837.684206996988,
+        "raw_cosine": 0.42653564334028976,
+        "residual_cosine": 0.06336597215925276
+      },
+      {
+        "session": 33,
+        "raw_dot": 200618.28155768506,
+        "residual_dot": 11986.534800529527,
+        "raw_cosine": 0.43910594720825874,
+        "residual_cosine": 0.0657461826547978
+      },
+      {
+        "session": 5,
+        "raw_dot": 198125.8593650935,
+        "residual_dot": 12150.396312203344,
+        "raw_cosine": 0.43358658369423436,
+        "residual_cosine": 0.06663512151995431
+      },
+      {
+        "session": 24,
+        "raw_dot": 198180.67510338844,
+        "residual_dot": 12449.771920712874,
+        "raw_cosine": 0.414360802212552,
+        "residual_cosine": 0.06523142037721003
+      },
+      {
+        "session": 10,
+        "raw_dot": 197021.7726807906,
+        "residual_dot": 12445.526638811662,
+        "raw_cosine": 0.46887414938489264,
+        "residual_cosine": 0.07422213179677045
+      },
+      {
+        "session": 13,
+        "raw_dot": 198897.51569891092,
+        "residual_dot": 13926.161141759072,
+        "raw_cosine": 0.5193116539961486,
+        "residual_cosine": 0.09111884466439749
+      },
+      {
+        "session": 39,
+        "raw_dot": 197926.3644933957,
+        "residual_dot": 13321.580837875626,
+        "raw_cosine": 0.4609646000307477,
+        "residual_cosine": 0.0777495295607593
+      },
+      {
+        "session": 37,
+        "raw_dot": 197137.186499009,
+        "residual_dot": 13195.010928420028,
+        "raw_cosine": 0.40899421857713825,
+        "residual_cosine": 0.06860194789840865
+      },
+      {
+        "session": 15,
+        "raw_dot": 196622.66757977207,
+        "residual_dot": 11090.465607547712,
+        "raw_cosine": 0.45253749172941177,
+        "residual_cosine": 0.06396594776178577
+      },
+      {
+        "session": 9,
+        "raw_dot": 196532.7286225044,
+        "residual_dot": 14231.174838790188,
+        "raw_cosine": 0.5131671827406028,
+        "residual_cosine": 0.09311996924625614
+      },
+      {
+        "session": 27,
+        "raw_dot": 194894.92082358157,
+        "residual_dot": 9900.574457766766,
+        "raw_cosine": 0.4797296906190334,
+        "residual_cosine": 0.06107093221153005
+      },
+      {
+        "session": 11,
+        "raw_dot": 193890.0956694705,
+        "residual_dot": 10525.401435733018,
+        "raw_cosine": 0.49002168308530103,
+        "residual_cosine": 0.06666170534205036
+      },
+      {
+        "session": 30,
+        "raw_dot": 193741.56835696503,
+        "residual_dot": 11776.367718622267,
+        "raw_cosine": 0.5540863644354609,
+        "residual_cosine": 0.08440031896813548
+      },
+      {
+        "session": 34,
+        "raw_dot": 195458.71913069868,
+        "residual_dot": 13929.445410180495,
+        "raw_cosine": 0.5085960139677383,
+        "residual_cosine": 0.09083010318765254
+      },
+      {
+        "session": 7,
+        "raw_dot": 191276.1010638782,
+        "residual_dot": 12887.575805575765,
+        "raw_cosine": 0.5086412313233827,
+        "residual_cosine": 0.08588160701252162
+      },
+      {
+        "session": 12,
+        "raw_dot": 190602.2836404399,
+        "residual_dot": 11853.483882898881,
+        "raw_cosine": 0.5728273653742776,
+        "residual_cosine": 0.08927292183686351
+      },
+      {
+        "session": 8,
+        "raw_dot": 188456.58745337286,
+        "residual_dot": 11290.353129000994,
+        "raw_cosine": 0.5814630035479315,
+        "residual_cosine": 0.08729640685442505
+      },
+      {
+        "session": 2,
+        "raw_dot": 186333.61432382243,
+        "residual_dot": 14207.057447870526,
+        "raw_cosine": 0.559273557898471,
+        "residual_cosine": 0.1068600303862586
+      },
+      {
+        "session": 17,
+        "raw_dot": 186394.8104954248,
+        "residual_dot": 11168.577617811316,
+        "raw_cosine": 0.42668761532810706,
+        "residual_cosine": 0.06406962259021658
+      },
+      {
+        "session": 31,
+        "raw_dot": 184368.1233102342,
+        "residual_dot": 14118.643436412709,
+        "raw_cosine": 0.7198930266440782,
+        "residual_cosine": 0.13815072877387366
+      }
+    ]
+  },
+  {
+    "target": null,
+    "question": "What keeps a spacecraft near a Lagrange point?",
+    "alpha": 0.8928075512515712,
+    "ranks": {
+      "raw_dot": {
+        "winner": 23
+      },
+      "residual_dot": {
+        "winner": 37
+      },
+      "raw_cosine": {
+        "winner": 31
+      },
+      "residual_cosine": {
+        "winner": 31
+      }
+    },
+    "scores": [
+      {
+        "session": 40,
+        "raw_dot": 199691.3780019391,
+        "residual_dot": 11603.043969447746,
+        "raw_cosine": 0.41484229564266556,
+        "residual_cosine": 0.05974993347108565
+      },
+      {
+        "session": 23,
+        "raw_dot": 201912.8526274015,
+        "residual_dot": 11625.192769649226,
+        "raw_cosine": 0.41469554033968287,
+        "residual_cosine": 0.05918441191582059
+      },
+      {
+        "session": 36,
+        "raw_dot": 200456.67762826697,
+        "residual_dot": 10604.219231366376,
+        "raw_cosine": 0.46137426870581505,
+        "residual_cosine": 0.06049971274138809
+      },
+      {
+        "session": 20,
+        "raw_dot": 197626.4377559025,
+        "residual_dot": 10878.279841729576,
+        "raw_cosine": 0.42382217838355973,
+        "residual_cosine": 0.05782832814127926
+      },
+      {
+        "session": 29,
+        "raw_dot": 197605.89795340362,
+        "residual_dot": 11071.818149111077,
+        "raw_cosine": 0.43153526545841586,
+        "residual_cosine": 0.05993453037488695
+      },
+      {
+        "session": 4,
+        "raw_dot": 197997.03851594086,
+        "residual_dot": 10373.242363485577,
+        "raw_cosine": 0.431805547107753,
+        "residual_cosine": 0.05607713544551244
+      },
+      {
+        "session": 19,
+        "raw_dot": 198091.7642627774,
+        "residual_dot": 11408.610380178126,
+        "raw_cosine": 0.41769762635555,
+        "residual_cosine": 0.05963072767201801
+      },
+      {
+        "session": 1,
+        "raw_dot": 198311.10793124035,
+        "residual_dot": 12190.836099423183,
+        "raw_cosine": 0.42499805849109595,
+        "residual_cosine": 0.0647612422342905
+      },
+      {
+        "session": 18,
+        "raw_dot": 198088.08323970134,
+        "residual_dot": 11115.701778460674,
+        "raw_cosine": 0.4175764175131942,
+        "residual_cosine": 0.05808396755067831
+      },
+      {
+        "session": 22,
+        "raw_dot": 197413.9639662271,
+        "residual_dot": 10890.775904652357,
+        "raw_cosine": 0.42594965036315097,
+        "residual_cosine": 0.058247996507319474
+      },
+      {
+        "session": 32,
+        "raw_dot": 197086.86519453677,
+        "residual_dot": 11563.512108452453,
+        "raw_cosine": 0.42660641139941363,
+        "residual_cosine": 0.06204420567929748
+      },
+      {
+        "session": 6,
+        "raw_dot": 198017.99391560227,
+        "residual_dot": 12349.137202178888,
+        "raw_cosine": 0.41486937782466915,
+        "residual_cosine": 0.064133525231098
+      },
+      {
+        "session": 35,
+        "raw_dot": 196813.76395105902,
+        "residual_dot": 11702.924783524493,
+        "raw_cosine": 0.41702709224317003,
+        "residual_cosine": 0.06146742071314561
+      },
+      {
+        "session": 26,
+        "raw_dot": 196970.8193323925,
+        "residual_dot": 12316.726097484161,
+        "raw_cosine": 0.4683984071893199,
+        "residual_cosine": 0.07260233271095923
+      },
+      {
+        "session": 14,
+        "raw_dot": 195265.99586395637,
+        "residual_dot": 10561.06466468871,
+        "raw_cosine": 0.4143312685709069,
+        "residual_cosine": 0.05554827333603824
+      },
+      {
+        "session": 38,
+        "raw_dot": 196173.7136544419,
+        "residual_dot": 10874.627445760376,
+        "raw_cosine": 0.4333585233896295,
+        "residual_cosine": 0.05954738435910248
+      },
+      {
+        "session": 28,
+        "raw_dot": 196563.71187163392,
+        "residual_dot": 10504.863262694082,
+        "raw_cosine": 0.4554422026345,
+        "residual_cosine": 0.06033399782769594
+      },
+      {
+        "session": 16,
+        "raw_dot": 197016.40388430154,
+        "residual_dot": 11155.79038412694,
+        "raw_cosine": 0.42238255198635133,
+        "residual_cosine": 0.059285119629282276
+      },
+      {
+        "session": 25,
+        "raw_dot": 195066.38873786497,
+        "residual_dot": 10831.672588567375,
+        "raw_cosine": 0.416229950585971,
+        "residual_cosine": 0.05729123452124026
+      },
+      {
+        "session": 3,
+        "raw_dot": 195931.85229856856,
+        "residual_dot": 10022.839039594744,
+        "raw_cosine": 0.41688196525852983,
+        "residual_cosine": 0.052861635077563106
+      },
+      {
+        "session": 21,
+        "raw_dot": 195337.16562230015,
+        "residual_dot": 10770.146099151983,
+        "raw_cosine": 0.4237764178392823,
+        "residual_cosine": 0.057918228712342236
+      },
+      {
+        "session": 33,
+        "raw_dot": 196850.7888374806,
+        "residual_dot": 11512.406972205345,
+        "raw_cosine": 0.4375992838786075,
+        "residual_cosine": 0.0634376884989079
+      },
+      {
+        "session": 5,
+        "raw_dot": 192908.86426257686,
+        "residual_dot": 10180.389450090737,
+        "raw_cosine": 0.42877305580371733,
+        "residual_cosine": 0.056089486948117585
+      },
+      {
+        "session": 24,
+        "raw_dot": 193513.62698115982,
+        "residual_dot": 11025.44220169406,
+        "raw_cosine": 0.4109316051767097,
+        "residual_cosine": 0.05803577411446433
+      },
+      {
+        "session": 10,
+        "raw_dot": 193729.94030031716,
+        "residual_dot": 12376.253241136796,
+        "raw_cosine": 0.46825178504108067,
+        "residual_cosine": 0.07415042718104775
+      },
+      {
+        "session": 13,
+        "raw_dot": 194250.61163364077,
+        "residual_dot": 12508.714343996842,
+        "raw_cosine": 0.5151120804056631,
+        "residual_cosine": 0.08222308890769064
+      },
+      {
+        "session": 39,
+        "raw_dot": 193010.86303853084,
+        "residual_dot": 11629.136616589292,
+        "raw_cosine": 0.4565478583652089,
+        "residual_cosine": 0.06818577842066822
+      },
+      {
+        "session": 37,
+        "raw_dot": 194240.64371617217,
+        "residual_dot": 13509.956748511937,
+        "raw_cosine": 0.40928832219329675,
+        "residual_cosine": 0.07056429007940201
+      },
+      {
+        "session": 15,
+        "raw_dot": 193051.32929387593,
+        "residual_dot": 10758.376556861154,
+        "raw_cosine": 0.45126786455677126,
+        "residual_cosine": 0.06233760685113879
+      },
+      {
+        "session": 9,
+        "raw_dot": 192545.55970398002,
+        "residual_dot": 13426.850529123307,
+        "raw_cosine": 0.510620362059847,
+        "residual_cosine": 0.08826337883428703
+      },
+      {
+        "session": 27,
+        "raw_dot": 189732.19095348223,
+        "residual_dot": 7967.703283173422,
+        "raw_cosine": 0.47432687118303635,
+        "residual_cosine": 0.049375514325994796
+      },
+      {
+        "session": 11,
+        "raw_dot": 189244.33091218234,
+        "residual_dot": 9081.042906587769,
+        "raw_cosine": 0.4857616008993402,
+        "residual_cosine": 0.05778003538286885
+      },
+      {
+        "session": 30,
+        "raw_dot": 189647.94871314763,
+        "residual_dot": 10859.720218834622,
+        "raw_cosine": 0.550862782190851,
+        "residual_cosine": 0.07819080624731188
+      },
+      {
+        "session": 34,
+        "raw_dot": 190333.49816480902,
+        "residual_dot": 11973.5856382954,
+        "raw_cosine": 0.5030066924368192,
+        "residual_cosine": 0.07843764238362966
+      },
+      {
+        "session": 7,
+        "raw_dot": 185994.9260901361,
+        "residual_dot": 10720.926976557499,
+        "raw_cosine": 0.5023340048893361,
+        "residual_cosine": 0.07177374250603952
+      },
+      {
+        "session": 12,
+        "raw_dot": 186627.98083503122,
+        "residual_dot": 10999.997343395671,
+        "raw_cosine": 0.569656483699777,
+        "residual_cosine": 0.08322822657002178
+      },
+      {
+        "session": 8,
+        "raw_dot": 183765.73089316595,
+        "residual_dot": 9692.682452638534,
+        "raw_cosine": 0.5758586845601947,
+        "residual_cosine": 0.07528997492274006
+      },
+      {
+        "session": 2,
+        "raw_dot": 181409.41987839632,
+        "residual_dot": 12288.060003228356,
+        "raw_cosine": 0.5530107110578037,
+        "residual_cosine": 0.09285361255207839
+      },
+      {
+        "session": 17,
+        "raw_dot": 182485.59356006628,
+        "residual_dot": 10318.675630951546,
+        "raw_cosine": 0.42427303945084505,
+        "residual_cosine": 0.05946789753121756
+      },
+      {
+        "session": 31,
+        "raw_dot": 180226.65518662255,
+        "residual_dot": 12949.600000401202,
+        "raw_cosine": 0.7147296263141208,
+        "residual_cosine": 0.12729779718885922
+      }
+    ]
+  }
+]

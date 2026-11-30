@@ -1,0 +1,10 @@
+{
+  "question_id": "0ea62687",
+  "hypothesis": "I do not have access to your vehicle's historical fuel economy data, so I cannot calculate the difference in miles per gallon between a few months ago and now.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "1960a339cb374daeb0e659c96f63455a"
+}

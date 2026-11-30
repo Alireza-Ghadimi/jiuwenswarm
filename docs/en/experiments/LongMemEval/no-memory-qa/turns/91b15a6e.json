@@ -1,0 +1,19 @@
+{
+  "question_id": "91b15a6e",
+  "question": "What is the minimum amount I could get if I sold the vintage diamond necklace and the antique vanity?",
+  "hypothesis": "I cannot provide a specific minimum amount because you have not provided the current market values, condition, or appraisal details for the vintage diamond necklace and the antique vanity.",
+  "conversation_id": "lme-nomem-63c061f1f1fc48beb806419c1d440e41",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "c553355e172448b9b23fb84d2f00c444",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 46,
+    "total_tokens": 79,
+    "completion_tokens": 33,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.272,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

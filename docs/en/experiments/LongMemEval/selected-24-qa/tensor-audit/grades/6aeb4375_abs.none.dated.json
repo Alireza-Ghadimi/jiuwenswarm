@@ -1,0 +1,8 @@
+{
+  "question_id": "6aeb4375_abs",
+  "answer": "I do not have access to your personal chat history or memory of past interactions, so I cannot determine how many Italian restaurants you have tried.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "832ec680d1244c1b967168be146ff05d"
+}

@@ -1,0 +1,56 @@
+{
+  "question": "How many engineers do I lead when I just started my new role as Software Engineer Manager?",
+  "case": "031748ae_abs",
+  "evidence": [
+    {
+      "unit_id": "6f6899ca-0941-4f0a-8a12-3e4fd796e5f9",
+      "score": 0.1875,
+      "content": "The user is a Senior Software Engineer who leads a team of five engineers."
+    },
+    {
+      "unit_id": "a2d45611-8bc6-4841-ab50-95dbb8f0c3ed",
+      "score": 0.10344827586206896,
+      "content": "On 2023-05-11, the user asked the assistant to write a blog post introducing the Rebbetzin, including as many facts as possible."
+    },
+    {
+      "unit_id": "8b290b5c-45bc-4cd2-85fc-8f0e69877f9b",
+      "score": 0.1,
+      "content": "The user is looking for new game recommendations."
+    },
+    {
+      "unit_id": "99a7511b-be6c-46a1-8f80-ee5a5a4b9a92",
+      "score": 0.1,
+      "content": "The user prefers PC as their gaming platform."
+    },
+    {
+      "unit_id": "734151e4-6308-4cad-919a-f510f2fd2817",
+      "score": 0.1,
+      "content": "The user represents homeowners and builders in NSW, Australia as well as all courts of competent jurisdiction."
+    },
+    {
+      "unit_id": "fe40f27f-fb8d-4dc6-881f-14b200e8193b",
+      "score": 0.09090909090909091,
+      "content": "The user is looking for new vegan breakfast ideas."
+    },
+    {
+      "unit_id": "bb52c0a3-9a84-4023-a647-56e973b66f06",
+      "score": 0.08333333333333333,
+      "content": "The Confederacy did not recognize the Emancipation Proclamation, as they saw themselves as an independent nation separate from the United States."
+    },
+    {
+      "unit_id": "9ce274af-b6da-45fc-8a1b-202f5088606a",
+      "score": 0.0625,
+      "content": "The user tried a new fajita seasoning in a chicken fajita recipe using chicken."
+    },
+    {
+      "unit_id": "0e22ae94-bb85-4a77-b00a-074b8257b734",
+      "score": 0.058823529411764705,
+      "content": "The GelreDome stadium includes sustainability initiatives such as solar panels and energy-efficient lighting."
+    },
+    {
+      "unit_id": "b1b3f172-546d-44f1-976b-c3373abcc127",
+      "score": 0.05555555555555555,
+      "content": "The user is looking for fashion advice on how to style existing pieces in new ways."
+    }
+  ]
+}

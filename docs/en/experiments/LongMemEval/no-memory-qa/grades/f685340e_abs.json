@@ -1,0 +1,10 @@
+{
+  "question_id": "f685340e_abs",
+  "hypothesis": "I do not have access to your personal schedule or history, so I cannot determine how often you play table tennis with your friends.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "db590c7416a941c099d35d113580064b"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "59524333",
+  "hypothesis": "I do not have access to your personal schedule or habits, so I cannot determine what time you usually go to the gym.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "6720b309ee74416c85c21e488c71af73"
+}

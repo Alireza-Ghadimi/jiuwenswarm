@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_a56e767c",
+  "hypothesis": "I do not have access to your personal history or attendance records, so I cannot determine how many movie festivals you have attended.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "b52d244efe99486f97557e5f84fd7e07"
+}

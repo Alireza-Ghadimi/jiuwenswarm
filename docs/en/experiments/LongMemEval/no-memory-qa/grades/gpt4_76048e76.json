@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_76048e76",
+  "hypothesis": "I do not have access to your personal history or records, so I cannot determine which vehicle you took care of first in February.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "de9ff94a9e8641ccb6f56511b384e2a7"
+}

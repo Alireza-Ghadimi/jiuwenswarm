@@ -1,0 +1,10 @@
+{
+  "question_id": "a96c20ee_abs",
+  "hypothesis": "The provided conversation history does not contain any information about your undergraduate research project or the university where you presented a poster.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "981f413b4fc14defb084fc4a2cbc51a7"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "d01c6aa8",
+  "hypothesis": "I do not have access to your personal history, so I cannot determine how old you were when you moved to the United States.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "cd7cccaa2227420cafa3ff74430c9095"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "18bc8abd",
+  "question": "What brand of BBQ sauce am I currently obsessed with?",
+  "hypothesis": "I do not have access to your personal thoughts or preferences, so I cannot know which BBQ sauce you are currently obsessed with.",
+  "conversation_id": "lme-nomem-4081d737386a4e8d9f4b48af93317627",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "d83f3873755444fcb2f8bfde0bbee009",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 63,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.996,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

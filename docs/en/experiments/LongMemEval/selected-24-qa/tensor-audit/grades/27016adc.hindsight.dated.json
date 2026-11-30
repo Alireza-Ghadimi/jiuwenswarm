@@ -1,0 +1,8 @@
+{
+  "question_id": "27016adc",
+  "answer": "The renovation cost of $20,000 is 10% of the $200,000 price of the countryside property.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "2a0f35fad9b843b49ddbf594df80699b"
+}

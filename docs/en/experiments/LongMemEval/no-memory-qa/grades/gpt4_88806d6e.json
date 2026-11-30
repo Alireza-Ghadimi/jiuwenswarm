@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_88806d6e",
+  "hypothesis": "I do not have access to your personal history or memories, so I cannot know who you met first.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "7897d254544649999720fe349546a774"
+}

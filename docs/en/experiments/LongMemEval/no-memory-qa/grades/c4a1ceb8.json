@@ -1,0 +1,10 @@
+{
+  "question_id": "c4a1ceb8",
+  "hypothesis": "I do not have access to your personal cocktail recipes, so I cannot determine how many types of citrus fruits you have used.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "c670e5feb7534dc8b678d456ae5c013a"
+}

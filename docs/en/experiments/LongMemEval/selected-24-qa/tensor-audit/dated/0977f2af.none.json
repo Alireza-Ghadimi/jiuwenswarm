@@ -1,0 +1,17 @@
+{
+  "question_id": "0977f2af",
+  "tensor_case": "0977f2af",
+  "tensor_sha256": "125c6325bd42095ae751ae26bcbf2b3d4e531a8a5e5767b6c848df32ee62eaf6",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "92fea1b0d59c4abbb82bcd02f53fad76",
+  "request": "memt|92fea1b0d59c4abbb82bcd02f53fad76|query|f7c9ad049227474d9052e959a2813810",
+  "prompt_sha256": "dfc7ef77fca20aa0d6f2a27957af04f219beec05764114d395e71a4d10d3ff4b",
+  "input_ids_sha256": "0108d4da248388fdae0135d24b86791e5339c9b82e2fb4ae68334301fd8e826b",
+  "input_tokens": 85,
+  "answer": "I do not have access to your past chat history or personal investment records, so I cannot determine what kitchen gadget you purchased before the Air Fryer.",
+  "finish_reason": "eos"
+}

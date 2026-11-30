@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_f49edff3",
+  "question": "Which three events happened in the order from first to last: the day I helped my friend prepare the nursery, the day I helped my cousin pick out stuff for her baby shower, and the day I ordered a customized phone case for my friend's birthday?",
+  "hypothesis": "The chronological order of these events cannot be determined because the provided text does not include specific dates or temporal markers for any of them.",
+  "conversation_id": "lme-nomem-c3c9c7c3fd1c490f87b7dec78043df0d",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "efb02dc766d74dbbb36205475bcc42de",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 77,
+    "total_tokens": 104,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.08,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

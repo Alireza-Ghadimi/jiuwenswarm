@@ -1,0 +1,10 @@
+{
+  "question_id": "8e9d538c",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal inventory or physical stash.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "7d3fbdb3050d49558146cba8e973e257"
+}

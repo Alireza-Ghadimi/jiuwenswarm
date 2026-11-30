@@ -1,0 +1,19 @@
+{
+  "question_id": "577d4d32",
+  "question": "What time do I stop checking work emails and messages?",
+  "hypothesis": "There is no universal time, but you should establish a consistent daily cutoff that allows you to disconnect and recharge before sleep.",
+  "conversation_id": "lme-nomem-6abf242a1f9e4ad792e7e0c7774ca630",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "38975a188ada49f8a27b302588728d6e",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 62,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.002,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

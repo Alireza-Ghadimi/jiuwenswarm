@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_1a1dc16d",
+  "hypothesis": "The question cannot be answered because it lacks the necessary context regarding the specific timeline of the meeting with Rachel and the pride parade.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d44198b587cd4d84b339e12e187bcd1b"
+}

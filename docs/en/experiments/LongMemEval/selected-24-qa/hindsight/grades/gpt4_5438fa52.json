@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_5438fa52",
+  "hypothesis": "The user attended the cultural festival on May 26, 2023, and had been taking Spanish classes for three months as of that same date, meaning the Spanish classes started in February 2023.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "9966708c4e524894aa90e7f718a57e4e"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "6613b389",
+  "question": "How many months before my anniversary did Rachel get engaged?",
+  "hypothesis": "The question cannot be answered because it lacks specific context or data regarding Rachel's engagement date and the anniversary date.",
+  "conversation_id": "lme-nomem-07ee5777359849e680938b27139f7472",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "a496e22e819f4db081b1347afdbf4b4c",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 60,
+    "completion_tokens": 23,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.914,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

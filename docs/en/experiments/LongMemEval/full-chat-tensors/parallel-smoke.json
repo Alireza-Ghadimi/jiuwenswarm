@@ -1,0 +1,395 @@
+{
+  "sample": [
+    [
+      "gpt4_483dd43c",
+      "session-036",
+      4253
+    ],
+    [
+      "8a137a7f",
+      "session-003",
+      7997
+    ],
+    [
+      "5d3d2817",
+      "session-011",
+      10622
+    ],
+    [
+      "6222b6eb",
+      "session-011",
+      13234
+    ],
+    [
+      "4c36ccef",
+      "session-031",
+      14675
+    ],
+    [
+      "gpt4_85da3956",
+      "session-030",
+      16137
+    ],
+    [
+      "5a4f22c0",
+      "session-012",
+      17114
+    ],
+    [
+      "eac54add",
+      "session-010",
+      18440
+    ],
+    [
+      "2133c1b5",
+      "session-027",
+      3327
+    ],
+    [
+      "f35224e0",
+      "session-052",
+      5125
+    ],
+    [
+      "a4996e51",
+      "session-006",
+      6994
+    ],
+    [
+      "4388e9dd",
+      "session-028",
+      8960
+    ],
+    [
+      "gpt4_7bc6cf22",
+      "session-003",
+      12394
+    ],
+    [
+      "982b5123_abs",
+      "session-033",
+      15370
+    ],
+    [
+      "1a1907b4",
+      "session-003",
+      20832
+    ],
+    [
+      "852ce960",
+      "session-009",
+      78361
+    ]
+  ],
+  "trials": [
+    {
+      "writers": 1,
+      "pipelined": false,
+      "verified": 16,
+      "peak_outstanding": 1,
+      "seconds": 54.69,
+      "chats_per_hour": 1053.2,
+      "min_available_gib": 41.34,
+      "max_relative_l2_vs_serial": 0.0,
+      "passed": true,
+      "per_chat_relative_l2": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "within_serial_repeat_tolerance": true,
+      "within_fixed_2_percent": true
+    },
+    {
+      "writers": 2,
+      "pipelined": false,
+      "verified": 16,
+      "peak_outstanding": 2,
+      "seconds": 51.69,
+      "chats_per_hour": 1114.4,
+      "min_available_gib": 41.274,
+      "max_relative_l2_vs_serial": 0.12684875472822685,
+      "passed": false,
+      "per_chat_relative_l2": [
+        0.0,
+        0.0,
+        0.019864578240234864,
+        0.03143318983192201,
+        0.01691930127243313,
+        0.0,
+        0.019353054678925802,
+        0.04506364029404497,
+        0.0,
+        0.0,
+        0.12684875472822685,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.017778085570484138
+      ],
+      "within_serial_repeat_tolerance": false,
+      "within_fixed_2_percent": false
+    },
+    {
+      "writers": 4,
+      "pipelined": false,
+      "verified": 16,
+      "peak_outstanding": 4,
+      "seconds": 46.91,
+      "chats_per_hour": 1227.8,
+      "min_available_gib": 41.169,
+      "max_relative_l2_vs_serial": 0.04506364029404497,
+      "passed": false,
+      "per_chat_relative_l2": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.019813989850290165,
+        0.0,
+        0.019353054678925802,
+        0.04506364029404497,
+        0.01775837442156548,
+        0.0,
+        0.0,
+        0.014896780751695678,
+        0.016824642812612766,
+        0.02329653169021019,
+        0.02064466921229697,
+        0.01583029045047407
+      ],
+      "within_serial_repeat_tolerance": false,
+      "within_fixed_2_percent": false
+    },
+    {
+      "writers": 8,
+      "pipelined": false,
+      "verified": 16,
+      "peak_outstanding": 8,
+      "seconds": 44.78,
+      "chats_per_hour": 1286.3,
+      "min_available_gib": 38.92,
+      "max_relative_l2_vs_serial": 0.04506364029404497,
+      "passed": false,
+      "per_chat_relative_l2": [
+        0.0,
+        0.028125203702621383,
+        0.030876684868349002,
+        0.02624205148794259,
+        0.03270991601008184,
+        0.03194491226111924,
+        0.031746183434240946,
+        0.04506364029404497,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.010461751783638389,
+        0.02454510028986084,
+        0.020548014551768072
+      ],
+      "within_serial_repeat_tolerance": false,
+      "within_fixed_2_percent": false
+    },
+    {
+      "writers": 16,
+      "pipelined": false,
+      "verified": 16,
+      "peak_outstanding": 16,
+      "seconds": 51.23,
+      "chats_per_hour": 1124.4,
+      "min_available_gib": 37.615,
+      "max_relative_l2_vs_serial": 0.09717985610145256,
+      "passed": false,
+      "per_chat_relative_l2": [
+        0.029525041891816255,
+        0.028125203702621383,
+        0.030749773463743954,
+        0.02624205148794259,
+        0.03766100764352565,
+        0.031164386702285277,
+        0.030646675563833985,
+        0.045935519684664625,
+        0.028950233469189304,
+        0.03483434236769206,
+        0.09717985610145256,
+        0.06069383571455779,
+        0.011796199260708181,
+        0.028238444813536247,
+        0.02359622574310324,
+        0.02026802992164924
+      ],
+      "within_serial_repeat_tolerance": false,
+      "within_fixed_2_percent": false
+    },
+    {
+      "writers": 2,
+      "pipelined": true,
+      "verified": 16,
+      "peak_outstanding": 2,
+      "seconds": 49.3,
+      "chats_per_hour": 1168.3,
+      "min_available_gib": 38.138,
+      "max_relative_l2_vs_serial": 0.04506364029404497,
+      "passed": true,
+      "per_chat_relative_l2": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.01691930127243313,
+        0.0,
+        0.019353054678925802,
+        0.04506364029404497,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.014071416142896632
+      ],
+      "within_serial_repeat_tolerance": true,
+      "within_fixed_2_percent": false
+    },
+    {
+      "writers": 4,
+      "pipelined": true,
+      "verified": 16,
+      "peak_outstanding": 4,
+      "seconds": 47.95,
+      "chats_per_hour": 1201.2,
+      "min_available_gib": 38.072,
+      "max_relative_l2_vs_serial": 0.04465617210428222,
+      "passed": false,
+      "per_chat_relative_l2": [
+        0.0,
+        0.0,
+        0.032013989752326825,
+        0.0,
+        0.01691930127243313,
+        0.0,
+        0.019353054678925802,
+        0.04465617210428222,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.021466536185076796,
+        0.02411037299612016,
+        0.0,
+        0.014071416142896632
+      ],
+      "within_serial_repeat_tolerance": false,
+      "within_fixed_2_percent": false
+    },
+    {
+      "writers": 8,
+      "pipelined": true,
+      "verified": 16,
+      "peak_outstanding": 8,
+      "seconds": 47.22,
+      "chats_per_hour": 1219.9,
+      "min_available_gib": 37.547,
+      "max_relative_l2_vs_serial": 0.04639445805943534,
+      "passed": false,
+      "per_chat_relative_l2": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.01691930127243313,
+        0.0,
+        0.019353054678925802,
+        0.04639445805943534,
+        0.0,
+        0.0,
+        0.0,
+        0.03337778251691012,
+        0.0,
+        0.0,
+        0.0,
+        0.014371541448541626
+      ],
+      "within_serial_repeat_tolerance": false,
+      "within_fixed_2_percent": false
+    },
+    {
+      "writers": 16,
+      "pipelined": true,
+      "verified": 16,
+      "peak_outstanding": 16,
+      "seconds": 48.87,
+      "chats_per_hour": 1178.6,
+      "min_available_gib": 37.239,
+      "max_relative_l2_vs_serial": 0.04506364029404497,
+      "passed": false,
+      "per_chat_relative_l2": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.01691930127243313,
+        0.008572346359320868,
+        0.030888517691032798,
+        0.04506364029404497,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.014084234276106743,
+        0.0,
+        0.014224869618903301
+      ],
+      "within_serial_repeat_tolerance": false,
+      "within_fixed_2_percent": false
+    }
+  ],
+  "selected_writers": 2,
+  "selected_pipelined": true,
+  "serial_repeat": {
+    "writers": 1,
+    "pipelined": false,
+    "verified": 16,
+    "peak_outstanding": 1,
+    "seconds": 55.25,
+    "chats_per_hour": 1042.5,
+    "min_available_gib": 37.937,
+    "per_chat_relative_l2": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.01691930127243313,
+      0.0,
+      0.019353054678925802,
+      0.04506364029404497,
+      0.0,
+      0.0,
+      0.0,
+      0.012698595972576072,
+      0.0,
+      0.008286783578939982,
+      0.0,
+      0.01607860476735804
+    ],
+    "max_relative_l2_vs_serial": 0.04506364029404497
+  }
+}

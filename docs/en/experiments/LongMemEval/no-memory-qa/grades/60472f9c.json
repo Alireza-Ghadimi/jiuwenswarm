@@ -1,0 +1,10 @@
+{
+  "question_id": "60472f9c",
+  "hypothesis": "I do not have access to your personal work history or current project status, so I cannot determine how many projects you are working on.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "63d576a0bfdc4aebbbdaeec67ecc42ef"
+}

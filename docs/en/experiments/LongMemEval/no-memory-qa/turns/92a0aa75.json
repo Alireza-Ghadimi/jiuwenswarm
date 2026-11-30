@@ -1,0 +1,19 @@
+{
+  "question_id": "92a0aa75",
+  "question": "How long have I been working in my current role?",
+  "hypothesis": "I do not have access to your personal employment history or current job details, so I cannot determine how long you have been in your current role.",
+  "conversation_id": "lme-nomem-7bbc18a6d2a04fa8a89daed3d9558550",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "595617473dd549b9b52fe12948f3c2db",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 67,
+    "completion_tokens": 30,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.147,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

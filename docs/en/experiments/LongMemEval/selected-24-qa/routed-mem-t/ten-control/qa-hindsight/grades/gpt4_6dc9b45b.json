@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "hypothesis": "You attended the Seattle International Film Festival in June 2021, which was approximately 12 months ago from the current date of May 2022.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "7e0ea981cbe042d8be1d88ac8e5aef90"
+}

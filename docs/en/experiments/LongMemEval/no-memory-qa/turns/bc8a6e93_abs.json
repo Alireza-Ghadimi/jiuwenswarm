@@ -1,0 +1,19 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "question": "What did I bake for my uncle's birthday party?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal memories or past events.",
+  "conversation_id": "lme-nomem-acb2af3678ce4e54b45676372409d2b5",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "44e7d5ba46fa4ee9bb63a59b027b56d7",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 57,
+    "completion_tokens": 20,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.768,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

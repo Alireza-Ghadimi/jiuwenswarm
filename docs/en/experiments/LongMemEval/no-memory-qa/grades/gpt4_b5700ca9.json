@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_b5700ca9",
+  "hypothesis": "I do not have access to your personal schedule or attendance records, so I cannot determine when you attended that service.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "4724c625390e4dc9b08d408b7e7171a9"
+}

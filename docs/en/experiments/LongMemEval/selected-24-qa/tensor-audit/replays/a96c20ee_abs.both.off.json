@@ -1,0 +1,18 @@
+{
+  "question_id": "a96c20ee_abs",
+  "tensor_case": "a96c20ee_abs",
+  "tensor_sha256": "bce47bf5e779e9720509952bba836242c1965c906ed0ace19bd74675f8810ff0",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "c228924efc2444b1a4e388230559da1f",
+  "request": "memt|c228924efc2444b1a4e388230559da1f|query|8447f0726ab44055921cb56be070bed0",
+  "prompt_sha256": "193003979e9bae38abdea9bed01c8f1f74bd3cf4fb68fcfdf9870110a1b93923",
+  "input_ids_sha256": "c5cc28376dca02c69a33df9fe681a62dc797f03063bdda817c35febc4e609d37",
+  "input_tokens": 4689,
+  "answer": "The provided memory does not contain information about a poster presentation for an undergraduate course research project; it only records a thesis research poster presentation at a conference in Summer 2023 and a conference attendance at Harvard University in May 2023.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

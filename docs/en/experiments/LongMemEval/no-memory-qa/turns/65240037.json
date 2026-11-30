@@ -1,0 +1,19 @@
+{
+  "question_id": "65240037",
+  "question": "I remember you told me to dilute tea tree oil with a carrier oil before applying it to my skin. Can you remind me what the recommended ratio is?",
+  "hypothesis": "The general recommendation is to use a 1–2% dilution, which equates to adding 1–2 drops of tea tree oil for every teaspoon (5 mL) of carrier oil.",
+  "conversation_id": "lme-nomem-81f19dc46576414ba537a5ceeefa5716",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "5a1fbf6ca08544bcb081d96682376386",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 58,
+    "total_tokens": 99,
+    "completion_tokens": 41,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.541,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

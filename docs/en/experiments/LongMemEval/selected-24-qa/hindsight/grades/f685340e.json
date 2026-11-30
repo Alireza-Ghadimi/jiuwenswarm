@@ -1,0 +1,10 @@
+{
+  "question_id": "f685340e",
+  "hypothesis": "You previously played tennis weekly, but you are now planning to play every other week on Sunday.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "4a0e7ecb0987454d9c191df19dec5956"
+}

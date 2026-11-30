@@ -1,0 +1,10 @@
+{
+  "question_id": "16c90bf4",
+  "hypothesis": "I do not have access to our previous conversation history, so I cannot recall the specific beer recommendation I may have made, though typically a crisp lager or a light ale is used in Seco de Cordero to balance the richness of the meat.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a42c0604f13748e3b9e3339c5eb11bfa"
+}

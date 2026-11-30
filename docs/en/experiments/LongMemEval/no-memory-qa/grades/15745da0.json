@@ -1,0 +1,10 @@
+{
+  "question_id": "15745da0",
+  "hypothesis": "I do not have access to your personal history or activities, so I cannot determine how long you have been collecting vintage cameras.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d3ba74dbe44f4aaa93c8862c2ebdcd40"
+}

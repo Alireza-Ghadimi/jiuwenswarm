@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_5438fa52",
+  "hypothesis": "The start of your Spanish classes happened first, as you mentioned attending the cultural festival \"last weekend\" and taking the classes \"for the past three months.\"",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "c7e70a8b58ad4a93bfb5c8bcb880e00b"
+}

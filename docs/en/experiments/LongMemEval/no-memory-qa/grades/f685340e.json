@@ -1,0 +1,10 @@
+{
+  "question_id": "f685340e",
+  "hypothesis": "The provided text does not contain information about your past or current tennis playing frequency.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "6476e734267f4b188ced9d023a05c7bb"
+}

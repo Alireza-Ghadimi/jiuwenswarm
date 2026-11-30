@@ -1,0 +1,10 @@
+{
+  "question_id": "a4996e51",
+  "hypothesis": "During peak campaign seasons, it is common for staff and volunteers to work 50 to 70+ hours per week.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "c38988c32a2948c1a5e02989686721d7"
+}

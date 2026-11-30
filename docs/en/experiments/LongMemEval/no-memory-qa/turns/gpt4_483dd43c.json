@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_483dd43c",
+  "question": "Which show did I start watching first, 'The Crown' or 'Game of Thrones'?",
+  "hypothesis": "I do not have access to your personal viewing history, so I cannot determine which show you started watching first.",
+  "conversation_id": "lme-nomem-5342105e23e642a09e6611b5141e5cd8",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "707c8d656c704c24a0a824819d2b6603",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 44,
+    "total_tokens": 67,
+    "completion_tokens": 23,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.905,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

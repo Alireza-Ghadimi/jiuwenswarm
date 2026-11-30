@@ -1,0 +1,10 @@
+{
+  "question_id": "66f24dbb",
+  "hypothesis": "I do not have access to your personal history or past conversations, so I cannot know what you bought for your sister's birthday gift.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "39d531b3bd6b4ba58f9cc35651d11054"
+}

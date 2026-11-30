@@ -1,0 +1,10 @@
+{
+  "question_id": "1f2b8d4f",
+  "hypothesis": "I cannot determine the price difference because you have not provided the specific costs of your luxury boots or the budget store's similar pair.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0bcdef52f0d64dc087b5717c14ae60e0"
+}

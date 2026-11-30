@@ -1,0 +1,19 @@
+{
+  "question_id": "0862e8bf",
+  "question": "What is the name of my cat?",
+  "hypothesis": "I do not have access to your personal information, so I do not know the name of your cat.",
+  "conversation_id": "lme-nomem-b462557a76264160a0b883e366f5ef55",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "a36bd8a924654db4855cd8d86c2859d5",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 34,
+    "total_tokens": 56,
+    "completion_tokens": 22,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.887,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

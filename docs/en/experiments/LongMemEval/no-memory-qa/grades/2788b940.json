@@ -1,0 +1,10 @@
+{
+  "question_id": "2788b940",
+  "hypothesis": "I do not have access to your personal schedule or habits, so I cannot determine how many fitness classes you attend in a typical week.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a10afd95e5824c348d2f98d364d29df8"
+}

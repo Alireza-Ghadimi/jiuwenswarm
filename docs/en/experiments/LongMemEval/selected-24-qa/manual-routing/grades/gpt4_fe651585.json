@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_fe651585",
+  "hypothesis": "Rachel became a parent first, as she gave birth to twins in January, while Alex is expecting a baby in February.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "aaf8baac0f51475788db53ede6da2bc8"
+}

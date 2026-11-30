@@ -1,0 +1,13 @@
+{
+  "native_session": "79540db1c4dd414d8e19f31907c83332",
+  "request_id": "memt|79540db1c4dd414d8e19f31907c83332|query|b8f075278e2640b5ac28f2c7a134dd85",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "7bb67d2e882fd9feb367c4b41b4dee95a53093426b901cedc17be00bcc16ed8f",
+  "memory_updated": false,
+  "input_tokens": 37,
+  "output_tokens": 11,
+  "answer": "You have tried three Italian restaurants in your city.",
+  "finish_reason": "eos",
+  "prompt_sha256": "6e668798fe26a1ef6f7317475b3a7904beaec84430ae463550bdab8224357939"
+}

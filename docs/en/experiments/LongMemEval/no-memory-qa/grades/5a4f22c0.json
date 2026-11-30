@@ -1,0 +1,10 @@
+{
+  "question_id": "5a4f22c0",
+  "hypothesis": "I do not have access to your personal information or professional history, so I cannot identify who Rachel is or where she currently works.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "6a2da9ece2eb4a4aa667720ca80732f3"
+}

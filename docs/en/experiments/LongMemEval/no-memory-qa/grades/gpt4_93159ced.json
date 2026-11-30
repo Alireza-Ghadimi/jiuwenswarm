@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_93159ced",
+  "hypothesis": "I do not have access to your personal employment history, so I cannot determine how long you worked before starting your job at NovaTech.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "fb0ed55c2c4444d597528245b935f94b"
+}

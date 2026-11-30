@@ -1,0 +1,10 @@
+{
+  "question_id": "affe2881",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal history or observations.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "80d315c567c5438680ce3b6f9a88a4ad"
+}

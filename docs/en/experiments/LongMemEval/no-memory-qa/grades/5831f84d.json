@@ -1,0 +1,10 @@
+{
+  "question_id": "5831f84d",
+  "hypothesis": "I do not have access to your personal viewing history or activity data, so I cannot determine how many Crash Course videos you have watched.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "f7186584dcda425ca7a7e519bba7a99d"
+}

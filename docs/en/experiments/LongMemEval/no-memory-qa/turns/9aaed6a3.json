@@ -1,0 +1,19 @@
+{
+  "question_id": "9aaed6a3",
+  "question": "How much cashback did I earn at SaveMart last Thursday?",
+  "hypothesis": "I do not have access to your personal transaction history or account details, so I cannot determine how much cashback you earned.",
+  "conversation_id": "lme-nomem-5558872ef4704147a8f562d2760fbc95",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "258ca5d94c7e4a908b140a4179941648",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 65,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.013,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

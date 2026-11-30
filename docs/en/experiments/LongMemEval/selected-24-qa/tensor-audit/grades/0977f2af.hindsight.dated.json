@@ -1,0 +1,8 @@
+{
+  "question_id": "0977f2af",
+  "answer": "Based on the provided memory, there is no mention of a kitchen gadget invested in before the Air Fryer; the only other kitchen appliance mentioned is an Instant Pot, which the user acquired on May 20, 2023, the same day as the Air Fryer.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "590e2b70d284409cb8b43bb19a0df6f5"
+}

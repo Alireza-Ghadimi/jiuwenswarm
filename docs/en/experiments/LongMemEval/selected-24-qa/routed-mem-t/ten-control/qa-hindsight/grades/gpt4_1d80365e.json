@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_1d80365e",
+  "hypothesis": "You spent 2 days on your solo camping trip to Yosemite National Park, as you started on May 15, 2023, and returned on May 17, 2023.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "c09a55d62a7c44eb98defd47606ae24b"
+}

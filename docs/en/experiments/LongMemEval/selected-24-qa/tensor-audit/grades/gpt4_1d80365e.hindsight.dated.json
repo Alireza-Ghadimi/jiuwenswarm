@@ -1,0 +1,8 @@
+{
+  "question_id": "gpt4_1d80365e",
+  "answer": "The provided memory does not specify the exact duration of the solo camping trip to Yosemite National Park, only that it started on May 15, 2023, and the user had recently returned by May 17, 2023.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "0fd0682d0dd84cd5ae15a9573a602af3"
+}

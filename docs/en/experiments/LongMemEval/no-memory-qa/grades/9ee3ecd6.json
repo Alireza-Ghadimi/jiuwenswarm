@@ -1,0 +1,10 @@
+{
+  "question_id": "9ee3ecd6",
+  "hypothesis": "You need 150 Beauty Insider points to redeem a free skincare product at Sephora.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "4f6f9a3ca628406dac73acb3b30a05d0"
+}

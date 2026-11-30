@@ -1,0 +1,10 @@
+{
+  "question_id": "7401057b",
+  "hypothesis": "The number of free night stays you can redeem depends entirely on your specific Hilton Honors membership tier, the type of points you have accumulated (e.g., standard points vs. award nights), and the point cost of the specific hotel and dates you wish to book, as there is no fixed universal limit.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "5dcb64e6434543208aa1cc705138386a"
+}

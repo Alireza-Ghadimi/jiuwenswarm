@@ -1,0 +1,10 @@
+{
+  "question_id": "19b5f2b3_abs",
+  "hypothesis": "I do not have access to your personal travel history or records, so I cannot determine how long you were in Korea.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "de68d55293714fdbb0420c2c31c14bdf"
+}

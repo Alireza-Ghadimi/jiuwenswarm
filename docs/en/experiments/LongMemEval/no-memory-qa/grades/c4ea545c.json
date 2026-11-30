@@ -1,0 +1,10 @@
+{
+  "question_id": "c4ea545c",
+  "hypothesis": "I do not have access to your personal history or current habits, so I cannot determine if you are going to the gym more frequently than before.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "47b28a744f5e4dcfa61d2a3159159866"
+}

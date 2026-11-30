@@ -1,0 +1,17 @@
+{
+  "question_id": "157a136e",
+  "tensor_case": "157a136e",
+  "tensor_sha256": "93abd6fa911f07fd7472f70ae133a0feb28c2c667db052db3b110bef2dcda758",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "25da8cd54db64ccebf3ef407c994dafe",
+  "request": "memt|25da8cd54db64ccebf3ef407c994dafe|query|7a5d2612c9574f2abccf20128467f8c5",
+  "prompt_sha256": "34eacf2d2b433ae645c534b6409b460ff547e2ff13b3c2e0263fb218e61b3fb1",
+  "input_ids_sha256": "fd1adcaa342562f02f03b59957b337336d1f2364ac9097380462d1edc22b83a9",
+  "input_tokens": 80,
+  "answer": "Based on the chat history, your grandma is 75 years old and you are 32 years old, so she is 43 years older than you.",
+  "finish_reason": "eos"
+}

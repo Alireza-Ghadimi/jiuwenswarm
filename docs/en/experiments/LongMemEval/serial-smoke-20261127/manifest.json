@@ -1,0 +1,55 @@
+{
+  "cases": [
+    {
+      "id": "e831120c-session-035",
+      "handle": "serial-1127-e831120c-session-035",
+      "sessions": [
+        {
+          "document": "session-035",
+          "source_session_id": "ultrachat_254668",
+          "timestamp": "2023-05-28T13:12:00+00:00",
+          "turns": 10,
+          "offset": 0,
+          "length": 6397,
+          "sha256": "dd9f85e379be621722f73409df938d3d76e8b1b2fc693f8d9068a3cb316795d8"
+        }
+      ],
+      "history_sha256": "dd9f85e379be621722f73409df938d3d76e8b1b2fc693f8d9068a3cb316795d8",
+      "messages": 10
+    },
+    {
+      "id": "5c40ec5b-session-031",
+      "handle": "serial-1127-5c40ec5b-session-031",
+      "sessions": [
+        {
+          "document": "session-031",
+          "source_session_id": "sharegpt_gGV9ADI_13",
+          "timestamp": "2023-09-02T23:43:00+00:00",
+          "turns": 7,
+          "offset": 0,
+          "length": 10854,
+          "sha256": "1b54c14112c6e62c6576364bce9e3ba43b92517f5be6db411d3e9ad1ced5f496"
+        }
+      ],
+      "history_sha256": "1b54c14112c6e62c6576364bce9e3ba43b92517f5be6db411d3e9ad1ced5f496",
+      "messages": 7
+    },
+    {
+      "id": "80ec1f4f_abs-session-030",
+      "handle": "serial-1127-80ec1f4f_abs-session-030",
+      "sessions": [
+        {
+          "document": "session-030",
+          "source_session_id": "cd6be104_3",
+          "timestamp": "2023-03-03T16:41:00+00:00",
+          "turns": 12,
+          "offset": 0,
+          "length": 14851,
+          "sha256": "762f044a9fa73670f39cb3e3f06414a847c9d2caf561fe3b9f0c6004b8ccf126"
+        }
+      ],
+      "history_sha256": "762f044a9fa73670f39cb3e3f06414a847c9d2caf561fe3b9f0c6004b8ccf126",
+      "messages": 12
+    }
+  ]
+}

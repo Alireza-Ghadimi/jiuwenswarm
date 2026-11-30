@@ -1,0 +1,8 @@
+{
+  "question_id": "0977f2af",
+  "answer": "You invested in a **blender** before getting the Air Fryer.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "ebebce0889904ed5b1c6199e89f2bd3e"
+}

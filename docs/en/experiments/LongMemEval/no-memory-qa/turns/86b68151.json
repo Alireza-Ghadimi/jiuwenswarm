@@ -1,0 +1,19 @@
+{
+  "question_id": "86b68151",
+  "question": "Where did I buy my new bookshelf from?",
+  "hypothesis": "I do not have access to your personal purchase history or private information, so I cannot know where you bought your bookshelf.",
+  "conversation_id": "lme-nomem-0da14c8d946d43dba504eb7a9789ae8a",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "4a0295f5f73f480d96b6af5e410edf94",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 62,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.025,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

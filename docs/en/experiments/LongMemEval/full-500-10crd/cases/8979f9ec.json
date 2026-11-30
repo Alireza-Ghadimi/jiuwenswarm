@@ -1,0 +1,250 @@
+{
+  "case": "8979f9ec",
+  "question": "What is the total number of lunch meals I got from the chicken fajitas and lentil soup?",
+  "category": "multi-session",
+  "abstention": false,
+  "candidates": 43,
+  "coefficients": [
+    0.020137639681656796,
+    0.09285753225970736,
+    0.12216183847026739,
+    0.06981518310052764,
+    0.07866142648426051,
+    0.043230437543495294,
+    0.10511881269925495,
+    0.15571900247170742,
+    0.09335936858251798,
+    0.2855086022540049
+  ],
+  "annotated": [
+    {
+      "chat": "session-030",
+      "source_session_id": "answer_35e36341_2",
+      "score": 23849.542747816122,
+      "rank": 1
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "answer_35e36341_1",
+      "score": 23158.85522953517,
+      "rank": 3
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-030",
+      "source_session_id": "answer_35e36341_2",
+      "score": 23849.542747816122
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "1064ed80_2",
+      "score": 23427.170943333116
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "answer_35e36341_1",
+      "score": 23158.85522953517
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "ultrachat_562471",
+      "score": 21090.651135054584
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "sharegpt_dY8VI8d_0",
+      "score": 20723.272601202945
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "8540055e_1",
+      "score": 20528.343892492154
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "bcc9382a_2",
+      "score": 20389.93147603212
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "340a1c3d",
+      "score": 20281.610699018445
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "f8de4e92_3",
+      "score": 20234.43697184423
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "b71ce5ca",
+      "score": 20157.662744591173
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "91c71874_1",
+      "score": 20147.37365942935
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "5f941a57_2",
+      "score": 19916.67658296812
+    },
+    {
+      "chat": "session-042",
+      "source_session_id": "e2cd250e_2",
+      "score": 19772.386132625244
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "c4293e27_2",
+      "score": 19749.93820144601
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "4277273b_2",
+      "score": 19595.59827370509
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "a6b4c4c2_1",
+      "score": 19553.721262416806
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "b4bee8d5_1",
+      "score": 19539.11273418382
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "1980bbfa_2",
+      "score": 19513.65177794466
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "5c690047_2",
+      "score": 19443.35200919857
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "01f61248_2",
+      "score": 19402.74132521407
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "4c967baa_1",
+      "score": 19333.32685879778
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "e255d6fc_2",
+      "score": 19304.802962551672
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "7f021fbd_2",
+      "score": 19226.4543026652
+    },
+    {
+      "chat": "session-031",
+      "source_session_id": "ultrachat_39307",
+      "score": 18887.48752422566
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "052d7def",
+      "score": 18782.693247960786
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "fdbeb179",
+      "score": 18720.771627038972
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "f18ebe36_7",
+      "score": 18650.571639284124
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "ultrachat_449158",
+      "score": 18550.496367506872
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "5ace87df_1",
+      "score": 18424.528476063115
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "ultrachat_129001",
+      "score": 18317.11669651471
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "ultrachat_413778",
+      "score": 18265.67325890171
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "ultrachat_241063",
+      "score": 18204.373836432856
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "sharegpt_Bwk7dXW_0",
+      "score": 18123.88184905534
+    },
+    {
+      "chat": "session-043",
+      "source_session_id": "cea93059_2",
+      "score": 17837.07949637567
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "ultrachat_546990",
+      "score": 17740.608064539952
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "ultrachat_520661",
+      "score": 17605.694015567035
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "sharegpt_uO1NWA9_57",
+      "score": 17528.506093698972
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "ultrachat_158436",
+      "score": 17206.078257555648
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "sharegpt_sahTL9C_0",
+      "score": 16986.927077622047
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "ultrachat_382211",
+      "score": 16531.498952372258
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "ultrachat_466891",
+      "score": 16389.79770751911
+    },
+    {
+      "chat": "session-024",
+      "source_session_id": "sharegpt_CBzLHTc_0",
+      "score": 15657.528018240308
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "sharegpt_DzhLw0B_0",
+      "score": 13285.419887805941
+    }
+  ]
+}

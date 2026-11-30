@@ -1,0 +1,19 @@
+[Unit]
+Description=Build and independently restore all LongMemEval per-chat tensors at the smoke-tested concurrency
+After=lme-chat-model.service
+Wants=lme-chat-model.service
+ConditionPathExists=!%h/Documents/LongMemEval/full-chat-tensors/complete.json
+ConditionPathExists=%h/Documents/LongMemEval/full-chat-tensors/parallel-smoke.json
+StartLimitIntervalSec=0
+
+[Service]
+Type=exec
+WorkingDirectory=%h/Documents/LongMemEval/full-chat-tensors
+Environment=OPENBLAS_NUM_THREADS=1
+Environment=TOKENIZERS_PARALLELISM=false
+ExecStart=%h/.cache/mem-jiuwen/memt-venv/bin/python -u parallel_chats.py run
+Restart=on-failure
+RestartSec=60
+
+[Install]
+WantedBy=default.target

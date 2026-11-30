@@ -1,0 +1,10 @@
+{
+  "question_id": "60bf93ed",
+  "hypothesis": "I do not have access to your personal purchase history or shipping information, so I cannot determine how many days it took for your laptop backpack to arrive.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "6cec179e13b14e20a9e700b8441d4647"
+}

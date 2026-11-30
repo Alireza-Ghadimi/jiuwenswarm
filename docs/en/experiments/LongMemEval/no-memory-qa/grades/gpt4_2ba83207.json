@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_2ba83207",
+  "hypothesis": "I do not have access to your personal financial records or transaction history, so I cannot determine which grocery store you spent the most money at.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "879da392a8464860857c377b3645cfb9"
+}

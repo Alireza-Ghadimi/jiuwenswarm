@@ -1,0 +1,13 @@
+{
+  "native_session": "083095397d0647279fd01a756205d833",
+  "request_id": "memt|083095397d0647279fd01a756205d833|query|dc281ae8992a449cabb2c6712d003b21",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "615b24feb7c346b9a55a60efd25f1952f45b16997521280fff635ce96018cf46",
+  "memory_updated": false,
+  "input_tokens": 41,
+  "output_tokens": 19,
+  "answer": "The provided conversation does not mention any kitchen gadget you invested in before the Air Fryer.",
+  "finish_reason": "eos",
+  "prompt_sha256": "57b36c2c2911bd29b6cd6c2ebf95b87e1b0908bb4754485dffc08a1dc3786390"
+}

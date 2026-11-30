@@ -1,0 +1,10 @@
+{
+  "question_id": "830ce83f",
+  "hypothesis": "The question cannot be answered as it lacks specific context regarding which Rachel and which recent relocation are being referred to.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "76b0e2d8a70a410a89981b88d3011529"
+}

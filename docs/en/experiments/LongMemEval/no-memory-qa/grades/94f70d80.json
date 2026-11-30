@@ -1,0 +1,10 @@
+{
+  "question_id": "94f70d80",
+  "hypothesis": "I do not have access to your personal history or activities, so I cannot know how long it took you to assemble the bookshelf.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "8f0674814d3143358218518c1cc2e159"
+}

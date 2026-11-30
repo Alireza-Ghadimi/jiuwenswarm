@@ -1,0 +1,19 @@
+{
+  "question_id": "60159905",
+  "question": "How many dinner parties have I attended in the past month?",
+  "hypothesis": "I do not have access to your personal schedule or attendance records, so I cannot determine how many dinner parties you have attended.",
+  "conversation_id": "lme-nomem-a2a3fd2165ab4c76912a457883a9448b",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "a6da9e2863734181a5a24afff7bda0cf",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 38,
+    "total_tokens": 64,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.0,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

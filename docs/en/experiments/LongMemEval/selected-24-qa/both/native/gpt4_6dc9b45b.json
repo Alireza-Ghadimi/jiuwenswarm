@@ -1,0 +1,13 @@
+{
+  "native_session": "3046fa464f2546088e2bb0eceb3e8de5",
+  "request_id": "memt|3046fa464f2546088e2bb0eceb3e8de5|query|5a74e08bd09648768c06fd55d17de0cd",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "123895a858a578887e69d8e0353f043ecb9550df0b3d9c1ca3fe50f57acac798",
+  "memory_updated": false,
+  "input_tokens": 4789,
+  "output_tokens": 42,
+  "answer": "You attended the Seattle International Film Festival (SIFF) on June 1, 2021. Depending on the current date, this was approximately 10 to 11 months ago.",
+  "finish_reason": "eos",
+  "prompt_sha256": "f5f6e3e6673dd05e14bd6b58d52984078f75849da762240f068c80d3ca9555de"
+}

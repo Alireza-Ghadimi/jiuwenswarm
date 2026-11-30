@@ -1,0 +1,259 @@
+{
+  "case": "6222b6eb",
+  "question": "I was going through our previous conversation about atmospheric correction methods, and I wanted to confirm - you mentioned that 6S, MAJA, and Sen2Cor are all algorithms for atmospheric correction of remote sensing images. Can you remind me which one is implemented in the SIAC_GEE tool?",
+  "category": "single-session-assistant",
+  "abstention": false,
+  "candidates": 46,
+  "coefficients": [
+    0.07581245497276991,
+    0.16732595058542443,
+    0.12429924753885833,
+    0.23160039130846127,
+    0.10667178034506497,
+    0.03495017595398258,
+    0.0847630895902082,
+    0.10163547136411093,
+    0.31263805624619534,
+    -0.16531734995672462
+  ],
+  "annotated": [
+    {
+      "chat": "session-031",
+      "source_session_id": "answer_sharegpt_H9PiM5G_0",
+      "score": 93846.25037596539,
+      "rank": 1
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-031",
+      "source_session_id": "answer_sharegpt_H9PiM5G_0",
+      "score": 93846.25037596539
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "40a90d51",
+      "score": 87864.02689144126
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "29d939de",
+      "score": 87297.64080261749
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "ab603dd5_abs_2",
+      "score": 87294.64250634736
+    },
+    {
+      "chat": "session-044",
+      "source_session_id": "25ffc571",
+      "score": 87279.81602461135
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "5209e813_2",
+      "score": 86732.41265954246
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "2a500dce_1",
+      "score": 86612.3285950022
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "7b2523d3",
+      "score": 86217.59072288778
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "38de4c2a_2",
+      "score": 86050.8540111247
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "5a0d28f8_3",
+      "score": 85955.49429892184
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "544c1e7b",
+      "score": 85850.8879681027
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "04a0b385",
+      "score": 85742.34276260479
+    },
+    {
+      "chat": "session-024",
+      "source_session_id": "2fd5e208",
+      "score": 85702.34174867348
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "201d188a_5",
+      "score": 85568.80619550022
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "sharegpt_cyc2xbb_0",
+      "score": 85046.3402317675
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "53c4fdd7_1",
+      "score": 84875.14099489134
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "723bf11f",
+      "score": 84814.00671790268
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "2bbbe083",
+      "score": 84792.63728521306
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "aea71da3_2",
+      "score": 84511.04770540936
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "7d21caeb_3",
+      "score": 84155.08256738687
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "caf7480d_1",
+      "score": 83917.71837218569
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "4152811a_1",
+      "score": 83414.87665342337
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "afac4495_1",
+      "score": 83234.24162455306
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "cb442986",
+      "score": 82898.50883392897
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "sharegpt_MvUpG5V_5",
+      "score": 82506.40444799025
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "d1b9993e_3",
+      "score": 82346.88616533048
+    },
+    {
+      "chat": "session-042",
+      "source_session_id": "sharegpt_xTU3sp7_29",
+      "score": 81758.59845057396
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "0254514e_2",
+      "score": 81676.67662554065
+    },
+    {
+      "chat": "session-043",
+      "source_session_id": "sharegpt_TymNw01_0",
+      "score": 81002.1647879668
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "b35fadaa",
+      "score": 80886.14196685025
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "ultrachat_346560",
+      "score": 80488.96340554167
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "sharegpt_Qf0c1sj_9",
+      "score": 80168.37935619678
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "ultrachat_375515",
+      "score": 79242.21905867581
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "ultrachat_418305",
+      "score": 77698.04457182922
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "facb94a8_3",
+      "score": 77433.38053188012
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "sharegpt_zS41R74_0",
+      "score": 77093.76072399097
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "ultrachat_45984",
+      "score": 76164.75864108097
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "ultrachat_281279",
+      "score": 75561.57093491325
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "sharegpt_s5jBrH0_0",
+      "score": 74375.10631965651
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "fd1830c6",
+      "score": 73978.0917847604
+    },
+    {
+      "chat": "session-045",
+      "source_session_id": "ultrachat_520946",
+      "score": 73972.8995853664
+    },
+    {
+      "chat": "session-046",
+      "source_session_id": "sharegpt_9BZPiIA_0",
+      "score": 72095.36191942568
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "ultrachat_285364",
+      "score": 68353.95987585149
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "ultrachat_69185",
+      "score": 68232.67432756463
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "ultrachat_209614",
+      "score": 65661.69807384409
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "sharegpt_38uLowu_0",
+      "score": 62645.12394352425
+    }
+  ]
+}

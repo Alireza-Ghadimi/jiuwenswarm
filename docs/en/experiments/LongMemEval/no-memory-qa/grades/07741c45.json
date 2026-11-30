@@ -1,0 +1,10 @@
+{
+  "question_id": "07741c45",
+  "hypothesis": "I do not have access to your personal belongings or physical location, so I cannot know where you keep your old sneakers.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d9d9b0e648ac4263bcfe13c6129071c6"
+}

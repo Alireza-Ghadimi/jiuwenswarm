@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_98f46fc6",
+  "question": "Which event did I participate in first, the charity gala or the charity bake sale?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal history or schedule.",
+  "conversation_id": "lme-nomem-8e4f327d733346acb2bfcfea465f22a8",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "e67c8c790b5f4a918c8755bcb64c69c1",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 43,
+    "total_tokens": 62,
+    "completion_tokens": 19,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.762,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

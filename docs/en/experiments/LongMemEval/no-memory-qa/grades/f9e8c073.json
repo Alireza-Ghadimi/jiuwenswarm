@@ -1,0 +1,10 @@
+{
+  "question_id": "f9e8c073",
+  "hypothesis": "I do not have access to your personal attendance records, so I cannot determine how many sessions you attended.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "1b7bac27750b4596b3f8dd8bb0169281"
+}

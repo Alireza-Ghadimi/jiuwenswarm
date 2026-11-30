@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_5438fa52",
+  "hypothesis": "The attendance at the cultural festival happened first, as it occurred on May 26, 2023, while the Spanish classes had been ongoing for three months as of May 2023, meaning they started around February 2023.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "e4bf8e726cbe4fce908b60bc63fff3c9"
+}

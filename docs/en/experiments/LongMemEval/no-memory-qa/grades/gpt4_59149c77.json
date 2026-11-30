@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_59149c77",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal schedule or the specific dates of your visits to the Museum of Modern Art and the Metropolitan Museum of Art.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0f6f72acb9f2415283ca5ff96ca3701a"
+}

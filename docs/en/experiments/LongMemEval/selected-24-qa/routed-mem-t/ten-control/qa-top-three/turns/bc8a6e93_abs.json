@@ -1,0 +1,17 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "question": "What did I bake for my uncle's birthday party?",
+  "hypothesis": "The provided conversation does not contain any information about baking for your uncle's birthday party.",
+  "conversation_id": "lme-nomem-c8c4d904b4464a86ae624b2a983b6c4b",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|44e40f78f06249baade66d7aec6f1bee|query|24c669643961422fa86a2a8f17b5a6fe",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "completion_tokens": 18,
+    "total_tokens": 55
+  },
+  "seconds": 1.96,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

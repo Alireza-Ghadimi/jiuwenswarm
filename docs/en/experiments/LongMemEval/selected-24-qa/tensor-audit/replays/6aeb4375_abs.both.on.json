@@ -1,0 +1,18 @@
+{
+  "question_id": "6aeb4375_abs",
+  "tensor_case": "6aeb4375_abs",
+  "tensor_sha256": "4ae107f03d43e365a635d21431461de96fe2fc714b228847f0fb07866dc7a5a3",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "69b8546cceb84d1ca50ebae15a7304a8",
+  "request": "memt|69b8546cceb84d1ca50ebae15a7304a8|query|4d6c80c186cd49fcbe9e04263817c07c",
+  "prompt_sha256": "3d5312dce8f23847e554d28298849259ad2ce644e1366eec04e3cb9d530dc638",
+  "input_ids_sha256": "c76a27887e9c8dfb1ac7811dc25f824e866fb3015082e0a39b863108e87fb5f3",
+  "input_tokens": 4626,
+  "answer": "You have tried one Italian restaurant in your city, which is the one you have been meaning to try that is known for its chicken tikka masala.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

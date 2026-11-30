@@ -1,0 +1,19 @@
+{
+  "question_id": "982b5123",
+  "question": "How many months ago did I book the Airbnb in San Francisco?",
+  "hypothesis": "I do not have access to your personal booking history or private data, so I cannot determine when you booked your Airbnb.",
+  "conversation_id": "lme-nomem-650b30aed22747f1a6201ed681bcf851",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "76b6ad0fe9a04b76a3c53b0e1b2e069d",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 64,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.965,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

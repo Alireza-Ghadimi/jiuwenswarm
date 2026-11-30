@@ -1,0 +1,13 @@
+{
+  "native_session": "530682f4f0d74b5f9d1483f9b15d154e",
+  "request_id": "memt|530682f4f0d74b5f9d1483f9b15d154e|query|540c526d262d4fc2a1e6b067f135af9d",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "19f2b0d7c3f6306c0250de59b09fce30bd404a5ec74b1f490882a68c8bcd00cb",
+  "memory_updated": false,
+  "input_tokens": 36,
+  "output_tokens": 10,
+  "answer": "You have 2 rare items in total.",
+  "finish_reason": "eos",
+  "prompt_sha256": "81fc73859c153c81304f16becfff62090bd9b932b3aafe3da67455298091857a"
+}

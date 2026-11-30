@@ -1,0 +1,8 @@
+{
+  "question_id": "157a136e",
+  "answer": "Based on the chat history, your grandma is 75 years old and you are 32 years old, so she is 43 years older than you.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "a6a57bc899994f1f996c4cad8f25edc9"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "6aeb4375_abs",
+  "hypothesis": "The provided memory does not contain information about how many Italian restaurants you have tried.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "ca07bf88527b4963811c063d3dc452e3"
+}

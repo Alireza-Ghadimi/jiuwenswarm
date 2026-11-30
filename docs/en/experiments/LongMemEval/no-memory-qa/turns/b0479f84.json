@@ -1,0 +1,19 @@
+{
+  "question_id": "b0479f84",
+  "question": "I've got some free time tonight, any documentary recommendations?",
+  "hypothesis": "If you enjoy nature, \"Our Planet\" is visually stunning; for true crime, \"Making a Murderer\" is a gripping classic; and for something thought-provoking, \"My Octopus Teacher\" offers a unique perspective on human-animal connection.",
+  "conversation_id": "lme-nomem-6791bd1723124045a66321ed7c7491e8",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "028ec6c70355470cba922e009e0ad416",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 38,
+    "total_tokens": 91,
+    "completion_tokens": 53,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.918,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

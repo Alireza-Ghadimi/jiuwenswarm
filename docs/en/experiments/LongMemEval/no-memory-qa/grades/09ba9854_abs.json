@@ -1,0 +1,10 @@
+{
+  "question_id": "09ba9854_abs",
+  "hypothesis": "I cannot provide a specific savings amount because you have not specified which airport, hotel, or city you are traveling from and to.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "5c568f94472647eea09a9522d2527b41"
+}

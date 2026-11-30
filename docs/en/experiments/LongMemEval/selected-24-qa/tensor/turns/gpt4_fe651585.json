@@ -1,0 +1,17 @@
+{
+  "question_id": "gpt4_fe651585",
+  "question": "Who became a parent first, Rachel or Alex?",
+  "hypothesis": "Rachel became a parent first, as she gave birth to Jackson in February 2012, while Alex and his wife gave birth to Julia in January 2013.",
+  "conversation_id": "lme-nomem-98fa1cbc749e4f68beabdb01f9939422",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|ffc029fe171446d9b4c272abb5752e2f|query|2ca55aa398fc4b1b88907260cc8d5daf",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "completion_tokens": 38,
+    "total_tokens": 74
+  },
+  "seconds": 2.42,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

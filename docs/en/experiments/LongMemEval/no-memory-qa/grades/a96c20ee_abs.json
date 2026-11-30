@@ -1,0 +1,10 @@
+{
+  "question_id": "a96c20ee_abs",
+  "hypothesis": "I do not have access to your personal history or academic records, so I cannot know where you presented your undergraduate research project.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "7237586c8b45440ba147bf680224fb86"
+}

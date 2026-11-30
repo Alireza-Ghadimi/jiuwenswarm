@@ -1,0 +1,10 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "hypothesis": "You baked a lemon blueberry cake for your niece's birthday party, not your uncle's.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "bf0d7ebf627a4287996e7c490d2969b3"
+}

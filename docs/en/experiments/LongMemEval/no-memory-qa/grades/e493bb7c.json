@@ -1,0 +1,10 @@
+{
+  "question_id": "e493bb7c",
+  "hypothesis": "There is no widely recognized painting titled \"Ethereal Dreams\" by an artist named Emma Taylor in major public art databases or museum collections, so it does not have a known public location.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0efdbee5793f4e0d958b78c1ba03a166"
+}

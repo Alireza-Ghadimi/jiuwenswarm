@@ -1,0 +1,13 @@
+{
+  "native_session": "cb98b77a349d43088f20ed2c5f42575e",
+  "request_id": "memt|cb98b77a349d43088f20ed2c5f42575e|query|8e2adf7774194184a637f0811a9b9eea",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "53e3456da65b471bc37e4b59b36fdabe3bd74deaac2f53cd3e14e2b61e2dda8e",
+  "memory_updated": false,
+  "input_tokens": 39,
+  "output_tokens": 22,
+  "answer": "You mentioned earlier that you need to find a spare screwdriver, so you do not currently have one.",
+  "finish_reason": "eos",
+  "prompt_sha256": "a03c896c85175fcbc3ff7bc380330a746f206f499462e2d24245246546c82481"
+}

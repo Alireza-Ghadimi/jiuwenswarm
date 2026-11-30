@@ -1,0 +1,19 @@
+{
+  "question_id": "59524333",
+  "question": "What time do I usually go to the gym?",
+  "hypothesis": "I do not have access to your personal schedule or habits, so I cannot determine what time you usually go to the gym.",
+  "conversation_id": "lme-nomem-ee8e306a0fc044178937c11471bb0645",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "59292e007f1b48c38c37bcc43d33ad19",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 62,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.999,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

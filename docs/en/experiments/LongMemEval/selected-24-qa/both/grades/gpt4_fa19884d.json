@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_fa19884d",
+  "hypothesis": "Based on the conversation history, you started listening to **Jinsang** last Friday (March 17, 2023).",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "ac933a4df17a406494fbcb28ba95196c"
+}

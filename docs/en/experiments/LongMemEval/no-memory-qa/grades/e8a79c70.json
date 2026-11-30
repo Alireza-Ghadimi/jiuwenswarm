@@ -1,0 +1,10 @@
+{
+  "question_id": "e8a79c70",
+  "hypothesis": "I do not have access to our previous conversation history, but a classic French omelette typically uses two to three eggs.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "2f9a557b893047cd9e115216a929cd17"
+}

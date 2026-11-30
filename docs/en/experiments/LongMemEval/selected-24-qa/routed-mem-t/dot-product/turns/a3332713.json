@@ -1,0 +1,17 @@
+{
+  "question_id": "a3332713",
+  "question": "What is the total amount I spent on gifts for my coworker and brother?",
+  "hypothesis": "The provided conversation does not contain any information regarding gifts purchased for a coworker or a brother, so the total amount spent cannot be determined.",
+  "conversation_id": "lme-nomem-72a3aa216ccd49a8918ab8028b706beb",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|c79319c149e146e2abfe6a7c53ce62bb|query|d326654d30b640f386dccc61043e128f",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 29,
+    "total_tokens": 71
+  },
+  "seconds": 5.347,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

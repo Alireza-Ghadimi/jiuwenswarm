@@ -1,0 +1,13 @@
+[Unit]
+Description=Email a verified LongMemEval Small job status report
+ConditionPathExists=!/home/alirezaghadimi/Documents/LongMemEval/reports/final.json
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/alirezaghadimi/Documents/LongMemEval
+ExecStart=/usr/bin/python3 /home/alirezaghadimi/Documents/LongMemEval/mail_status.py status
+TimeoutStartSec=4min
+Restart=on-failure
+RestartSec=5min

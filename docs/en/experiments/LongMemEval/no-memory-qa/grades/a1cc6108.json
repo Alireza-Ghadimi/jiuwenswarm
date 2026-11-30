@@ -1,0 +1,10 @@
+{
+  "question_id": "a1cc6108",
+  "hypothesis": "I cannot answer this question because you have not provided your birth date or Alex's birth date.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "db0d0476e73a46fa955fc602b8c0b0cf"
+}

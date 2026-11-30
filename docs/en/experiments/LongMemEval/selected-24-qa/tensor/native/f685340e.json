@@ -1,0 +1,13 @@
+{
+  "native_session": "c1e409f127324e2dacbba258efe6a006",
+  "request_id": "memt|c1e409f127324e2dacbba258efe6a006|query|fd478cadef674c55a9548ed8daacc23e",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "b286d525ba7af29a2a0c40839b1a46a86f5cd3f363180d1b2c310529a60871ff",
+  "memory_updated": false,
+  "input_tokens": 48,
+  "output_tokens": 23,
+  "answer": "You previously played tennis with your friends at the local park every other week, and you now play every Sunday.",
+  "finish_reason": "eos",
+  "prompt_sha256": "857af03f737e7d54ebeff0cd53f6c1886c862aef422e5750b5e2ad78ceff39e1"
+}

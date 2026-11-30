@@ -1,0 +1,8 @@
+{
+  "question_id": "27016adc",
+  "answer": "The cost of the renovations you plan to do on your current house ($20,000) is 10% of the countryside property's price ($200,000).",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "e3e28870cfb84281babd6a49193be12c"
+}

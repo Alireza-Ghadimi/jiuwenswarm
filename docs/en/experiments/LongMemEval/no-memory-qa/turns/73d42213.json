@@ -1,0 +1,19 @@
+{
+  "question_id": "73d42213",
+  "question": "What time did I reach the clinic on Monday?",
+  "hypothesis": "I do not have access to your personal schedule or past activities, so I cannot determine what time you reached the clinic on Monday.",
+  "conversation_id": "lme-nomem-60c7f86906ad4ed0849be12eaaf871fd",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "04e120003732459a92af477ba9c057e6",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 63,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.031,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "65240037",
+  "hypothesis": "The general recommendation is to use a 1–2% dilution, which equates to adding 1–2 drops of tea tree oil for every teaspoon (5 mL) of carrier oil.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "5ff7795f1717479abdbf8c962a95b460"
+}

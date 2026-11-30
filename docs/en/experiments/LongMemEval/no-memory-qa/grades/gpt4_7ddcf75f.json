@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_7ddcf75f",
+  "hypothesis": "I do not have access to your personal history or past activities, so I cannot determine when you went on a whitewater rafting trip.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "eccbb8344b3b431aa80f7c0b7e58951d"
+}

@@ -1,0 +1,56 @@
+{
+  "question": "What did I bake for my uncle's birthday party?",
+  "case": "bc8a6e93_abs",
+  "evidence": [
+    {
+      "unit_id": "b1db01f5-2912-42c8-9cd9-cd6cffade356",
+      "score": 0.21052631578947367,
+      "content": "The user is looking for advice on upgrading their Mustang GT's suspension for track performance."
+    },
+    {
+      "unit_id": "5e2dec3d-f95c-43c5-a6da-b51875c45cad",
+      "score": 0.2,
+      "content": "The user's name is Geetesh Gupta."
+    },
+    {
+      "unit_id": "1877d1a5-5b7a-416e-af56-7c678391456c",
+      "score": 0.13793103448275862,
+      "content": "The user's wife gave the user a pair of Allen Edmonds dress shoes on Valentine's Day (2023-02-14)."
+    },
+    {
+      "unit_id": "1d19ff32-6b4c-4c8a-aacd-7f2b4d6cfb52",
+      "score": 0.13636363636363635,
+      "content": "On 2023-05-29, the user asked for recommendations for equipment for recording and editing a podcast."
+    },
+    {
+      "unit_id": "8c3bf357-7426-4c03-acf1-f4eb136a331b",
+      "score": 0.13636363636363635,
+      "content": "On 2023-05-30, the user asked for recommendations for a good guitar amp for a beginner."
+    },
+    {
+      "unit_id": "03d35b25-6358-4a82-9e14-06fb26f1c347",
+      "score": 0.13636363636363635,
+      "content": "On 2023-05-21, the user stated, \"I'm glad I could help.\""
+    },
+    {
+      "unit_id": "30ddeeae-49df-4ccb-832d-1ce818465e52",
+      "score": 0.12,
+      "content": "On 2023-05-27, the user provided a list of expenses: $70 on a birthday gift for sister, $40 on groceries for neighbor Mrs. Johnson, $50 on a baby shower gift for best friend, $150 on clothes for younger brother, $25 on office supplies for Rachel, and $80 on a gift basket for aunt's anniversary."
+    },
+    {
+      "unit_id": "e0259d24-b5bb-499d-a4fe-378f20e84745",
+      "score": 0.11538461538461539,
+      "content": "Recommendations for the knighthood are made by the Prime Minister's honours committee, and the final decision is made by the Queen."
+    },
+    {
+      "unit_id": "32f697fa-f4fe-4fd0-a486-3859d4773ab3",
+      "score": 0.10714285714285714,
+      "content": "On 2023-05-20, the user asked the assistant for information on upcoming book events or festivals in the user's area."
+    },
+    {
+      "unit_id": "90bcc9a8-46c4-49f2-989d-12edec60aceb",
+      "score": 0.10526315789473684,
+      "content": "On 2023-05-30, the user decided to try Tidal's free trial."
+    }
+  ]
+}

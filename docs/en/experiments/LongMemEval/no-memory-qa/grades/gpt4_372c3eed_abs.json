@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_372c3eed_abs",
+  "hypothesis": "I cannot answer this question because you have not provided your specific educational timeline or dates of attendance.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "34e002e8926f4918a96deb0504fe93fd"
+}

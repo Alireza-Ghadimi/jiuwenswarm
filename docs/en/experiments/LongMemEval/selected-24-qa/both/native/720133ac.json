@@ -1,0 +1,13 @@
+{
+  "native_session": "19dad2caa1694df4becb275ce8506bb7",
+  "request_id": "memt|19dad2caa1694df4becb275ce8506bb7|query|2b189d6282a441ada414f9f85762f708",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "5ebb984e6ad1356dfcaff23ccd13897ed7f7a2dcc00ae63f55b8db21d5b77b4d",
+  "memory_updated": false,
+  "input_tokens": 4724,
+  "output_tokens": 17,
+  "answer": "The total cost of Lola's vet visit and flea medication is $75.",
+  "finish_reason": "eos",
+  "prompt_sha256": "29f14d05f8890a0fda514e0bf78475befc22fb32ace9e17603f3f7f6a3779121"
+}

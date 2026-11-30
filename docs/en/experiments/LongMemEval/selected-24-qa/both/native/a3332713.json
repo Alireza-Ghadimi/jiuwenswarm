@@ -1,0 +1,13 @@
+{
+  "native_session": "7ff9185b8fa34b838bf67f735ca6c927",
+  "request_id": "memt|7ff9185b8fa34b838bf67f735ca6c927|query|31ae54fd1e614e4680b50e5a627f12be",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "4e5234124ef26a64c7bd914f86ce5ba42bce9f38dc250c1bf3a264a36eb54a8f",
+  "memory_updated": false,
+  "input_tokens": 4804,
+  "output_tokens": 42,
+  "answer": "You spent a total of $200 on gifts for your coworker and brother ($100 for your brother's graduation gift and $100 for your coworker's baby shower gift).",
+  "finish_reason": "eos",
+  "prompt_sha256": "b5b71fe1c1fe7a460c3787b543b5d82c501f395484a2f6ea6960f1ba4d8555e0"
+}

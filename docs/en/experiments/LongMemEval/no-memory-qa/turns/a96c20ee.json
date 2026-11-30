@@ -1,0 +1,19 @@
+{
+  "question_id": "a96c20ee",
+  "question": "At which university did I present a poster on my thesis research?",
+  "hypothesis": "I do not have access to your personal history or past activities, so I cannot know where you presented your thesis poster.",
+  "conversation_id": "lme-nomem-e1fa7c97701f4f4192cf77c480f366f4",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "c591bf3c59a248738aae1d194f33b650",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 64,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.979,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "2ebe6c90",
+  "hypothesis": "I do not have access to your personal reading history, so I cannot determine how many days it took you to finish the book.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "730c85c4ae614228be13e5bc391066e4"
+}

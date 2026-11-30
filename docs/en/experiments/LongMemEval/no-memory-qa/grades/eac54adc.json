@@ -1,0 +1,10 @@
+{
+  "question_id": "eac54adc",
+  "hypothesis": "I do not have access to your personal history or specific business records, so I cannot determine when you launched your website or signed your first client contract.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "b495a8a358f74f3e814362e7207a787f"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "f4f1d8a4_abs",
+  "hypothesis": "I do not have access to your personal life or memories, so I cannot know what your dad gave you.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "1b5a375fd2d14bc6b050eb45d5ed0dbf"
+}

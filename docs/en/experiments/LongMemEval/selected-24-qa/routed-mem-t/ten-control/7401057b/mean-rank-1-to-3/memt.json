@@ -1,0 +1,28 @@
+{
+  "sha256": "32a02eeb8a30a588d2e6331f3341d5d5ed5a3fa3a734462b440569be293c4951",
+  "sources": [
+    {
+      "chat_id": "session-011",
+      "residual_dot": 22035.14605159775,
+      "tensor_path": "cases/7401057b/session-011/memt.safetensors",
+      "tensor_sha256": "079e133f8d1705ce95869a0c0e684483c8b8410155f68ec0bb92f7eaa664755c"
+    },
+    {
+      "chat_id": "session-029",
+      "residual_dot": 20882.09809729696,
+      "tensor_path": "cases/7401057b/session-029/memt.safetensors",
+      "tensor_sha256": "4eee0c9298b66938b63b54661ec8bc719bed983a07411884fd556e2573a8899e"
+    },
+    {
+      "chat_id": "session-013",
+      "residual_dot": 19242.075721376623,
+      "tensor_path": "cases/7401057b/session-013/memt.safetensors",
+      "tensor_sha256": "a6fbee478e0d5d89dc621668e344ece036259cc7a1890b5d9c162eed87797d1d"
+    }
+  ],
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ]
+}

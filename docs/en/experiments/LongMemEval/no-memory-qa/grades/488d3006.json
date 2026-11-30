@@ -1,0 +1,10 @@
+{
+  "question_id": "488d3006",
+  "hypothesis": "I do not have a record of a specific hiking trail recommendation from a previous conversation, as I do not retain memory of past interactions.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0b1c244d71734de7bff6c02cc0266aed"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "af082822",
+  "question": "How many weeks ago did I attend the friends and family sale at Nordstrom?",
+  "hypothesis": "I do not have access to your personal schedule or past activities, so I cannot determine when you attended that sale.",
+  "conversation_id": "lme-nomem-a57e08a40d6042f6920d4b4b81c2512b",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "3969360cc8b64bf89a80048e8f75fc43",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "total_tokens": 66,
+    "completion_tokens": 24,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.95,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

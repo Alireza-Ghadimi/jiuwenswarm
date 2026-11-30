@@ -1,0 +1,10 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "hypothesis": "You did not bake anything for your uncle's birthday party; you baked a lemon blueberry cake for your niece's birthday party.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "d2742291ddbe4fd8a7a1962a338a2cce"
+}

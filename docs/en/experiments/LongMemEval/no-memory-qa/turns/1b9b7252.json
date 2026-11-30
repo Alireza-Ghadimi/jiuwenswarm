@@ -1,0 +1,19 @@
+{
+  "question_id": "1b9b7252",
+  "question": "I wanted to follow up on our previous conversation about mindfulness techniques. You mentioned some great resources for guided imagery exercises, can you remind me of the website that had free exercises like 'The Mountain Meditation' and 'The Body Scan Meditation'?",
+  "hypothesis": "The website you are likely referring to is UCLA Mindful Awareness Research Center (MARC), which offers free guided meditations including \"The Mountain Meditation\" and \"The Body Scan Meditation.\"",
+  "conversation_id": "lme-nomem-bb94922e65be4e74a81cac343c13f342",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "9bd022f54f5843ebad7b24d8748515be",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 73,
+    "total_tokens": 111,
+    "completion_tokens": 38,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.482,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,13 @@
+{
+  "native_session": "235d8a0db91140e38006e81fa05864b6",
+  "request_id": "memt|235d8a0db91140e38006e81fa05864b6|query|b2a2ab7e981545fba08f3ee975f235af",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "826e6facdde95b82366d54d3948588bb4df78459fda0906f3be3c07914182b7e",
+  "memory_updated": false,
+  "input_tokens": 37,
+  "output_tokens": 19,
+  "answer": "The provided conversation does not contain information about what you baked for your uncle's birthday party.",
+  "finish_reason": "eos",
+  "prompt_sha256": "5a6007ee203eb5a96f39df617539f47d4013fbb573ab2847eefda1a3f2180e1e"
+}

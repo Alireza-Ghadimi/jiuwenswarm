@@ -1,0 +1,250 @@
+{
+  "case": "eac54add",
+  "question": "What was the significant buisiness milestone I mentioned four weeks ago?",
+  "category": "temporal-reasoning",
+  "abstention": false,
+  "candidates": 43,
+  "coefficients": [
+    0.0871962988304049,
+    0.02730989980706538,
+    0.18388429655890007,
+    -0.00904489131327993,
+    0.154558119049016,
+    0.09867102687465104,
+    0.096775134290221,
+    0.01017100757810203,
+    0.1786955727466477,
+    0.175341161612746
+  ],
+  "annotated": [
+    {
+      "chat": "session-036",
+      "source_session_id": "answer_0d4d0348_2",
+      "score": 9789.244077537534,
+      "rank": 9
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "answer_0d4d0348_1",
+      "score": 9645.701913114459,
+      "rank": 11
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-037",
+      "source_session_id": "e58109ed_2",
+      "score": 10719.444849308959
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "e552e1f9_2",
+      "score": 10610.649733303273
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "369695b4_2",
+      "score": 10564.99606973375
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "f5932d2c_2",
+      "score": 10086.156319284612
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "ultrachat_75926",
+      "score": 9974.106154078077
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "8f2e0a53_2",
+      "score": 9912.977421639634
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "7bb01253",
+      "score": 9895.417016141257
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "a1166ecc_3",
+      "score": 9850.190898679284
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "answer_0d4d0348_2",
+      "score": 9789.244077537534
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "28269633_2",
+      "score": 9721.0006777092
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "answer_0d4d0348_1",
+      "score": 9645.701913114459
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "ultrachat_275712",
+      "score": 9558.888708655664
+    },
+    {
+      "chat": "session-031",
+      "source_session_id": "ultrachat_133409",
+      "score": 9322.646423400274
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "409015ef_2",
+      "score": 9302.613022081083
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "17cb8d2f_4",
+      "score": 9260.117317657892
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "577da76d_2",
+      "score": 9204.67254932234
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "4d578deb",
+      "score": 9177.33305724692
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "773aebbd_3",
+      "score": 9071.929523178876
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "1fb3bbed_1",
+      "score": 9043.3363604301
+    },
+    {
+      "chat": "session-043",
+      "source_session_id": "390f1af3",
+      "score": 8962.081202210851
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "ultrachat_85948",
+      "score": 8890.020959803174
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "c3023a45_5",
+      "score": 8852.265643406627
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "79987901_2",
+      "score": 8689.463885742796
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "ultrachat_211269",
+      "score": 8677.054779366921
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "072fac63_1",
+      "score": 8563.425595840543
+    },
+    {
+      "chat": "session-024",
+      "source_session_id": "ultrachat_134291",
+      "score": 8419.563532513908
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "2946bf12",
+      "score": 8402.30890142075
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "2ea6fda4_1",
+      "score": 8396.104494083698
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "ultrachat_91693",
+      "score": 8327.359093580613
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "ultrachat_385768",
+      "score": 8300.76453073928
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "ultrachat_478199",
+      "score": 8280.708142392914
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "sharegpt_afbMhMS_45",
+      "score": 8174.029817410117
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "sharegpt_9gFLIXl_0",
+      "score": 8029.2054978259785
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "ultrachat_7047",
+      "score": 7888.341452375491
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "sharegpt_5YtukCb_0",
+      "score": 7781.471338901355
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "ultrachat_208612",
+      "score": 7719.7697566435945
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "7966888b_2",
+      "score": 7662.128396027575
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "eb336de0_3",
+      "score": 7554.724822063867
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "bdb49a42_2",
+      "score": 7475.842280198823
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "ultrachat_55638",
+      "score": 7260.09686830789
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "sharegpt_qL1FpI2_0",
+      "score": 7010.3994665024275
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "sharegpt_PJmlduQ_0",
+      "score": 6871.351337688822
+    },
+    {
+      "chat": "session-042",
+      "source_session_id": "sharegpt_uc7artm_7",
+      "score": 6863.584224119404
+    }
+  ]
+}

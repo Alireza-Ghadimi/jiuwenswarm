@@ -1,0 +1,10 @@
+{
+  "question_id": "efc3f7c2",
+  "hypothesis": "The provided text does not contain information about your specific wake-up times, so it is impossible to determine how much earlier you wake up on Fridays compared to other weekdays.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "4d3e1eeb6840469eaaf073bb9bbeab3e"
+}

@@ -1,0 +1,13 @@
+{
+  "native_session": "c4d75b8e6bce4948b9420f041a945949",
+  "request_id": "memt|c4d75b8e6bce4948b9420f041a945949|query|fa4aaea5cabe4d9b80679cb66b16802e",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "93abd6fa911f07fd7472f70ae133a0feb28c2c667db052db3b110bef2dcda758",
+  "memory_updated": false,
+  "input_tokens": 36,
+  "output_tokens": 31,
+  "answer": "I do not have access to your personal information, including your age or your grandmother's age, so I cannot determine the age difference between you two.",
+  "finish_reason": "eos",
+  "prompt_sha256": "7cf3c16a489671701fa7e723ecea3d874e9cc0da9aff09b7a7cdd6a49fcf9ae5"
+}

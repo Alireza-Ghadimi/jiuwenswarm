@@ -1,0 +1,10 @@
+{
+  "question_id": "10e09553",
+  "hypothesis": "The premise of your question is factually impossible because largemouth bass do not inhabit Lake Michigan, so you could not have caught any there.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "6a45a01017004eb29d1d90f54863d093"
+}

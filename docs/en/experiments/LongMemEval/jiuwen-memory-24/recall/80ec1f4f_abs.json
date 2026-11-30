@@ -1,0 +1,56 @@
+{
+  "question": "How many different museums or galleries did I visit in December?",
+  "case": "80ec1f4f_abs",
+  "evidence": [
+    {
+      "unit_id": "6f804a65-7574-4223-a3ca-b5ac84b11774",
+      "score": 0.1111111111111111,
+      "content": "The user is interested in classical retellings."
+    },
+    {
+      "unit_id": "d1a50f3d-29c3-499c-8cc5-9e8b26c6d989",
+      "score": 0.1111111111111111,
+      "content": "The user is interested in street art."
+    },
+    {
+      "unit_id": "70c23b60-82c4-4ded-a9c2-f44b63b211fc",
+      "score": 0.08333333333333333,
+      "content": "The user does not have any sleep disorders or concerns."
+    },
+    {
+      "unit_id": "4b665925-8a00-4147-b7f8-613be4dcf7b0",
+      "score": 0.07692307692307693,
+      "content": "On 2023-03-03, the user asked about differences between virtual and in-person TAP workshops regarding content or resources."
+    },
+    {
+      "unit_id": "29cf5433-0dc3-4c8b-8e3f-8d7ba6d07631",
+      "score": 0.07692307692307693,
+      "content": "On 2023-03-03, the user asked for recommendations for vitamins or supplements to promote hair growth or improve hair health."
+    },
+    {
+      "unit_id": "82606281-c3d8-402b-b94d-09938c2b1595",
+      "score": 0.06666666666666667,
+      "content": "The user is interested in contemporary art, abstract art, and printmaking."
+    },
+    {
+      "unit_id": "3aa43a31-64f4-470a-b4fd-14a8bb4cde9e",
+      "score": 0.0625,
+      "content": "On 2023-03-03, the user asked for scenic driving routes or road trips in Aichi Prefecture that showcase the region's automotive history and culture."
+    },
+    {
+      "unit_id": "1bcda6a7-8154-41d0-a8c7-d0ca234326cf",
+      "score": 0.05263157894736842,
+      "content": "On 2023-03-03, the user expressed interest in learning more about the intersection of art and science, and asked the assistant for art pieces or exhibitions that combine art and science."
+    },
+    {
+      "unit_id": "03939b2f-5762-42dc-bd1f-d34fa4fa9cee",
+      "score": 0.05,
+      "content": "The user learned how to make compost at the workshop and has started implementing composting in their garden."
+    },
+    {
+      "unit_id": "2acdcc29-7cc3-4823-9bc0-fffb2ed7b54c",
+      "score": 0.045454545454545456,
+      "content": "On 2023-03-03, the user asked for recommendations for stress-reducing exercises or yoga poses."
+    }
+  ]
+}

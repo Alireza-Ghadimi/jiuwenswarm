@@ -1,0 +1,10 @@
+{
+  "question_id": "157a136e",
+  "hypothesis": "I do not have access to your personal information, including your age or your grandmother's age, so I cannot determine the age difference between you two.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "5a398d2a2c1f46d48aa0ad3e6fe1ec9a"
+}

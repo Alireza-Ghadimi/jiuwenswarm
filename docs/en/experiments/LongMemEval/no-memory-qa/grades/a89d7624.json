@@ -1,0 +1,10 @@
+{
+  "question_id": "a89d7624",
+  "hypothesis": "Denver offers a vibrant mix of outdoor activities like hiking in Red Rocks Park, exploring the historic Union Station, and visiting the Denver Art Museum.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "e635728828944897990894fc5de24b36"
+}

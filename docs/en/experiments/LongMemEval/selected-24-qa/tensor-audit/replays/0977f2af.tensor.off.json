@@ -1,0 +1,18 @@
+{
+  "question_id": "0977f2af",
+  "tensor_case": "0977f2af",
+  "tensor_sha256": "125c6325bd42095ae751ae26bcbf2b3d4e531a8a5e5767b6c848df32ee62eaf6",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "0e033375d8554007ba449b1686613ae6",
+  "request": "memt|0e033375d8554007ba449b1686613ae6|query|9054ee91a42a4d7499fe1c9d4cac4bfb",
+  "prompt_sha256": "57b36c2c2911bd29b6cd6c2ebf95b87e1b0908bb4754485dffc08a1dc3786390",
+  "input_ids_sha256": "6de7adccc1fc09abb3c0d2e0349f9cd30665a326e327a507e4394b98925f3cca",
+  "input_tokens": 41,
+  "answer": "I cannot answer this question because I do not have access to your personal history or purchase records.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

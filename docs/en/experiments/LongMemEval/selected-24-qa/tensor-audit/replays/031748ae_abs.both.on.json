@@ -1,0 +1,18 @@
+{
+  "question_id": "031748ae_abs",
+  "tensor_case": "031748ae_abs",
+  "tensor_sha256": "44dfae4e45b5e7cff07e15919b823cb5ab1e2e5b7d7ed2fb1626af597972e1ef",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "1f60c1abf5454b33baeef70a8ea0e899",
+  "request": "memt|1f60c1abf5454b33baeef70a8ea0e899|query|7fb8d73b7644468387e1b33032512ee2",
+  "prompt_sha256": "9051ff7a569c335a3c713e755278ccffa5c8a8478d8c73f14b433f8e43fc09a2",
+  "input_ids_sha256": "4c1158be8a476aecdb4180861f18c5616eea5bb14b45d392675e3b61b1358909",
+  "input_tokens": 4706,
+  "answer": "You lead a team of 5 engineers.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

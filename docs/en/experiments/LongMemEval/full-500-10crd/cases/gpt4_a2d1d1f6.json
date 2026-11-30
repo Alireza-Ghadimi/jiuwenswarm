@@ -1,0 +1,249 @@
+{
+  "case": "gpt4_a2d1d1f6",
+  "question": "How many days ago did I harvest my first batch of fresh herbs from the herb garden kit?",
+  "category": "temporal-reasoning",
+  "abstention": false,
+  "candidates": 44,
+  "coefficients": [
+    -0.018225256461857072,
+    0.07691387040247262,
+    0.04423162462379618,
+    0.07180948940049652,
+    0.1719059053297117,
+    0.02444880404695374,
+    0.011663847795194443,
+    0.12573861057489882,
+    0.20615442658925037,
+    0.29779720052614606
+  ],
+  "annotated": [
+    {
+      "chat": "session-014",
+      "source_session_id": "answer_f6d6e33f_1",
+      "score": 21626.41106319362,
+      "rank": 1
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-014",
+      "source_session_id": "answer_f6d6e33f_1",
+      "score": 21626.41106319362
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "e40d733b_2",
+      "score": 20514.907070580783
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "534be93d_1",
+      "score": 20471.674955341623
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "a21f3697_3",
+      "score": 20466.210711257725
+    },
+    {
+      "chat": "session-043",
+      "source_session_id": "0c54cecf_1",
+      "score": 20219.70106856602
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "8fcfbe43_1",
+      "score": 20192.735576840434
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "894dd0c2_3",
+      "score": 19920.538509359132
+    },
+    {
+      "chat": "session-031",
+      "source_session_id": "2c31d8be_3",
+      "score": 19897.322090922637
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "9a8051fa_1",
+      "score": 19758.26666202081
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "9a584663_1",
+      "score": 19663.22284010154
+    },
+    {
+      "chat": "session-044",
+      "source_session_id": "sharegpt_gI1U1eK_4",
+      "score": 19520.824730544216
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "f5cf8815_4",
+      "score": 19491.338778738776
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "f26d40a1",
+      "score": 19322.822257024083
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "bbe42a92",
+      "score": 19285.26762772639
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "a1bfb382_1",
+      "score": 19180.707258351256
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "sharegpt_ylVmsUp_0",
+      "score": 19122.84338448599
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "68645973_1",
+      "score": 18999.505330891243
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "23a760e0_1",
+      "score": 18625.03848106836
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "ultrachat_575969",
+      "score": 18594.75164957002
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "sharegpt_4ubTesZ_0",
+      "score": 18557.754202522
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "90f7041a_2",
+      "score": 18537.67667655932
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "97f5a6d2",
+      "score": 18428.003938264737
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "ba62dc4c_1",
+      "score": 18326.080975744735
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "3b8076bf_1",
+      "score": 18286.90655944775
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "ultrachat_68856",
+      "score": 18218.125586862006
+    },
+    {
+      "chat": "session-042",
+      "source_session_id": "sharegpt_4N3wNeE_11",
+      "score": 17920.063007668912
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "1fd56a1b",
+      "score": 17860.76604234192
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "ultrachat_5344",
+      "score": 17836.77629490777
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "ultrachat_318491",
+      "score": 17768.21188071599
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "sharegpt_QN4eGZf_70",
+      "score": 17689.640058554596
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "sharegpt_gGV9ADI_7",
+      "score": 17675.940838034818
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "ultrachat_526628",
+      "score": 17652.99895032179
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "sharegpt_vHatqNp_15",
+      "score": 17514.7993725253
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "ultrachat_224894",
+      "score": 17145.10646253236
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "ultrachat_208181",
+      "score": 17074.291599173244
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "ultrachat_575650",
+      "score": 17045.99583800806
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "a3107e2a_1",
+      "score": 17033.49088983079
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "sharegpt_2xEqy3j_7",
+      "score": 17009.365302787446
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "ultrachat_476519",
+      "score": 16638.40039931513
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "ultrachat_256137",
+      "score": 16348.875157193494
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "sharegpt_jixut23_30",
+      "score": 16097.328014384693
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "ultrachat_257847",
+      "score": 15455.097564467365
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "ultrachat_558597",
+      "score": 15066.889527164167
+    },
+    {
+      "chat": "session-024",
+      "source_session_id": "sharegpt_D6wM9yq_0",
+      "score": 14940.72116594874
+    }
+  ]
+}

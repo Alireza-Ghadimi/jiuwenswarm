@@ -1,0 +1,10 @@
+{
+  "question_id": "58ef2f1c",
+  "hypothesis": "I do not have access to your personal history or schedule, so I cannot know when you volunteered at the local animal shelter's fundraising dinner.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "9480685aea1548eea3bcef6785744701"
+}

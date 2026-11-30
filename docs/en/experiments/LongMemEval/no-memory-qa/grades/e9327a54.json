@@ -1,0 +1,10 @@
+{
+  "question_id": "e9327a54",
+  "hypothesis": "I do not have access to our past conversations, so I cannot recall the specific shop we discussed, but you may be thinking of **The Milk Bar** or **Milk N' Tea** in Orlando, which are known for their large shakes.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "1347d95b991e4e45960d4abdcb671b09"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "1faac195",
+  "hypothesis": "I do not have access to personal information about your sister Emily or her location.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "2aeae3736f224594afdc8d85ec46d973"
+}

@@ -1,0 +1,8 @@
+{
+  "question_id": "720133ac",
+  "answer": "The total cost is $100, which includes the $75 vet visit and the $25 flea medication.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "142977dd8931477f9ba3f15bf54c07d5"
+}

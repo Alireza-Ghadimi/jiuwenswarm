@@ -1,0 +1,10 @@
+{
+  "question_id": "0e5e2d1a",
+  "hypothesis": "The study published in *Music and Medicine* that found significant reductions in symptoms of depression, anxiety, and stress included 30 subjects.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "700c8e64f37c4ec392615de5373578b2"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "d52b4f67",
+  "hypothesis": "I do not have access to your personal history or memories, so I cannot know where you attended your cousin's wedding.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d44b0ab7839148a0a4d45ff807a8e62d"
+}

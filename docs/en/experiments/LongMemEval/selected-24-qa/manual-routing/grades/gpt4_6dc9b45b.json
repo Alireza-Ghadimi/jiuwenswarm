@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "hypothesis": "You attended the Seattle International Film Festival 0 months ago, as the session took place on 2021/06/01.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "04f81305525f4530910b4a69837ab764"
+}

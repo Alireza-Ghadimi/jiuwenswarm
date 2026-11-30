@@ -1,0 +1,10 @@
+{
+  "question_id": "21d02d0d",
+  "hypothesis": "I do not have access to your personal schedule or work commitments, so I cannot determine how many fun runs you missed.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "63229b37ba044ba7b908cb7e39502413"
+}

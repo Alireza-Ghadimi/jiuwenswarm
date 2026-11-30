@@ -1,0 +1,10 @@
+{
+  "question_id": "993da5e2",
+  "hypothesis": "The provided text does not contain information about how long you had been using the new area rug.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "97918107bbae401b82cda2f8f91c4f81"
+}

@@ -1,0 +1,18 @@
+{
+  "question_id": "2698e78f_abs",
+  "tensor_case": "2698e78f_abs",
+  "tensor_sha256": "7e24b3118cf01abc7614255bd9f003463de01c76cced5ff196737aed33a0ae83",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "831b6179cd1240e3afd21c3b4b15d9b5",
+  "request": "memt|831b6179cd1240e3afd21c3b4b15d9b5|query|3b03ae6e54e9448fad1a21e690c0ad26",
+  "prompt_sha256": "fe1ee3166c7009913aaa092f57ec247897e475cfcb40bda446c8c8195b6f8370",
+  "input_ids_sha256": "f3d2fb115c5f82b62be7c19b62f18f7e91d3d2d8a26645708030006f52b93016",
+  "input_tokens": 35,
+  "answer": "You see Dr. Johnson every other week.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

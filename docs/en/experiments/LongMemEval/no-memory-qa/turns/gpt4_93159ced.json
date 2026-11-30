@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_93159ced",
+  "question": "How long have I been working before I started my current job at NovaTech?",
+  "hypothesis": "I do not have access to your personal employment history, so I cannot determine how long you worked before starting your job at NovaTech.",
+  "conversation_id": "lme-nomem-692332dfb1644b8cb300ed6beb6884b2",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "5419970f0ebb484cae50245095ab3c40",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "total_tokens": 70,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.072,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_1e4a8aec",
+  "hypothesis": "I do not have access to your personal history or past activities, so I cannot know what gardening-related activity you did two weeks ago.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "00f82d909b424a7aa6255cc88df774ab"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_213fd887",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal history or schedule.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "7534dc660e2b4c0aa33fecbb4cdbfed7"
+}

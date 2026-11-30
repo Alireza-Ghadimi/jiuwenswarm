@@ -1,0 +1,18 @@
+{
+  "question_id": "gpt4_5438fa52",
+  "tensor_case": "gpt4_5438fa52",
+  "tensor_sha256": "d11c1ec2cd4d9214e52e8c7dde50e4969a37f91d193efe8dcef181c9afcad717",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "a381c09b41cc4f5885f2fed13f6c7ccc",
+  "request": "memt|a381c09b41cc4f5885f2fed13f6c7ccc|query|725f84c4f3cb4365a8d4659e5489fff7",
+  "prompt_sha256": "fccc14566476b41118389da5e683c8360406c8e163ed6c5c2bc517c42fc57600",
+  "input_ids_sha256": "9eec66f4076c4db9a8fb2753c543939e79abf457782433a11a9745f355e1d6d6",
+  "input_tokens": 4695,
+  "answer": "The cultural festival happened first. You attended the cultural festival on May 26, 2023, and had been taking Spanish classes for the past three months as of May 2023, meaning you started your classes around February 2023.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

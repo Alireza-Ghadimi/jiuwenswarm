@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_2487a7cb",
+  "hypothesis": "I do not have access to your personal schedule or attendance history, so I cannot determine which event you attended first.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a0c983c8e1224fdfb8325b4b4b816a53"
+}

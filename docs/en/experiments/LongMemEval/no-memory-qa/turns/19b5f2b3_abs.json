@@ -1,0 +1,19 @@
+{
+  "question_id": "19b5f2b3_abs",
+  "question": "How long was I in Korea for?",
+  "hypothesis": "I do not have access to your personal travel history or records, so I cannot determine how long you were in Korea.",
+  "conversation_id": "lme-nomem-c8d55488a3064874a9a797c3b1e18160",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "7f03b8e91d41481a9057321ccb9b836d",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 34,
+    "total_tokens": 59,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.993,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,17 @@
+{
+  "question_id": "0db4c65d",
+  "tensor_case": "0db4c65d",
+  "tensor_sha256": "339745231b0b17a718b5a91e389f9b44babdf0e0b4d95da8b93bd5713e22eb9a",
+  "arm": "hindsight",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "cc4e1514d501477cb332b0f59e42e2ef",
+  "request": "memt|cc4e1514d501477cb332b0f59e42e2ef|query|0b69258288b5486facf47cf7930d1ffd",
+  "prompt_sha256": "61493a7531b03a7a11a528ece55f56a59bf4bdbae81af19949484348855094b0",
+  "input_ids_sha256": "3ef65cbff950f33425e53afe6c2f0a212112ea75f804aa7660bdfc8c51a0d7fc",
+  "input_tokens": 4873,
+  "answer": "14 days had passed since the user finished reading 'The Seven Husbands of Evelyn Hugo' on December 28, 2022, and attended the book reading event on January 15, 2023.",
+  "finish_reason": "eos"
+}

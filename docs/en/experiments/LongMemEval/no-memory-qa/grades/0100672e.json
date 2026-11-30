@@ -1,0 +1,10 @@
+{
+  "question_id": "0100672e",
+  "hypothesis": "I do not have access to your personal financial records or purchase history, so I cannot determine how much you spent on the coffee mugs.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "9fb1394513df42bb8cef1b3399b06673"
+}

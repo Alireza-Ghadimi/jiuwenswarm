@@ -1,0 +1,8 @@
+{
+  "question_id": "27016adc",
+  "answer": "The cost of the renovations is approximately 10% of the countryside property's price.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "471a81849f2e4f4dac2a6f3ed3cf207a"
+}

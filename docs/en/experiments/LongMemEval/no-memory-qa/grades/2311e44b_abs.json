@@ -1,0 +1,10 @@
+{
+  "question_id": "2311e44b_abs",
+  "hypothesis": "I cannot determine how many pages you have left to read in *Sapiens* because I do not know which edition you are using or how far along you are in the book.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "7956e5e1080747d992f234e34e6ad69d"
+}

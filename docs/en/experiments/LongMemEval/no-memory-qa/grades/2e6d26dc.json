@@ -1,0 +1,10 @@
+{
+  "question_id": "2e6d26dc",
+  "hypothesis": "I do not have access to personal information about your friends and family, so I cannot provide that number.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "1f09be2f2fdb496580aaa549920ee981"
+}

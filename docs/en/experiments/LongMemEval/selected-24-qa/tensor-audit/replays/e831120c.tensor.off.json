@@ -1,0 +1,18 @@
+{
+  "question_id": "e831120c",
+  "tensor_case": "e831120c",
+  "tensor_sha256": "2e1e43fb0d45dbb0c7ee93d70b53a16e597ef039ce3d2ce6e9bef72accdd13ea",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "b1b8c79b268047da9be02a2143f63304",
+  "request": "memt|b1b8c79b268047da9be02a2143f63304|query|7d376edfee224ebd901860fe58e1602e",
+  "prompt_sha256": "27df5ae99aca0e2d9cb33573e17b137955bea18396d8309d617e6177fe1e3480",
+  "input_ids_sha256": "82dab900ef3d0dd50faa19ce8c0d4a5681307d5e443099db4f8d371bf4063585",
+  "input_tokens": 49,
+  "answer": "It is impossible to answer this question because I do not have access to your personal viewing history or the specific dates on which you watched these movies.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

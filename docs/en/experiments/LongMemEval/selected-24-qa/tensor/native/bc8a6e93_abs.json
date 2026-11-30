@@ -1,0 +1,13 @@
+{
+  "native_session": "6d076367d6d444b4bb84bc90882c2ccd",
+  "request_id": "memt|6d076367d6d444b4bb84bc90882c2ccd|query|bd9f0a232f904c9badea3f102a162862",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "c59cb20ae5542aa71fa5080eed2dcedacb63c7a1dd72663580623e8d883637b9",
+  "memory_updated": false,
+  "input_tokens": 37,
+  "output_tokens": 16,
+  "answer": "You baked a big, fancy cake with a lot of layers and decorations.",
+  "finish_reason": "eos",
+  "prompt_sha256": "5a6007ee203eb5a96f39df617539f47d4013fbb573ab2847eefda1a3f2180e1e"
+}

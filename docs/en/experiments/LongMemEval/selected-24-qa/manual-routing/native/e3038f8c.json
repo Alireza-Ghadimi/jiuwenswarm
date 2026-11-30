@@ -1,0 +1,13 @@
+{
+  "native_session": "76ae30c6edba4a73b0c1683d94176e3d",
+  "request_id": "memt|76ae30c6edba4a73b0c1683d94176e3d|query|7223c2528ab14090bcf68eef01b5fc2d",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "a172cf81862d7e1a8d231250f1b9a08b812e24471c25e50dd247ea530668bf60",
+  "memory_updated": false,
+  "input_tokens": 36,
+  "output_tokens": 28,
+  "answer": "You have a total of 10 rare items: 5 rare coins, 1 antique vase, and 4 rare books.",
+  "finish_reason": "eos",
+  "prompt_sha256": "81fc73859c153c81304f16becfff62090bd9b932b3aafe3da67455298091857a"
+}

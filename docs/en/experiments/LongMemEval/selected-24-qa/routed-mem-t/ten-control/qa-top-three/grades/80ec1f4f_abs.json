@@ -1,0 +1,10 @@
+{
+  "question_id": "80ec1f4f_abs",
+  "hypothesis": "The provided conversation does not contain any information about visits to museums or galleries in December.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "3d211ef569cb44ea93a881683b389c59"
+}

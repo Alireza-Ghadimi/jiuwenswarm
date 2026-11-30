@@ -1,0 +1,8 @@
+{
+  "question_id": "e831120c",
+  "answer": "It took you about two weeks to watch all 22 Marvel Cinematic Universe movies and a week and a half to watch all the main Star Wars films.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "66890e173160486d8de43a633b273f14"
+}

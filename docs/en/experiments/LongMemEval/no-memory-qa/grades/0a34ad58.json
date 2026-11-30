@@ -1,0 +1,10 @@
+{
+  "question_id": "0a34ad58",
+  "hypothesis": "To navigate Tokyo confidently, download a navigation app like Google Maps or Japan Travel by Navitime, purchase a rechargeable Suica or Pasmo IC card for seamless transit payments, and consider carrying a phrasebook or translation app to assist with language barriers.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "bdc6c94a587d4c0d978bb6c84bbb2dbb"
+}

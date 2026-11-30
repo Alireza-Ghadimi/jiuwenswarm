@@ -1,0 +1,17 @@
+{
+  "question_id": "6a1eabeb",
+  "tensor_case": "6a1eabeb",
+  "tensor_sha256": "5182b15cd519bb8ac91da24d59b670bbdbac21135527bc55ab2f0c40b307e993",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "69d9c869c07e408d93a6110e1fcc6d7f",
+  "request": "memt|69d9c869c07e408d93a6110e1fcc6d7f|query|751c275f512d4ea1aadfd262c8ab65b9",
+  "prompt_sha256": "b7f83ca303a1b1fd4c1576a6c6aa4057a8bc55d228e8c0cf20ed158194d6d7b6",
+  "input_ids_sha256": "60bed9a0b198969fb61be3aef477bfa87242b597054a2751d05a41182c55c645",
+  "input_tokens": 84,
+  "answer": "I do not have access to your personal chat history or past interactions, so I cannot retrieve your personal best time for the charity 5K run.",
+  "finish_reason": "eos"
+}

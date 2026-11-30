@@ -1,0 +1,249 @@
+{
+  "case": "545bd2b5",
+  "question": "How much screen time have I been averaging on Instagram per day?",
+  "category": "single-session-user",
+  "abstention": false,
+  "candidates": 44,
+  "coefficients": [
+    -0.0682278278002848,
+    0.03819613132268681,
+    0.07079838611364245,
+    0.05128434512843061,
+    0.23165126117824975,
+    0.07706687993246972,
+    0.03803146110115575,
+    0.04624719558330638,
+    0.19346476039874283,
+    0.3125146651226206
+  ],
+  "annotated": [
+    {
+      "chat": "session-032",
+      "source_session_id": "answer_47ffab4c",
+      "score": 11554.106699667895,
+      "rank": 2
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-015",
+      "source_session_id": "b7f69a7d_1",
+      "score": 12739.158990723603
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "answer_47ffab4c",
+      "score": 11554.106699667895
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "6e672b84_2",
+      "score": 11143.625912312384
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "d1a1b9ea_1",
+      "score": 10916.764168028825
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "9f9384ed_1",
+      "score": 10899.13905570319
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "32615aa6_3",
+      "score": 10824.543275286776
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "1351505a_1",
+      "score": 10769.240026735055
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "ultrachat_299238",
+      "score": 10341.699380309106
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "74932466_3",
+      "score": 10275.714335188126
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "fd18c316",
+      "score": 10149.615261350295
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "cf8e352f_1",
+      "score": 10124.52828732365
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "ultrachat_10653",
+      "score": 9903.836030929673
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "a410bab2_3",
+      "score": 9684.724992191477
+    },
+    {
+      "chat": "session-044",
+      "source_session_id": "sharegpt_MYN3Ghe_0",
+      "score": 9641.92546865626
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "ultrachat_366024",
+      "score": 9536.332773292952
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "cc021f81_2",
+      "score": 9529.008884289413
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "ultrachat_38246",
+      "score": 9401.830252736143
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "sharegpt_rLK6R8p_27",
+      "score": 9351.62902866992
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "bc5a8417",
+      "score": 9255.629189083711
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "4404a52a_1",
+      "score": 9243.938609565372
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "700c16e2_1",
+      "score": 9238.364894963102
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "a79f1a04_1",
+      "score": 9233.676128613557
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "ultrachat_317048",
+      "score": 9167.355448449392
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "ultrachat_223836",
+      "score": 9154.291634938634
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "ultrachat_235023",
+      "score": 9116.111379525797
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "ultrachat_366521",
+      "score": 9101.49654668806
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "b1e06c1a",
+      "score": 9081.211970279284
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "10123b35_1",
+      "score": 9077.70680642596
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "69dc0888",
+      "score": 8985.154773522778
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "5fb3b5ac",
+      "score": 8979.748428365256
+    },
+    {
+      "chat": "session-043",
+      "source_session_id": "3478979b",
+      "score": 8946.186909003378
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "e4b80d3f",
+      "score": 8854.945809627003
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "32fbfe26_1",
+      "score": 8781.946571141374
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "10889cf0_1",
+      "score": 8726.651451342645
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "ultrachat_257446",
+      "score": 8475.837035944127
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "ultrachat_517182",
+      "score": 8294.680537538794
+    },
+    {
+      "chat": "session-042",
+      "source_session_id": "sharegpt_nuYnG53_0",
+      "score": 8226.234993031325
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "sharegpt_HQqRILS_0",
+      "score": 8052.189469587612
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "sharegpt_781f8jv_24",
+      "score": 7550.824238744655
+    },
+    {
+      "chat": "session-024",
+      "source_session_id": "sharegpt_QgPR6sN_15",
+      "score": 7484.260599013549
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "sharegpt_Q9HjD2H_0",
+      "score": 6990.274721347541
+    },
+    {
+      "chat": "session-031",
+      "source_session_id": "sharegpt_9ddQ0kX_0",
+      "score": 6973.85693853596
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "sharegpt_un8CRxg_15",
+      "score": 6843.518840620471
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "sharegpt_xv7JAIJ_0",
+      "score": 6378.3614441517875
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "71017276",
+  "question": "How many weeks ago did I meet up with my aunt and receive the crystal chandelier?",
+  "hypothesis": "I do not have access to your personal history or memories, so I cannot determine when you met your aunt or received the crystal chandelier.",
+  "conversation_id": "lme-nomem-ec23de7f42de43c7a35277b43df29764",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "4668bc12bf344e9dbcbb76cc56a19aec",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 44,
+    "total_tokens": 73,
+    "completion_tokens": 29,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.117,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

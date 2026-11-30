@@ -1,0 +1,10 @@
+{
+  "question_id": "0977f2af",
+  "hypothesis": "The provided memory does not contain information about a kitchen gadget you invested in before acquiring the Air Fryer.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "743fc4aa6b704c678f2448d47b971a33"
+}

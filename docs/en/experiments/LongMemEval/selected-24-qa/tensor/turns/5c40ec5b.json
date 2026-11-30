@@ -1,0 +1,17 @@
+{
+  "question_id": "5c40ec5b",
+  "question": "How many times have I met up with Alex from Germany?",
+  "hypothesis": "You have met up with Alex twice.",
+  "conversation_id": "lme-nomem-3f6c9639e8ce41269c863886acf8502b",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|fb1067a5a3a047c195ae34ab60b4371c|query|273fa3000dfe429e9036dea3fcb82c33",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 9,
+    "total_tokens": 47
+  },
+  "seconds": 1.329,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

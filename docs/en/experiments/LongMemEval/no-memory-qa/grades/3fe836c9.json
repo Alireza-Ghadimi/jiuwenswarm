@@ -1,0 +1,10 @@
+{
+  "question_id": "3fe836c9",
+  "hypothesis": "I cannot answer this question because the specific pre-approval amount and final sale price for the house were not provided in your prompt.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "b41f86c72cda429e8ffca113d3053eeb"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "3f1e9474",
+  "question": "Who did I have a conversation with about destiny?",
+  "hypothesis": "I do not have access to your personal history or past conversations, so I cannot know who you spoke with about destiny.",
+  "conversation_id": "lme-nomem-4f53b3a354314c7e9718c8cdfb403a88",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "609be130de7a43ecb9369be553cff8cd",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 61,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.995,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,56 @@
+{
+  "question": "How many rare items do I have in total?",
+  "case": "e3038f8c",
+  "evidence": [
+    {
+      "unit_id": "4b092d2c-6969-4f89-a3c6-41dafb328262",
+      "score": 0.18181818181818182,
+      "content": "The user has 12 rare figurines in their collection."
+    },
+    {
+      "unit_id": "35e8192b-dd36-4631-b6bb-dced00886aa0",
+      "score": 0.125,
+      "content": "The user owns 25 rare coins."
+    },
+    {
+      "unit_id": "eedbfd46-9e81-4cfb-a4ba-cc07e76b3b6d",
+      "score": 0.1,
+      "content": "The user has a background in social work."
+    },
+    {
+      "unit_id": "cd62e348-d9f6-4588-8007-bf87cc7d01cb",
+      "score": 0.09090909090909091,
+      "content": "The user has a collection of 57 rare records."
+    },
+    {
+      "unit_id": "f8805446-58b2-496b-bf68-ac4800844bb5",
+      "score": 0.09090909090909091,
+      "content": "The user owns a collection of 5 rare books."
+    },
+    {
+      "unit_id": "9eec464a-3b74-4393-9ca0-bb77cfcd4d9a",
+      "score": 0.09090909090909091,
+      "content": "The user is thinking of starting a rare book club with some friends who share the user's interest and is interested in book clubs and events in their area."
+    },
+    {
+      "unit_id": "59bf067b-81db-41d6-a351-80798b0a27dc",
+      "score": 0.07692307692307693,
+      "content": "The user is interested in relatable memes and funny animal videos."
+    },
+    {
+      "unit_id": "97d73cf9-475e-4f21-8bbf-ef7113ffd1d5",
+      "score": 0.07272727272727272,
+      "content": "On 2023-05-30, the user asked for more information about the Orphaned, the group of humans in the novel \"Diaspora\" who have chosen to abandon their physical bodies and exist solely in the virtual realm, specifically regarding their role in the story and their motivations."
+    },
+    {
+      "unit_id": "a9370a39-2c52-4775-8f77-9cc8ec3aa487",
+      "score": 0.07142857142857142,
+      "content": "The user is exploring monetization strategies for uncopyable QR codes, specifically considering applications in sensitive supply chains, high-value luxury items like Birkin bags, and collectible trading cards with value in video games or tabletop games."
+    },
+    {
+      "unit_id": "89e4474c-dd75-427e-ad08-8c7c822dd903",
+      "score": 0.07142857142857142,
+      "content": "The user is interested in exploring Delft's canals and museums."
+    }
+  ]
+}

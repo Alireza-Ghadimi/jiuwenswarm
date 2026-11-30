@@ -1,0 +1,10 @@
+{
+  "question_id": "129d1232",
+  "hypothesis": "I do not have access to your personal financial records or history, so I cannot determine the total amount of money you raised.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "bae973376276476f858909a06b1a88b6"
+}

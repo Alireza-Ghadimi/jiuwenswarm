@@ -1,0 +1,10 @@
+{
+  "question_id": "27016adc",
+  "hypothesis": "The renovation cost of $20,000 represents 10% of the $200,000 price of the rural property.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "7108c602cf2947d0880b0ae1011b74b8"
+}

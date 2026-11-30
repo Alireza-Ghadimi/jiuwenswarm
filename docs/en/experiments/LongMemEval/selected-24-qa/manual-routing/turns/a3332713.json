@@ -1,0 +1,17 @@
+{
+  "question_id": "a3332713",
+  "question": "What is the total amount I spent on gifts for my coworker and brother?",
+  "hypothesis": "You spent a total of $150 on gifts for your brother ($100) and your coworker ($50).",
+  "conversation_id": "lme-nomem-d4f9ab023b964c069dbbcf04b99979c8",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|d6c73244200545ea8baa1e4600a0a87e|query|1b012ddbc6ca4e8299283a6da752f54e",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 28,
+    "total_tokens": 70
+  },
+  "seconds": 2.283,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

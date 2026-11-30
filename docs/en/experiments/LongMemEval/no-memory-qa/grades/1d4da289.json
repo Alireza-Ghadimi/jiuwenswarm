@@ -1,0 +1,10 @@
+{
+  "question_id": "1d4da289",
+  "hypothesis": "Two-factor authentication typically combines something you know (like a password), something you have (such as a mobile phone for SMS codes or an authenticator app), and something you are (biometric data like a fingerprint or facial recognition).",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "311ed543e8354c659fd86e83e700d384"
+}

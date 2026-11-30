@@ -1,0 +1,13 @@
+{
+  "native_session": "9720d950e44548a8b17751af063caa5c",
+  "request_id": "memt|9720d950e44548a8b17751af063caa5c|query|b837c08171ff48bf948da22644148d97",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "f64ac44cac02e972924c669604d9080520c45f138af84604af4b0e02471ad436",
+  "memory_updated": false,
+  "input_tokens": 41,
+  "output_tokens": 9,
+  "answer": "You presented your poster at Harvard University.",
+  "finish_reason": "eos",
+  "prompt_sha256": "c5e81d7b9b70ee453fe9292e8ee0e08b68f52f55bac2a9a373c8aa82a294c701"
+}

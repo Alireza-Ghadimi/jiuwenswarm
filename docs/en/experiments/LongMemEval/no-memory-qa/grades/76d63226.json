@@ -1,0 +1,10 @@
+{
+  "question_id": "76d63226",
+  "hypothesis": "I cannot determine the size of your Samsung TV because you have not provided the specific model number or any details about the device.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "45b3ad1ac8524da9b5ca472b869d5d6c"
+}

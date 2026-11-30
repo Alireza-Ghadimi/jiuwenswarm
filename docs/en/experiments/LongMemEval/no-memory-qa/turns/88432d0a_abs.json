@@ -1,0 +1,19 @@
+{
+  "question_id": "88432d0a_abs",
+  "question": "How many times did I bake egg tarts in the past two weeks?",
+  "hypothesis": "I do not have access to your personal history or activities, so I cannot know how many times you baked egg tarts.",
+  "conversation_id": "lme-nomem-aa6f2d911eba40e2bd564d5d54bb70d8",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "cde880a84cc9407db6fdde4eb703825b",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 67,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.035,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

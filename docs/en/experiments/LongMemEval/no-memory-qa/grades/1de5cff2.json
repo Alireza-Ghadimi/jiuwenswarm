@@ -1,0 +1,10 @@
+{
+  "question_id": "1de5cff2",
+  "hypothesis": "The brand you are likely thinking of is **Gucci**, which has partnered with the Amazon Fund to source wild rubber for its sneakers and other products.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "9e2a5a1173ed46b19270b2864e3a64c6"
+}

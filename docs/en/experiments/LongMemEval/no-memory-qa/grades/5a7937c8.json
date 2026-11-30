@@ -1,0 +1,10 @@
+{
+  "question_id": "5a7937c8",
+  "hypothesis": "I do not have access to your personal schedule or activity logs, so I cannot determine how many days you spent participating in faith-related activities in December.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "8f56834baa7d49bb815a52ec01145c9a"
+}

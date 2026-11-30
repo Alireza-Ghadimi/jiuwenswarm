@@ -1,0 +1,56 @@
+{
+  "question": "How many years older is my grandma than me?",
+  "case": "157a136e",
+  "evidence": [
+    {
+      "unit_id": "f70df414-bff7-4b7a-b658-80bd275bcc77",
+      "score": 0.25,
+      "content": "The user is 32 years old."
+    },
+    {
+      "unit_id": "84ba964c-224d-4288-9ddb-ea701c11fe27",
+      "score": 0.2222222222222222,
+      "content": "The user's grandma is 75 years old and is described as energetic and sharp."
+    },
+    {
+      "unit_id": "bc799130-583c-4f84-83f8-1fc6d5772d2b",
+      "score": 0.15384615384615385,
+      "content": "The property the user is considering is zoned for agricultural use."
+    },
+    {
+      "unit_id": "1ab94d24-0247-4846-a869-7a20f918290c",
+      "score": 0.14285714285714285,
+      "content": "The user is a flexitarian."
+    },
+    {
+      "unit_id": "f682abd3-42f6-4a15-9bd1-f58f862fe417",
+      "score": 0.125,
+      "content": "The user is in their 30s."
+    },
+    {
+      "unit_id": "435a8c68-18bd-433d-ac3c-4cb64fdbc9c2",
+      "score": 0.125,
+      "content": "The user is an intermediate cook."
+    },
+    {
+      "unit_id": "69b76017-2085-488e-b7af-cb3517ccfa4e",
+      "score": 0.1111111111111111,
+      "content": "The user is not getting married soon."
+    },
+    {
+      "unit_id": "83961c74-f85d-48aa-909d-234393692b53",
+      "score": 0.1,
+      "content": "The user is interested in local volunteer opportunities."
+    },
+    {
+      "unit_id": "53042d51-22ea-4773-987e-1739ca8612f4",
+      "score": 0.1,
+      "content": "The user is interested in spoken word poetry."
+    },
+    {
+      "unit_id": "d09129ff-4db3-4571-ace4-75c7b939dd26",
+      "score": 0.09090909090909091,
+      "content": "The user is interested in events that involve music."
+    }
+  ]
+}

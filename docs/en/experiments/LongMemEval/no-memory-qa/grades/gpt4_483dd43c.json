@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_483dd43c",
+  "hypothesis": "I do not have access to your personal viewing history, so I cannot determine which show you started watching first.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "fcc25b46d9a64947b0f17b945302c92b"
+}

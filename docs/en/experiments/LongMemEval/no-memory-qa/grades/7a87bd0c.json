@@ -1,0 +1,10 @@
+{
+  "question_id": "7a87bd0c",
+  "hypothesis": "I do not have access to your personal history or daily logs, so I cannot determine how long you have been maintaining your tidying routine.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d6e5c7ef232b4cfdb9f7d8ee1457e5f2"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "b6019101",
+  "hypothesis": "I do not have access to your personal viewing history, so I cannot determine how many MCU films you watched in the last 3 months.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "3c6fd5fa6b3945b1a9f0085edaf36b08"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "e3038f8c",
+  "hypothesis": "You have 2 rare items in total.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "e3292abc7ff4417ab4398db5ac72acee"
+}

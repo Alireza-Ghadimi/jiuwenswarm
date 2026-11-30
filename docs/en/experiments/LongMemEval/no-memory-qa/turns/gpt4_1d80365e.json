@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_1d80365e",
+  "question": "How many days did I spend on my solo camping trip to Yosemite National Park?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal travel history or past conversations.",
+  "conversation_id": "lme-nomem-8bdd5520b68a4311952bfe26a36a07f6",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "00c83222359341e382ce64ce78f0da61",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "total_tokens": 63,
+    "completion_tokens": 21,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.808,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

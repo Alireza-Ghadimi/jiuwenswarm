@@ -1,0 +1,10 @@
+{
+  "question_id": "80ec1f4f_abs",
+  "hypothesis": "I do not have access to your personal calendar or activity history, so I cannot determine how many museums or galleries you visited in December.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "7140097b350b415982676911b434db2d"
+}

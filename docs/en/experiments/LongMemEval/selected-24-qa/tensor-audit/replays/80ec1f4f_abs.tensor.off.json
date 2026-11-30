@@ -1,0 +1,18 @@
+{
+  "question_id": "80ec1f4f_abs",
+  "tensor_case": "80ec1f4f_abs",
+  "tensor_sha256": "77944091a66ef9e83263a64eb7b8e367a20b5aad078209d2a19ba410f59e4297",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "a90376e27e644ffc805eed1429bc5160",
+  "request": "memt|a90376e27e644ffc805eed1429bc5160|query|b6a3464d3d9949c39b21e4793b71f79c",
+  "prompt_sha256": "51d99f88c8c600b5e8cd240a7335b6da0c00d9bfb5da7fc5d729e5ff12f20da3",
+  "input_ids_sha256": "72413a6967facaa62b399c109aec7edbafdb5229106ffacaa4a8368d9e5eef41",
+  "input_tokens": 38,
+  "answer": "I do not have access to your personal history or activity logs, so I cannot determine how many museums or galleries you visited in December.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

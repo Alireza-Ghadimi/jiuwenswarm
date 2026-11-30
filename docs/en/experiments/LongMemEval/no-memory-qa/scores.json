@@ -1,0 +1,72 @@
+{
+  "overall": {
+    "Overall": {
+      "correct": 46,
+      "total": 500
+    },
+    "Answerable": {
+      "correct": 17,
+      "total": 470
+    },
+    "Abstention": {
+      "correct": 29,
+      "total": 30
+    },
+    "knowledge-update": {
+      "correct": 8,
+      "total": 78
+    },
+    "multi-session": {
+      "correct": 13,
+      "total": 133
+    },
+    "single-session-assistant": {
+      "correct": 11,
+      "total": 56
+    },
+    "single-session-preference": {
+      "correct": 3,
+      "total": 30
+    },
+    "single-session-user": {
+      "correct": 5,
+      "total": 70
+    },
+    "temporal-reasoning": {
+      "correct": 6,
+      "total": 133
+    }
+  },
+  "selected": {
+    "Overall": {
+      "correct": 6,
+      "total": 24
+    },
+    "Answerable": {
+      "correct": 0,
+      "total": 18
+    },
+    "Abstention": {
+      "correct": 6,
+      "total": 6
+    },
+    "knowledge-update": {
+      "correct": 3,
+      "total": 9
+    },
+    "multi-session": {
+      "correct": 2,
+      "total": 8
+    },
+    "single-session-user": {
+      "correct": 1,
+      "total": 1
+    },
+    "temporal-reasoning": {
+      "correct": 0,
+      "total": 6
+    }
+  },
+  "macro": 0.10221306471306472,
+  "selected_macro": 0.3958333333333333
+}

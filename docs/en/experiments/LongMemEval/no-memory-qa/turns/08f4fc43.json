@@ -1,0 +1,19 @@
+{
+  "question_id": "08f4fc43",
+  "question": "How many days had passed between the Sunday mass at St. Mary's Church and the Ash Wednesday service at the cathedral?",
+  "hypothesis": "The number of days between a specific Sunday and the following Ash Wednesday varies each year, typically falling between 34 and 40 days depending on the date of Easter.",
+  "conversation_id": "lme-nomem-c1ba3e15aec64bad82e7da4a3eb368a1",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "aee88cffd20a4cc2b8c9c09302374a29",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 50,
+    "total_tokens": 86,
+    "completion_tokens": 36,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.354,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

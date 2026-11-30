@@ -1,0 +1,10 @@
+{
+  "question_id": "6a1eabeb",
+  "hypothesis": "Your personal best time in the charity 5K run was 27:12.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "35bc8deaad004d2f85f8ddf2ce896190"
+}

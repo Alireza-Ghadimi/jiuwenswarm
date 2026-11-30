@@ -1,0 +1,265 @@
+{
+  "case": "370a8ff4",
+  "question": "How many weeks had passed since I recovered from the flu when I went on my 10th jog outdoors?",
+  "category": "temporal-reasoning",
+  "abstention": false,
+  "candidates": 46,
+  "coefficients": [
+    -0.0392118577458029,
+    0.04718410313670171,
+    0.08777107001871379,
+    0.07791698517232636,
+    0.21350128665500281,
+    0.046020608324166185,
+    -0.006496422435167101,
+    0.1428357638054899,
+    0.17324416334422207,
+    0.2746490291880306
+  ],
+  "annotated": [
+    {
+      "chat": "session-019",
+      "source_session_id": "answer_61d1be50_1",
+      "score": 26113.648025909042,
+      "rank": 1
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "answer_61d1be50_2",
+      "score": 24359.999118370328,
+      "rank": 2
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-019",
+      "source_session_id": "answer_61d1be50_1",
+      "score": 26113.648025909042
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "answer_61d1be50_2",
+      "score": 24359.999118370328
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "4e77dbbe_5",
+      "score": 24109.03028520021
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "df53e1b7_2",
+      "score": 24050.587570799034
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "cfde748a",
+      "score": 23789.63070819353
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "sharegpt_JRQtEcd_115",
+      "score": 23773.020126344043
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "11c0b1c5",
+      "score": 23740.545404466913
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "2b4eaee0_1",
+      "score": 23721.89392221532
+    },
+    {
+      "chat": "session-046",
+      "source_session_id": "sharegpt_UbMVpdp_93",
+      "score": 23661.853020944396
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "1e227b64",
+      "score": 23156.035187776914
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "ultrachat_37291",
+      "score": 23107.906791109013
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "21a51dee_2",
+      "score": 23046.24787703293
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "8c64ce25_1",
+      "score": 22930.6630792655
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "dddce60a_2",
+      "score": 22828.480960091096
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "ultrachat_91702",
+      "score": 22747.3728223894
+    },
+    {
+      "chat": "session-042",
+      "source_session_id": "312267b7_3",
+      "score": 22680.534605396853
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "96b6e5e8_1",
+      "score": 22484.279143858977
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "ultrachat_120108",
+      "score": 22420.04411938592
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "9f8fa5e4_5",
+      "score": 22328.315787851978
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "d028f447",
+      "score": 22261.33530867916
+    },
+    {
+      "chat": "session-044",
+      "source_session_id": "ultrachat_26182",
+      "score": 22248.36636431514
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "7b80b4df",
+      "score": 22047.761160532715
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "sharegpt_gVwWKqg_0",
+      "score": 21775.256069899144
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "2670eeb0",
+      "score": 21585.724503095083
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "ultrachat_98824",
+      "score": 21374.8487957717
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "ultrachat_251718",
+      "score": 21369.433113427003
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "31d5ad91_1",
+      "score": 21344.971213856843
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "sharegpt_SaUokxc_63",
+      "score": 21305.20884311883
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "sharegpt_E0YL5SX_145",
+      "score": 21267.506501430205
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "sharegpt_acEa715_0",
+      "score": 21177.970869730656
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "ultrachat_137024",
+      "score": 21103.54877357432
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "sharegpt_0yi1vIi_11",
+      "score": 21071.742651774723
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "ultrachat_7849",
+      "score": 20954.95444194372
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "sharegpt_h54rlZ6_0",
+      "score": 20898.144089493882
+    },
+    {
+      "chat": "session-031",
+      "source_session_id": "ultrachat_284852",
+      "score": 20697.639486814565
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "sharegpt_dcwtxHS_0",
+      "score": 20296.947274076265
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "ultrachat_198585",
+      "score": 20259.334256476628
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "sharegpt_FqTAFoB_9",
+      "score": 20234.61663530877
+    },
+    {
+      "chat": "session-024",
+      "source_session_id": "sharegpt_rolT4Nz_28",
+      "score": 20149.313139211143
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "ultrachat_101945",
+      "score": 20073.924443240925
+    },
+    {
+      "chat": "session-045",
+      "source_session_id": "sharegpt_iPtGMPH_0",
+      "score": 19575.84991005411
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "sharegpt_jGPXxpI_17",
+      "score": 19542.49922738309
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "ultrachat_253579",
+      "score": 19269.083492925314
+    },
+    {
+      "chat": "session-043",
+      "source_session_id": "sharegpt_K6HY8Q4_63",
+      "score": 19173.28291601748
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "ultrachat_178766",
+      "score": 17955.187702636737
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "sharegpt_JkTtk4X_0",
+      "score": 13034.627516586375
+    }
+  ]
+}

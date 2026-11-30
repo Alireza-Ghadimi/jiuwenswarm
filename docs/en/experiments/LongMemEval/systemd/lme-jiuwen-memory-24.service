@@ -1,0 +1,17 @@
+[Unit]
+Description=Build 24 isolated Jiuwen Memory stores and answer from SDK retrieval
+After=lme-chat-model.service
+Wants=lme-chat-model.service
+ConditionPathExists=!%h/Documents/LongMemEval/jiuwen-memory-24/answers.jsonl
+
+[Service]
+Type=exec
+WorkingDirectory=%h/Documents/LongMemEval/jiuwen-memory-24
+ExecStartPre=/usr/bin/curl --fail --silent --retry 120 --retry-all-errors --retry-delay 5 --output /dev/null http://127.0.0.1:30000/health
+TimeoutStartSec=15min
+ExecStart=%h/.cache/mem-jiuwen/swarm-venv/bin/python -u worker.py
+Restart=on-failure
+RestartSec=60
+
+[Install]
+WantedBy=default.target

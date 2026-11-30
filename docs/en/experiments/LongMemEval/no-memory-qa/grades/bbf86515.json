@@ -1,0 +1,10 @@
+{
+  "question_id": "bbf86515",
+  "hypothesis": "I cannot answer this question because the specific dates for the 'Rack Fest' and 'Turbocharged Tuesdays' events, as well as your participation details, are not provided in the context.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "9f36bacab7ca443c9ac19448bb55cb19"
+}

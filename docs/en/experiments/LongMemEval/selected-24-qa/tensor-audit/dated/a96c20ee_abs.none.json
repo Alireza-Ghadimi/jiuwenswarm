@@ -1,0 +1,17 @@
+{
+  "question_id": "a96c20ee_abs",
+  "tensor_case": "a96c20ee_abs",
+  "tensor_sha256": "bce47bf5e779e9720509952bba836242c1965c906ed0ace19bd74675f8810ff0",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "eccee417819e4944a35677aa03694746",
+  "request": "memt|eccee417819e4944a35677aa03694746|query|5c32d169e91d4d94a21ace2c65dcfafa",
+  "prompt_sha256": "226f999680422ceba4268b9c77b0b70bceac6b8239cb4a67ed9869b68856b431",
+  "input_ids_sha256": "6f496fdf5235a3b6e3727a4b5001dccc6f9aeaa931722ac605ceb46c93f568fa",
+  "input_tokens": 85,
+  "answer": "I do not have access to your personal chat history or memory of past interactions, so I cannot determine where you presented your poster.",
+  "finish_reason": "eos"
+}

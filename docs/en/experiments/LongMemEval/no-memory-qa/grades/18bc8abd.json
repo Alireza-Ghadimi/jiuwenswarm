@@ -1,0 +1,10 @@
+{
+  "question_id": "18bc8abd",
+  "hypothesis": "I do not have access to your personal thoughts or preferences, so I cannot know which BBQ sauce you are currently obsessed with.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "f89e16d1693c4dc0b7164e25f076fc10"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "6ade9755",
+  "hypothesis": "You can take yoga classes at local studios, gyms, community centers, or online through various platforms and apps.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "49505b7662b145709edff542a03f773e"
+}

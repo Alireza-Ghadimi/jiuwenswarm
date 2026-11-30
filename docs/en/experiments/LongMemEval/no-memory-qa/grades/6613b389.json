@@ -1,0 +1,10 @@
+{
+  "question_id": "6613b389",
+  "hypothesis": "The question cannot be answered because it lacks specific context or data regarding Rachel's engagement date and the anniversary date.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "88224f4f03fb49569b52716c03dc9e0e"
+}

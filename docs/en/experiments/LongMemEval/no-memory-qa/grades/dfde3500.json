@@ -1,0 +1,10 @@
+{
+  "question_id": "dfde3500",
+  "hypothesis": "I do not have access to your personal schedule or past interactions, so I cannot know when you met with your tutor Juan.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "37ed910059094b859b7cb1c546f4566a"
+}

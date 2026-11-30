@@ -1,0 +1,10 @@
+{
+  "question_id": "c7dc5443",
+  "hypothesis": "I do not have access to your personal information or specific league records, so please check your league's official website or contact the league administrator for your current standing.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "deab2a72145140a89b7c4d4f660a16f0"
+}

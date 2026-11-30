@@ -1,0 +1,18 @@
+{
+  "question_id": "0db4c65d",
+  "tensor_case": "0db4c65d",
+  "tensor_sha256": "339745231b0b17a718b5a91e389f9b44babdf0e0b4d95da8b93bd5713e22eb9a",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "299ac2ae1ecb4deb93e80a369b3b61bb",
+  "request": "memt|299ac2ae1ecb4deb93e80a369b3b61bb|query|a6764ec53a574257ab8a7701c1154474",
+  "prompt_sha256": "504981be310226c55a66edec3621b645daac47f18cc6fb928b4cbde381b7be30",
+  "input_ids_sha256": "174253c838dd8701a9e96db52bd7518207ae0217c4094fbc6c1a97bbcf9c52a7",
+  "input_tokens": 73,
+  "answer": "It is impossible to answer this question because the specific dates for when you finished reading the book and when you attended the event are not provided.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

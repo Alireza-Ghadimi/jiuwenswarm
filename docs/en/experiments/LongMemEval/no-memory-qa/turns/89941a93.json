@@ -1,0 +1,19 @@
+{
+  "question_id": "89941a93",
+  "question": "How many bikes do I currently own?",
+  "hypothesis": "I do not have access to your personal information or physical possessions, so I cannot know how many bikes you own.",
+  "conversation_id": "lme-nomem-d4bf3f19ee284336b0dfe28e8c647560",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "54e60f3b29e04700bfa6b1071e42160c",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 34,
+    "total_tokens": 58,
+    "completion_tokens": 24,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.923,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

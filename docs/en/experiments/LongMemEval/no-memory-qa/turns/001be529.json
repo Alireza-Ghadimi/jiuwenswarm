@@ -1,0 +1,19 @@
+{
+  "question_id": "001be529",
+  "question": "How long did I wait for the decision on my asylum application?",
+  "hypothesis": "I do not have access to your personal records or case history, so I cannot determine how long you waited for your asylum decision.",
+  "conversation_id": "lme-nomem-d00e32fd44f94c919ab53825bbebcd98",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "1b04e43f70c74d4bbcfb7ebfd9a7f78f",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 66,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.066,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "6aeb4375_abs",
+  "hypothesis": "You have tried one Italian restaurant in your city, which is the one you have been meaning to try that is known for its chicken tikka masala.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "f289da4072d042f7a56f401c1156202f"
+}

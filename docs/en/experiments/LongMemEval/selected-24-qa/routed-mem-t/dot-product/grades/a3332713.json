@@ -1,0 +1,10 @@
+{
+  "question_id": "a3332713",
+  "hypothesis": "The provided conversation does not contain any information regarding gifts purchased for a coworker or a brother, so the total amount spent cannot be determined.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "efeaa5af851a47668b1b51e4a85539e1"
+}

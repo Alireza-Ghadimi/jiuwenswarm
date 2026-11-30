@@ -1,0 +1,19 @@
+{
+  "question_id": "3fdac837",
+  "question": "What is the total number of days I spent in Japan and Chicago?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal travel history or records.",
+  "conversation_id": "lme-nomem-c2015905bae04209a370caede493e472",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "55a714e52b9d481999ff38e88d1a077d",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 40,
+    "total_tokens": 60,
+    "completion_tokens": 20,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.799,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

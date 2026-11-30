@@ -1,0 +1,19 @@
+{
+  "question_id": "58ef2f1c",
+  "question": "When did I volunteer at the local animal shelter's fundraising dinner?",
+  "hypothesis": "I do not have access to your personal history or schedule, so I cannot know when you volunteered at the local animal shelter's fundraising dinner.",
+  "conversation_id": "lme-nomem-640329e450654d36928038889be03084",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "65a60b422ae248efb688185e300ea793",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 68,
+    "completion_tokens": 29,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.077,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

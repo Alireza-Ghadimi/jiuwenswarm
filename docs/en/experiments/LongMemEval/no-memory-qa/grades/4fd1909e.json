@@ -1,0 +1,10 @@
+{
+  "question_id": "4fd1909e",
+  "hypothesis": "I do not have access to your personal history or past events, so I cannot know where you attended an Imagine Dragons concert.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a1facd8e8f054571ad9f74620a68910b"
+}

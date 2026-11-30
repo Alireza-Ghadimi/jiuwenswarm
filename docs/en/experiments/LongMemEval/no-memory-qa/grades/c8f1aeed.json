@@ -1,0 +1,10 @@
+{
+  "question_id": "c8f1aeed",
+  "hypothesis": "You did not mention a specific state in our previous conversation, as this is the start of our current interaction.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "f41adc8c1430497096ee980912cdc838"
+}

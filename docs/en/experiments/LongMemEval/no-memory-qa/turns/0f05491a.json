@@ -1,0 +1,19 @@
+{
+  "question_id": "0f05491a",
+  "question": "How many stars do I need to reach the gold level on my Starbucks Rewards app?",
+  "hypothesis": "You need 300 stars to reach the Gold level on the Starbucks Rewards app.",
+  "conversation_id": "lme-nomem-c84e46ea5b7848729f768d4c3eeaa8b5",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "a47ae8c35e064523a36b6c3b3c133a84",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 43,
+    "total_tokens": 62,
+    "completion_tokens": 19,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.766,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

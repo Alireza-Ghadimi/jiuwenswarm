@@ -1,0 +1,56 @@
+{
+  "question": "How many times have I met up with Alex from Germany?",
+  "case": "5c40ec5b",
+  "evidence": [
+    {
+      "unit_id": "843b8327-8e57-48c2-b7e0-10faccb14bbe",
+      "score": 0.24242424242424243,
+      "content": "On 2023-09-30, the user is planning to meet up with their friend Alex from Germany in Berlin to catch up, having met up twice before."
+    },
+    {
+      "unit_id": "f031535e-3940-4f50-b62a-2a02f4501036",
+      "score": 0.18181818181818182,
+      "content": "The user is buying a home with partner Alex."
+    },
+    {
+      "unit_id": "87227845-3ab5-4404-8c2a-e8635dc4456d",
+      "score": 0.12,
+      "content": "On 2023-08-11, the user planned to meet up with Alex in the user's city for work."
+    },
+    {
+      "unit_id": "5eac1083-b64b-4aa6-ba22-91387adfb743",
+      "score": 0.11764705882352941,
+      "content": "The user met Alex from Germany at a music festival a few weeks ago (around 2023-07-28) and bonded over a shared love of indie rock music."
+    },
+    {
+      "unit_id": "bc014fc1-64a3-454f-9e70-71bc81518955",
+      "score": 0.08695652173913043,
+      "content": "On 2023-08-11, the user plans to attend a concert with Alex when he is in town."
+    },
+    {
+      "unit_id": "dec3c18e-e354-4092-973f-9089958f2292",
+      "score": 0.06451612903225806,
+      "content": "The user believes it should be a given from the start for companies to provide benefits and opportunities, rather than up to employees to fight for better benefits."
+    },
+    {
+      "unit_id": "39f2d35a-f336-4330-825c-55aab0e4ce60",
+      "score": 0.058823529411764705,
+      "content": "The user has a niece who is 5 years old and loves playing with dolls."
+    },
+    {
+      "unit_id": "7fe14931-9a40-42f6-b2fb-8d3adcf6c38c",
+      "score": 0.05714285714285714,
+      "content": "On 2023-08-15, the user asked the assistant to explain how to address plumbing and electrical issues from the inspection report and what credit to expect from the seller."
+    },
+    {
+      "unit_id": "1110accb-8305-41eb-9ce6-5a3e6806fe63",
+      "score": 0.05555555555555555,
+      "content": "The user loves the idea of using different textures and patterns with the same color family."
+    },
+    {
+      "unit_id": "9b86493c-a143-4012-854f-2f02189974a6",
+      "score": 0.05405405405405406,
+      "content": "On 2023-08-02, the user asked the assistant to summarize a transcript from an NJ PBS segment in 200 words and print a list of three interesting quotes from the transcript."
+    }
+  ]
+}

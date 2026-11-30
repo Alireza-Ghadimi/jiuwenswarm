@@ -1,0 +1,10 @@
+{
+  "question_id": "6456829e",
+  "hypothesis": "I cannot answer this question because you have not provided any information about the number of plants you initially planted.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "03bd669ccdc842f4bf43164b9b7a4abe"
+}

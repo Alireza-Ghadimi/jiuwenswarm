@@ -1,0 +1,10 @@
+{
+  "question_id": "ba61f0b9",
+  "hypothesis": "I do not have access to your personal employment history or specific organizational charts, so I cannot determine the number of women on Rachel's team.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "f2d7d426f4ac4c2d9da00df052a16943"
+}

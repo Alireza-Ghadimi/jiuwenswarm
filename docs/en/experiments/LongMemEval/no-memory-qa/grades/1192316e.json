@@ -1,0 +1,10 @@
+{
+  "question_id": "1192316e",
+  "hypothesis": "The question cannot be answered because the specific duration for getting ready and commuting is not provided in the prompt.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "773a8117bbd64423b250f3b96675598d"
+}

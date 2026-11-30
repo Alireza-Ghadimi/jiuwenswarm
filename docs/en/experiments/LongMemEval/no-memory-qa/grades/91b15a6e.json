@@ -1,0 +1,10 @@
+{
+  "question_id": "91b15a6e",
+  "hypothesis": "I cannot provide a specific minimum amount because you have not provided the current market values, condition, or appraisal details for the vintage diamond necklace and the antique vanity.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "266524d3c84e4e4483a419b767699095"
+}

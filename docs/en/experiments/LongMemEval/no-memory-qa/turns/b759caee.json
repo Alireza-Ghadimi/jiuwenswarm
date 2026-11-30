@@ -1,0 +1,19 @@
+{
+  "question_id": "b759caee",
+  "question": "I was looking back at our previous conversation about buying unique engagement rings directly from designers. Can you remind me of the Instagram handle of the UK-based designer who works with unusual gemstones?",
+  "hypothesis": "I do not have access to your previous conversation history, so I cannot recall the specific Instagram handle you were referring to.",
+  "conversation_id": "lme-nomem-22ad7faf6f9246699420d1072f444a44",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "95c1d39e41c140d28e7780c5e2060424",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 63,
+    "total_tokens": 88,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.99,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

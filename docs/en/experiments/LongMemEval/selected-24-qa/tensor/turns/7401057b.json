@@ -1,0 +1,17 @@
+{
+  "question_id": "7401057b",
+  "question": "How many free night's stays can I redeem at any Hilton property with my accumulated points?",
+  "hypothesis": "The number of free night's stays you can redeem depends on the specific Hilton property and room type, as points are required per night rather than a fixed number of stays, and you can redeem points for any number of nights as long as you have sufficient points in your account.",
+  "conversation_id": "lme-nomem-98ee1a40184f4b9781a948b753cb980c",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|86f82f1840914e5fb0269baf0dd1cea0|query|6c675ef4f09c4f36951e379fe16b3fb0",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 44,
+    "completion_tokens": 56,
+    "total_tokens": 100
+  },
+  "seconds": 3.096,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

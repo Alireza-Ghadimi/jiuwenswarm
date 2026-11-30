@@ -1,0 +1,10 @@
+{
+  "question_id": "07741c44",
+  "hypothesis": "You should initially keep your old sneakers in a clean, dry place away from direct sunlight, such as a closet or storage box, to prevent damage and preserve their condition.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "51d732a1a48443bd858d292e106879f9"
+}

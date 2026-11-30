@@ -1,0 +1,8 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "answer": "You attended the Seattle International Film Festival (SIFF) on June 1, 2021. As of today, October 2, 2021, that was approximately 4 months ago.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "7299bcdba33c41aea8da441c7d489be6"
+}

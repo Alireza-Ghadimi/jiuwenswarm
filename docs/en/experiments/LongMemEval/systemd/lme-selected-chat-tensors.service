@@ -1,0 +1,10 @@
+[Unit]
+Description=Build one isolated MemT tensor per chat in the selected 24 LongMemEval cases
+StartLimitIntervalSec=0
+
+[Service]
+Type=exec
+WorkingDirectory=%h/Documents/LongMemEval/selected-24-chat-tensors
+ExecStart=%h/.cache/mem-jiuwen/memt-venv/bin/python -u %h/Documents/LongMemEval/selected-24-chat-tensors/digest_chats.py
+Restart=on-failure
+RestartSec=45

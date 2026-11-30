@@ -1,0 +1,10 @@
+{
+  "question_id": "a3838d2b",
+  "hypothesis": "I do not have access to your personal history or schedule, so I cannot determine how many charity events you participated in before the 'Run for the Cure' event.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "c4582322db73469e9ee2a5323c0a2adb"
+}

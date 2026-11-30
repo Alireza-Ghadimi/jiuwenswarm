@@ -1,0 +1,10 @@
+{
+  "question_id": "4b24c848",
+  "hypothesis": "I do not have access to your personal purchase history or account information, so I cannot determine how many tops you have bought from H&M.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d0ec1c8054234b4cad2a8fbaca0467d1"
+}

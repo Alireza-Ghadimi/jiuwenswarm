@@ -1,0 +1,10 @@
+{
+  "question_id": "6a27ffc2",
+  "hypothesis": "I do not have access to your personal viewing history or account data, so I cannot determine how many of Corey Schafer's videos you have completed.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "bfced2b2847e4f36995680285d5b4dd4"
+}

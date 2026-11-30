@@ -1,0 +1,10 @@
+{
+  "question_id": "09d032c9",
+  "hypothesis": "To improve your phone's battery life, reduce screen brightness, disable background app refresh, and enable battery saver mode.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "395f35270d0a482d8a2adec9306cd090"
+}

@@ -1,0 +1,56 @@
+{
+  "question": "How many months ago did I attend the Seattle International Film Festival?",
+  "case": "gpt4_6dc9b45b",
+  "evidence": [
+    {
+      "unit_id": "49366566-b56f-4f25-9d6d-01b9e20814d0",
+      "score": 0.2777777777777778,
+      "content": "The user disagrees with the statement that the freer the market, the freer the people."
+    },
+    {
+      "unit_id": "f3a5a4f0-41a0-4c6a-9537-b086b28974ca",
+      "score": 0.2,
+      "content": "The user likes the idea of using the back of the door for storage in the bathroom cabinets."
+    },
+    {
+      "unit_id": "f56a5747-5994-46f6-843d-3e63a96c44b9",
+      "score": 0.18518518518518517,
+      "content": "On 2021-05-18, the user stated that the businessperson and the manufacturer are more important than the writer and the artist."
+    },
+    {
+      "unit_id": "87166b10-b8ec-4fcd-9453-8e6b0806e4ff",
+      "score": 0.16666666666666666,
+      "content": "The user has owned the Garmin Venu for 3 months."
+    },
+    {
+      "unit_id": "7a2298b5-f31b-45de-b99d-059878968864",
+      "score": 0.16666666666666666,
+      "content": "On 2021-06-01, the user asked the assistant where the sun is."
+    },
+    {
+      "unit_id": "a5739773-46f4-4ae7-ba75-6fc934f18be0",
+      "score": 0.14893617021276595,
+      "content": "On 2021-06-01, the user attended the Seattle International Film Festival (SIFF) for a week, watched 8 films, sat in on a panel discussion about film distribution and marketing, and saw the film \"Coda\"."
+    },
+    {
+      "unit_id": "5d2cccab-95fa-42fd-8ef0-b9e8217b8c42",
+      "score": 0.13636363636363635,
+      "content": "The user strongly disagrees with the statement that the death penalty should be an option for the most serious crimes."
+    },
+    {
+      "unit_id": "9af23a21-6b11-4907-8377-14a9c87824b9",
+      "score": 0.13333333333333333,
+      "content": "The user likes the idea of the Scavenger Hunt route for morning walks."
+    },
+    {
+      "unit_id": "e6d24adb-bf94-436f-bc8a-14d281e286e2",
+      "score": 0.13333333333333333,
+      "content": "The user disagrees with the statement that the rich are too highly taxed."
+    },
+    {
+      "unit_id": "5145dda7-101e-4181-a10d-3dace7c82118",
+      "score": 0.125,
+      "content": "On 2021-05-19, the user asked how the Roaring Twenties impacted the development of American theater and film."
+    }
+  ]
+}

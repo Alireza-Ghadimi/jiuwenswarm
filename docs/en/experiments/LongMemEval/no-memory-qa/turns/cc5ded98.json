@@ -1,0 +1,19 @@
+{
+  "question_id": "cc5ded98",
+  "question": "How much time do I dedicate to coding exercises each day?",
+  "hypothesis": "The amount of time you should dedicate to coding exercises each day varies based on your experience level and goals, but a common recommendation for consistent progress is between 30 minutes to 2 hours.",
+  "conversation_id": "lme-nomem-7d1c55a79107464792deb88bb43d55cb",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "8c3c3fd1ef204a09b92f02f42e0adc8d",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 38,
+    "total_tokens": 78,
+    "completion_tokens": 40,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.48,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

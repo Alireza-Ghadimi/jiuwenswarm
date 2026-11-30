@@ -1,0 +1,10 @@
+{
+  "question_id": "07b6f563",
+  "hypothesis": "Useful phone accessories include a protective case and screen protector for durability, a portable power bank for extended battery life, and a car mount for safe hands-free navigation.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "5dc9d382a0e54ac8868fc1e0113e7b7f"
+}

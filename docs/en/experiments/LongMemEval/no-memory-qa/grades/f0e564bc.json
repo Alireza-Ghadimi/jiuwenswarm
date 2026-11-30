@@ -1,0 +1,10 @@
+{
+  "question_id": "f0e564bc",
+  "hypothesis": "I cannot answer this question because you have not provided the specific amounts spent on the designer handbag and high-end skincare products.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "684c01a9b15b414482f9d8f662a58a7a"
+}

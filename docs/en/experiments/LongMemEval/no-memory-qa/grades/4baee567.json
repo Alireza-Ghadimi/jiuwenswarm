@@ -1,0 +1,10 @@
+{
+  "question_id": "4baee567",
+  "hypothesis": "The Kansas City Chiefs have played the Jacksonville Jaguars once at Arrowhead Stadium, during the 2018 NFL season.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "f3d0d4f1169b4b51ba50a4ee0b88e7d4"
+}

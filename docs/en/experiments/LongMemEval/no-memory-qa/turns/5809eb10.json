@@ -1,0 +1,19 @@
+{
+  "question_id": "5809eb10",
+  "question": "I'm looking back at our previous conversation about the Bajimaya v Reward Homes Pty Ltd case. Can you remind me what year the construction of the house began?",
+  "hypothesis": "The construction of the house in the *Bajimaya v Reward Homes Pty Ltd* case began in 2014.",
+  "conversation_id": "lme-nomem-ea0a3826208541cab1871b4c47bae9c2",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "116bc05b7e0f497381a0b1d0618e565f",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 59,
+    "total_tokens": 87,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.092,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

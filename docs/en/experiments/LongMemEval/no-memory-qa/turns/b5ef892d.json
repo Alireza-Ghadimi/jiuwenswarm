@@ -1,0 +1,19 @@
+{
+  "question_id": "b5ef892d",
+  "question": "How many days did I spend on camping trips in the United States this year?",
+  "hypothesis": "I do not have access to your personal travel history or calendar, so I cannot determine how many days you spent camping in the United States this year.",
+  "conversation_id": "lme-nomem-e5ec79f913bf4101941cc544e2097283",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "c8f109c692444ec0b1982b72aea32eb8",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "total_tokens": 73,
+    "completion_tokens": 31,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.2,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "0e4e4c46",
+  "hypothesis": "I do not have access to your personal game history or account data, so I cannot determine your highest score in Ticket to Ride.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "8532b9c6ef374b2e87c6718ef254318c"
+}

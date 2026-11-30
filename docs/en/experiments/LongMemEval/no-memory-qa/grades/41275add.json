@@ -1,0 +1,10 @@
+{
+  "question_id": "41275add",
+  "hypothesis": "I do not have access to your previous conversation history, so I cannot recall the specific Mayo Clinic video we discussed, but I recommend searching the Mayo Clinic YouTube channel for \"ergonomics\" or \"posture\" to find their official educational content.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "ce8b413ee230408daeb79ffee973e6b2"
+}

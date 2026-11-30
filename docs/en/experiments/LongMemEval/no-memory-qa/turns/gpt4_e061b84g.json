@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_e061b84g",
+  "question": "I mentioned participating in a sports event two weeks ago. What was the event?",
+  "hypothesis": "I do not have access to your past conversations or personal history, so I cannot recall the specific sports event you mentioned two weeks ago.",
+  "conversation_id": "lme-nomem-afa1d9512a5a4c55ba18f4b19904b275",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "572666afcfe84af8b4442b0912b1fecc",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "total_tokens": 70,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.08,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

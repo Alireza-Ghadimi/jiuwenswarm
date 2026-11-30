@@ -1,0 +1,10 @@
+{
+  "question_id": "42ec0761",
+  "hypothesis": "I do not have access to your personal belongings or inventory, so I cannot confirm whether you have a spare screwdriver. You will need to check your own tools or purchase one if you do not have one.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "e0b7fab4197d4a4e97ab9fab1e21c174"
+}

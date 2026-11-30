@@ -1,0 +1,19 @@
+{
+  "question_id": "1568498a",
+  "question": "I'm looking back at our previous chess game and I was wondering, what was the move you made after 27. Kg2 Bd5+?",
+  "hypothesis": "I cannot answer this question because I do not have access to your previous game history or memory of past interactions.",
+  "conversation_id": "lme-nomem-3f4e91d8dbe6475a9ec8e1c82335d377",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "d35f633ddacb401daf50a34d7fbb49be",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 57,
+    "total_tokens": 80,
+    "completion_tokens": 23,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.914,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "982b5123",
+  "hypothesis": "I do not have access to your personal booking history or private data, so I cannot determine when you booked your Airbnb.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "185c5a092cb04fd7befc7783d80f62d7"
+}

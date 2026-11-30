@@ -1,0 +1,19 @@
+{
+  "question_id": "dcfa8644",
+  "question": "How many days had passed since I bought my Adidas running shoes when I realized one of the shoelaces on my old Converse sneakers had broken?",
+  "hypothesis": "The question cannot be answered because the dates of purchase for the Adidas shoes and the realization of the broken shoelace are not provided.",
+  "conversation_id": "lme-nomem-a4ca3895ac214bda84de9d51267749c7",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "5c8048e42b614852b749f3b55b9728fc",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 56,
+    "total_tokens": 84,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.093,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

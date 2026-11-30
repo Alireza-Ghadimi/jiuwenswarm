@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_b5700ca9",
+  "question": "How many days ago did I attend the Maundy Thursday service at the Episcopal Church?",
+  "hypothesis": "I do not have access to your personal schedule or attendance records, so I cannot determine when you attended that service.",
+  "conversation_id": "lme-nomem-a81e40d7cc4a48c9aea50a3a776f3b25",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "682632ffdb3f4807adce39bb4fb52a1a",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 43,
+    "total_tokens": 67,
+    "completion_tokens": 24,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.944,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "question": "How many months ago did I attend the Seattle International Film Festival?",
+  "hypothesis": "I do not have access to your personal history or attendance records, so I cannot determine when you attended the Seattle International Film Festival.",
+  "conversation_id": "lme-nomem-9d88f01563f94e658627ef673c83f721",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "261c2116f6e34735b7af8bbf9a3a2e38",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 66,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.003,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

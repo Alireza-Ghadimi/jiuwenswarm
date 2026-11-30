@@ -1,0 +1,13 @@
+{
+  "native_session": "3f97c9ed895b4d0ca650eadedfcd99c4",
+  "request_id": "memt|3f97c9ed895b4d0ca650eadedfcd99c4|query|140824bdaf344d70ad485b629d402209",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "815ba17c30269c40cfd7cdd96c618d753b375478741449a5b556bbc2de10e94f",
+  "memory_updated": false,
+  "input_tokens": 38,
+  "output_tokens": 17,
+  "answer": "The provided conversation does not contain information about any museum or gallery visits in December.",
+  "finish_reason": "eos",
+  "prompt_sha256": "51d99f88c8c600b5e8cd240a7335b6da0c00d9bfb5da7fc5d729e5ff12f20da3"
+}

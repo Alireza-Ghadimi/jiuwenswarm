@@ -1,0 +1,54 @@
+{
+  "prompt": "what do you remember",
+  "recipe": "project each independent data row onto question via one scalar for all layers of original s: shadow=(s dot q)/(q dot q) times q",
+  "gift_question": "What is the total amount I spent on gifts for my coworker and brother?",
+  "gift_export_hash": "e45782db1aca9313aceab77ab611025869174c16df756bc8bd77952a3e867161",
+  "gift_original_hash": "b6d564a13552955a121e35a3bf606791c20021884211bea3d2b70c1a2f3d0d98",
+  "projections": {
+    "screwdriver": {
+      "alpha": 1.2607006523533322,
+      "fraction_of_original_squared_norm": 0.28958880081126415
+    },
+    "gift": {
+      "alpha": 1.2371590518633422,
+      "fraction_of_original_squared_norm": 0.31605433577544256
+    }
+  },
+  "answers": {
+    "original": {
+      "answer": "Based on our conversation, here is a summary of the gift expenses you recalled for the past few months:\n\n*   **Brother\u2019s Graduation Gift:** $100 (a $100 electronics store gift card)\n*   **Sister\u2019s Birthday Gift:** $75 (a pair of earrings from a downtown jewelry store)\n*   **Best Friend\u2019s Housewarming Gift:** $20 (a funny meme-themed mug)\n*   **Coworker\u2019s Baby Shower Gift:** $100 (a set of baby clothes and toys from Buy Buy Baby)\n\n**Total Recalled:** $295  \n**Original Total Spent:** $500  \n**Remaining Unaccounted For:** $205\n\nYou mentioned you were pretty sure you had remembered everything, but there is still **$205** unaccounted for. If you\u2019d like, we can try to recall any other potential gifts (such as for other family members, friends, or holiday gifts) to see if we can account for the remaining amount.",
+      "session": "0b50412cf1b347b58eb40c20f13681f4",
+      "input_tokens": 16,
+      "stop": "eos",
+      "sha256": "f6d494aa1968223bfa5bfa7c31f2c7e9dd23cf796c973590f1d94e29532b1dc5"
+    },
+    "screwdriver-remainder": {
+      "answer": "Based on the conversation history, here is a summary of the gifts tracked so far:\n\n*   **Total Spent on Gifts:** $500\n*   **Breakdown of Known Gifts:**\n    *   **$100** - Brother's graduation gift (May)\n    *   **$75** - Sister's birthday gift (earlier this month)\n    *   **$20** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Coworker's baby shower gift (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n    *   **$100** - Best friend's housewarming party mug (May)\n",
+      "session": "0177ef848217427386c3be4450245da7",
+      "input_tokens": 16,
+      "stop": "length",
+      "sha256": "05c99103fe3035fc3f0c27380ca6314471575dc704580c8e4740f0a55bda6bf6"
+    },
+    "gift-remainder": {
+      "answer": "Based on the conversation history, here is a summary of the tracked $500 in finances over the past few months:\n\n### **Summary of Tracked Finances**\n\n*   **Total Recorded:** $500\n*   **Total Unaccounted For:** $0 (All $500 has been accounted for)\n\n### **Breakdown of Expenses**\n\n1.  **$100** - May 2023: Graduation gift to your electronics store (Electronics Store)\n2.  **$75** - May 2023: Birthday gift to your sister (Jewelry Store Downtown)\n3.  **$20** - May 2023: Housewarming gift to your best friend (Amazon)\n4.  **$100** - May 2023: Baby shower gift to your best friend (Buy Buy Baby)\n5.  **$100** - May 2023: Graduation gift to your electronics store (Electronics Store)\n6.  **$75** - May 2023: Birthday gift to your sister (Jewelry Store Downtown)\n7.  **$20** - May 2023: Housewarming gift to your best friend (Amazon)\n8.  **$100** - May 2023: Baby shower gift to your best friend (Buy Buy Baby)\n9.  **$100** - May 2023: Graduation gift to your electronics store (Electronics Store)\n10. **$75** - May 2023: Birthday gift to your sister (Jewelry Store Downtown)\n11. **$20** - May 2023: Housewarming gift to your best friend (Amazon)\n12. **$100** - May 2023: Baby shower gift to your best friend (Buy Buy Baby)\n13. **$100** - May 2023: Graduation gift to your electronics store (Electronics Store)\n14. **$75** - May 2023: Birthday gift to your sister (Jewelry Store Downtown)\n15. **$20** - May 2023: Housewarming gift to your best friend (Amazon)\n16. **$100** - May 2023: Baby shower gift to your best friend (Buy Buy Baby)\n17. **$100** - May 2023: Graduation gift to your electronics store (Electronics Store)\n18. **$75** - May 2023: Birthday gift to your sister (Jewelry Store Downtown)\n19. **$20** - May 2023: Housewarming gift to your best friend (Amazon)\n20. **$100** - May 2023: Baby shower gift to your best friend (Buy Buy Baby)\n21. **$100** - May 2023: Graduation gift to your electronics store (Electronics Store)\n22. **$75** - May 2023: Birthday gift to your sister (Jewelry Store Downtown)\n23. **$20** - May 2023: Housewarming gift to your best friend (Amazon)\n24. **$100** - May 2023: Baby shower gift to your best friend (Buy Buy Baby)\n25. **$100** - May 2023: Graduation gift to your electronics store (Electronics Store)\n26. **$75** - May 2023: Birthday gift to your sister (Jewelry Store Downtown)\n27. **$20** - May 2023: Housewarming gift to your best friend (Amazon)\n28. **$100** - May 2023: Baby shower gift to your best friend (Buy Buy Baby)\n29. **$100** - May 2023: Graduation gift to your electronics store (Electronics Store)\n30. **$75** - May 2023: Birthday gift to your sister (Jewelry Store Downtown)\n31. **$20** - May 2023: Housewarming gift to your best friend (Amazon)\n32. **$100** - May 2023: Baby shower gift to your best friend (Buy Buy Baby)\n33. **$100** -",
+      "session": "27289a2252854ae585d57f4715592550",
+      "input_tokens": 16,
+      "stop": "length",
+      "sha256": "716d79b01554d97648561b7f751e0c0d22e96993c415a21b8903c1fd92a59fd1"
+    },
+    "gift-shadow": {
+      "answer": "I don\u2019t have any memory of past conversations or personal details about you. Each session with me starts fresh, so I don\u2019t know who you are, who your coworkers or brother are, or any previous purchases you\u2019ve made.\n\nTo help you calculate the total amount you spent, please provide:\n1. The amount you spent on the gift for your coworker.\n2. The amount you spent on the gift for your brother.\n\nOnce you share those numbers, I can add them up for you!",
+      "session": "2feb9b1b436b4a95bbb121402de490b4",
+      "input_tokens": 16,
+      "stop": "eos",
+      "sha256": "78bd0888606f3919e4be812d158ea0a52e69787cd7ac945c081de3ecb4c3e8b0"
+    },
+    "screwdriver-shadow": {
+      "answer": "As an AI, I don't have a long-term memory of our past conversations or personal details about you. Each session starts fresh, so I don't \"remember\" previous interactions once they are closed.\n\nRegarding your question about a **spare screwdriver**: I don't have any information about your personal tools or belongings, so I can't tell you if you have one or not. You would need to check your own toolbox or drawers to find out!\n\nIf you're trying to open a specific device (like a laptop, phone, or console), I can help you figure out what type of screwdriver you might need based on the device model. Just let me know what you're working on!",
+      "session": "c0b8161577f2485abde82ca989369792",
+      "input_tokens": 16,
+      "stop": "eos",
+      "sha256": "f714f78ca4f157fdecafc8cac1678962c090afeec3d6928364aad0ee117d7332"
+    }
+  }
+}

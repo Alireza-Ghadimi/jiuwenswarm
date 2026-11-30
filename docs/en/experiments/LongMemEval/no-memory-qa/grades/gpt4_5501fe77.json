@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_5501fe77",
+  "hypothesis": "I do not have access to your personal social media accounts or analytics data, so I cannot determine which platform you gained the most followers on.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "6f1e7d07e86b4918b4497cd70942ac35"
+}

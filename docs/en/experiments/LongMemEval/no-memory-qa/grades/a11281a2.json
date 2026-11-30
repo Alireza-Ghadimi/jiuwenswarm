@@ -1,0 +1,10 @@
+{
+  "question_id": "a11281a2",
+  "hypothesis": "I do not have access to your personal account data, so I cannot determine your specific increase in Instagram followers.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "2f995361410e4d7985007392506d2945"
+}

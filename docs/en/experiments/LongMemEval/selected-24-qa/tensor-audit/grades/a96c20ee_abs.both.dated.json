@@ -1,0 +1,8 @@
+{
+  "question_id": "a96c20ee_abs",
+  "answer": "You presented a poster for your undergrad course research project at Harvard University.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "38dd408f19bc45a488f44599ca5ece1f"
+}

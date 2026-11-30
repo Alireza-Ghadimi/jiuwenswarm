@@ -1,0 +1,17 @@
+{
+  "question_id": "42ec0761",
+  "tensor_case": "42ec0761",
+  "tensor_sha256": "2bf3ade7fdd254b7eb66f692e3258775f94fc08fa0e3a23ace8bdd656f5c8dc4",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "73d814fd629c41919a70d0ba8bdcf60e",
+  "request": "memt|73d814fd629c41919a70d0ba8bdcf60e|query|89e78f852f2346429e5221f3e5d59ad9",
+  "prompt_sha256": "b10e2782987e5842a8b8249eedf7fec1323c8210568e6a5ea0d38ebb0a9caea9",
+  "input_ids_sha256": "bc890036d354834a8b7953c0c6a9c1e88761dff44ae6f68fa8ef76e02acc8e17",
+  "input_tokens": 83,
+  "answer": "I do not have access to your personal inventory or physical location, so I cannot confirm whether you have a spare screwdriver. You may need to check your tool kit, look for a small screwdriver in your desk drawers, or purchase one from a hardware store.",
+  "finish_reason": "eos"
+}

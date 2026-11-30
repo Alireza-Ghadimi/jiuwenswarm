@@ -1,0 +1,19 @@
+{
+  "question_id": "f4f1d8a4_abs",
+  "question": "What did my dad gave me as a birthday gift?",
+  "hypothesis": "I do not have access to your personal life or memories, so I cannot know what your dad gave you.",
+  "conversation_id": "lme-nomem-525985583a71427387e6ee43670ba3a7",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "f4c111f1f40e40d2a92ac803d87b5dc9",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 60,
+    "completion_tokens": 23,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.924,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

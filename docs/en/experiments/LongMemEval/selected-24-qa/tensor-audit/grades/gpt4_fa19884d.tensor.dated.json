@@ -1,0 +1,8 @@
+{
+  "question_id": "gpt4_fa19884d",
+  "answer": "The artist you started to listen to last Friday is Justin Bieber.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "b00b2c48b4a746999b2879ed4a0ae9cc"
+}

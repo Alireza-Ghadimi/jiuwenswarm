@@ -1,0 +1,18 @@
+{
+  "question_id": "6aeb4375_abs",
+  "tensor_case": "6aeb4375_abs",
+  "tensor_sha256": "4ae107f03d43e365a635d21431461de96fe2fc714b228847f0fb07866dc7a5a3",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "d00c3e007ffe4379bf065f598505ab53",
+  "request": "memt|d00c3e007ffe4379bf065f598505ab53|query|ac09929661364bffa7753a7026928125",
+  "prompt_sha256": "6e668798fe26a1ef6f7317475b3a7904beaec84430ae463550bdab8224357939",
+  "input_ids_sha256": "55305fbe8316d37b59bdc1a26619338988cd73efb374761439ffe7474da2a91f",
+  "input_tokens": 37,
+  "answer": "I don't have access to your personal history or location data, so I cannot know how many Italian restaurants you have tried.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

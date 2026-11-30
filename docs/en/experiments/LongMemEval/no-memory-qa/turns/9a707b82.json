@@ -1,0 +1,19 @@
+{
+  "question_id": "9a707b82",
+  "question": "I mentioned cooking something for my friend a couple of days ago. What was it?",
+  "hypothesis": "I do not have access to your past conversations or personal memories, so I cannot know what you mentioned cooking for your friend.",
+  "conversation_id": "lme-nomem-bb1e5e4e194842a4a5ab09c28bf707c1",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "07fdaa087433496fb823800a700b1cbb",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 43,
+    "total_tokens": 69,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.011,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

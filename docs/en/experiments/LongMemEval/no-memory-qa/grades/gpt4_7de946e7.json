@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_7de946e7",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal medical history or past interactions.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "600f6a5e2ef748eb8ed63e757cadf163"
+}

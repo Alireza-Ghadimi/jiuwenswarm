@@ -1,0 +1,17 @@
+{
+  "question_id": "a96c20ee_abs",
+  "question": "At which university did I present a poster for my undergrad course research project?",
+  "hypothesis": "The provided conversation does not contain information about the university where you presented your undergraduate research poster.",
+  "conversation_id": "lme-nomem-51cd18a48c36487a9a607d56016d2c36",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|e53f95753e1d42cbb456c1e6a1ea2725|query|4b29a970c01b450e84d39c3cacf3d36b",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 19,
+    "total_tokens": 60
+  },
+  "seconds": 1.972,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

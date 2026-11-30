@@ -1,0 +1,17 @@
+{
+  "question_id": "6aeb4375_abs",
+  "question": "How many Italian restaurants have I tried in my city?",
+  "hypothesis": "I do not have access to your personal history or location data, so I cannot determine how many Italian restaurants you have tried.",
+  "conversation_id": "lme-nomem-69f7525caff74486ad9a4f15ba46d9c8",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|312554cbe68e43f29744d240653fc8b2|query|3ddf1112701c4b0fbbebd795bab01e0a",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "completion_tokens": 26,
+    "total_tokens": 63
+  },
+  "seconds": 5.398,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

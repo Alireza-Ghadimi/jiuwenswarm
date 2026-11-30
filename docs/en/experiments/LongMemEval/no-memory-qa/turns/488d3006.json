@@ -1,0 +1,19 @@
+{
+  "question_id": "488d3006",
+  "question": "I'm planning to go back to the Natural Park of Moncayo mountain in Aragón and I was wondering, what was the name of that hiking trail you recommended that takes you through the park's most stunning landscapes and offers panoramic views of the surrounding mountainside?",
+  "hypothesis": "I do not have a record of a specific hiking trail recommendation from a previous conversation, as I do not retain memory of past interactions.",
+  "conversation_id": "lme-nomem-766ee6d1c0b54d8d98f0e40f86400ddf",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "94dc749791c8410aa13d685ae5d7021f",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 78,
+    "total_tokens": 106,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.099,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

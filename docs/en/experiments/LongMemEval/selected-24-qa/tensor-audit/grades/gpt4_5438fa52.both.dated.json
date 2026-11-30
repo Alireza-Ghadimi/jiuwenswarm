@@ -1,0 +1,8 @@
+{
+  "question_id": "gpt4_5438fa52",
+  "answer": "The cultural festival happened first, as it took place on May 26, 2023, while the Spanish classes had only been ongoing for three months as of May 2023.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "91ec4bfe148d4c0799bd2fa305eff6ac"
+}

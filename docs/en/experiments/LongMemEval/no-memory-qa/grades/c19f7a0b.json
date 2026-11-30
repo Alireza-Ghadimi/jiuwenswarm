@@ -1,0 +1,10 @@
+{
+  "question_id": "c19f7a0b",
+  "hypothesis": "I do not have access to your personal schedule or daily routine, so I cannot determine what time you usually get home from work.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "39d99f336aa3445eb4828226ee12021a"
+}

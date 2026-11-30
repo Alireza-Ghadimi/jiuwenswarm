@@ -1,0 +1,10 @@
+{
+  "question_id": "ce6d2d27",
+  "hypothesis": "I cannot determine the day of your cocktail-making class because you have not provided your specific schedule or appointment details.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "b4eb902fe1e8497f8295188ba0413263"
+}

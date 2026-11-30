@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_4929293a",
+  "question": "Which event happened first, my cousin's wedding or Michael's engagement party?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal information or the specific dates of your cousin's wedding or Michael's engagement party.",
+  "conversation_id": "lme-nomem-e08d5567aae7437bb1428f6aca6ce7a6",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "726b0b567fda4012b39e7b1ccb42526b",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 72,
+    "completion_tokens": 31,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.19,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

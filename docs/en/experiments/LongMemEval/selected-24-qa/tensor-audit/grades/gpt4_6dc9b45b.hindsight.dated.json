@@ -1,0 +1,8 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "answer": "You attended the Seattle International Film Festival approximately 4 months ago.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "4ac469d37d2f464b9e36d0e451cde65e"
+}

@@ -1,0 +1,17 @@
+{
+  "question_id": "e831120c",
+  "tensor_case": "e831120c",
+  "tensor_sha256": "2e1e43fb0d45dbb0c7ee93d70b53a16e597ef039ce3d2ce6e9bef72accdd13ea",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "6d5d71cf1af64a0d844e4b743865bdf3",
+  "request": "memt|6d5d71cf1af64a0d844e4b743865bdf3|query|48a2e9e1d2bc4a0688a07499689ba1da",
+  "prompt_sha256": "4be5a66dad9314a82e076eb9723479d71e6fc2fc162d7e4e9c47a1f573ce09c1",
+  "input_ids_sha256": "de946f8345755e2e98c916d83dca88fab708f00dc6543716c9d99b255120ab09",
+  "input_tokens": 93,
+  "answer": "I do not have access to your personal chat history or viewing logs, so I cannot determine how many weeks it took you to watch those movies.",
+  "finish_reason": "eos"
+}

@@ -1,0 +1,17 @@
+{
+  "question_id": "gpt4_fa19884d",
+  "tensor_case": "gpt4_fa19884d",
+  "tensor_sha256": "7534d26c45c206a44eb537dfe21ec0927e44f1d5cf26d882cf87ea4626f1325e",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "c1cef4bbe3694f86ba76c2050dbc0200",
+  "request": "memt|c1cef4bbe3694f86ba76c2050dbc0200|query|d38ef6e73942436888c2a577934d9b1f",
+  "prompt_sha256": "69651c583d0068bdaa58954c496ef896bb5d34b5c4782fbfe25b5581804d7ccc",
+  "input_ids_sha256": "8e0e74a2c60bb12c4ef7ccc8bf18efa0dd2c4365a6af49b6bfb99181d52093e5",
+  "input_tokens": 83,
+  "answer": "I do not have access to your personal chat history or memory of past interactions, so I cannot determine which artist you started listening to last Friday.",
+  "finish_reason": "eos"
+}

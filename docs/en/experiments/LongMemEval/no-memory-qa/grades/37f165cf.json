@@ -1,0 +1,10 @@
+{
+  "question_id": "37f165cf",
+  "hypothesis": "I do not have access to your personal reading history, so I cannot determine the page counts of the novels you finished in January and March.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "18fe67ad82ce48c39720d318a8dc29e2"
+}

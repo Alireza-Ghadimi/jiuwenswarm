@@ -1,0 +1,10 @@
+{
+  "question_id": "720133ac",
+  "hypothesis": "The total cost is $35, calculated by adding the $25 for the flea and tick prevention medication to the $10 for the vet visit.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "3490544dc4fe43b284ac15d947871291"
+}

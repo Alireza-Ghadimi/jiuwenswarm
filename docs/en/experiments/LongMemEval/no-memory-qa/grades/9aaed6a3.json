@@ -1,0 +1,10 @@
+{
+  "question_id": "9aaed6a3",
+  "hypothesis": "I do not have access to your personal transaction history or account details, so I cannot determine how much cashback you earned.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "109ec1f74877485c955dec74530a403f"
+}

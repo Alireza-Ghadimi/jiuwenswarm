@@ -1,0 +1,10 @@
+{
+  "question_id": "88432d0a_abs",
+  "hypothesis": "I do not have access to your personal history or activities, so I cannot know how many times you baked egg tarts.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "ea507b01e4844720bc47f508c59e4809"
+}

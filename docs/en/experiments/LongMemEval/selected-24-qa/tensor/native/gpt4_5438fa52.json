@@ -1,0 +1,13 @@
+{
+  "native_session": "75560c503c2449a09fa6f9af07763c50",
+  "request_id": "memt|75560c503c2449a09fa6f9af07763c50|query|e2e649df4f2c415cb8d409705b4c7bbb",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "d11c1ec2cd4d9214e52e8c7dde50e4969a37f91d193efe8dcef181c9afcad717",
+  "memory_updated": false,
+  "input_tokens": 45,
+  "output_tokens": 21,
+  "answer": "The cultural festival happened first, as you attended it in February and started your Spanish classes in March.",
+  "finish_reason": "eos",
+  "prompt_sha256": "285ece19ea49c11e73c5c1cfda7ffaf0f70121f15e68613b885fdd8909c7809b"
+}

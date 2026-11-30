@@ -1,0 +1,11 @@
+[Unit]
+Description=MemT server for parallel chat ingestion with unified-memory guard
+After=network.target
+StartLimitIntervalSec=0
+[Service]
+WorkingDirectory=%h/Documents/LongMemEval/full-chat-tensors
+ExecStart=/usr/bin/python3 -u guarded_server.py
+Restart=on-failure
+RestartSec=90
+TimeoutStopSec=25
+KillMode=control-group

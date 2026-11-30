@@ -1,0 +1,19 @@
+{
+  "question_id": "4fd1909e",
+  "question": "Where did I attend the Imagine Dragons concert?",
+  "hypothesis": "I do not have access to your personal history or past events, so I cannot know where you attended an Imagine Dragons concert.",
+  "conversation_id": "lme-nomem-1bf3364204e448b6830b63d46b3d4896",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "b0432cc7e1f34188bd00476cc7abbabc",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 35,
+    "total_tokens": 61,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.016,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

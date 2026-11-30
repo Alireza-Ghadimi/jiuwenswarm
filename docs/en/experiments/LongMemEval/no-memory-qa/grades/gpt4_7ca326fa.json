@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_7ca326fa",
+  "hypothesis": "The question cannot be answered because the provided text does not contain any information regarding the graduation order of Emma, Rachel, and Alex.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d6f1181e29e54dc389ed036363bc412f"
+}

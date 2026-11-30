@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_e414231e",
+  "hypothesis": "I cannot answer this question because you have not provided the specific dates for when you fixed your mountain bike or when you decided to upgrade your road bike's pedals.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d78d90476d1a4775a8b9bf0db6986538"
+}

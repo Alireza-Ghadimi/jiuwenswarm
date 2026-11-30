@@ -1,0 +1,10 @@
+{
+  "question_id": "b3c15d39",
+  "hypothesis": "I do not have access to your personal order history or shipping information, so I cannot determine how many days it took for you to receive your remote shutter release.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "b9f0387811a34c8e860bfb3110c52f3a"
+}

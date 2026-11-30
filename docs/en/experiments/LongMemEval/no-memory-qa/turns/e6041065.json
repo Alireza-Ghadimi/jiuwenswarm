@@ -1,0 +1,19 @@
+{
+  "question_id": "e6041065",
+  "question": "What percentage of packed shoes did I wear on my last trip?",
+  "hypothesis": "I do not have access to your personal travel history or packing records, so I cannot determine that percentage.",
+  "conversation_id": "lme-nomem-ed708d6476b84306b17b843f213e6d1c",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "beefc8d62a8a4f56a65c4435b9da10b5",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 61,
+    "completion_tokens": 22,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.863,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

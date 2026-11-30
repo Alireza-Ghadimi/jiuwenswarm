@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_61e13b3c",
+  "question": "How many weeks passed between the time I sold homemade baked goods at the Farmers' Market for the last time and the time I participated in the Spring Fling Market?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal schedule or the specific dates of your market activities.",
+  "conversation_id": "lme-nomem-dbd5fed8dff74db4a9a4c999dce429bd",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "4d638c9a6c3f48348a932aba1b2dde3f",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 59,
+    "total_tokens": 84,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.012,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

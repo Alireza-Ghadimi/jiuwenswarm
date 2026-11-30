@@ -1,0 +1,839 @@
+{
+  "42ec0761": {
+    "question": "Do I have a spare screwdriver for opening up my laptop?",
+    "question_date": "2023/08/31 (Thu) 00:39",
+    "selected": [
+      {
+        "chat": "session-045",
+        "source": "answer_e3892371_1",
+        "sha256": "0c83e50685ff7596b45407f38b579675de2d2f3aa887baa3fc2c5d0bf21864fd"
+      },
+      {
+        "chat": "session-047",
+        "source": "answer_e3892371_2",
+        "sha256": "d75afadff3b272beb7fb56e1d5d593b0150260285a88d71f58658f6f6216302f"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-045",
+        "date": "2023/08/11 (Fri) 07:22",
+        "turn": 5,
+        "role": "user",
+        "passage": "I think I'll go ahead with the 100 GB plan, that should be enough for my working files. By the way, I've been meaning to open up my laptop to upgrade the RAM, but I realized I misplaced the small screwdriver I use for that. I'll need to pick one up next time I'm out."
+      },
+      {
+        "chat": "session-047",
+        "date": "2023/08/15 (Tue) 13:22",
+        "turn": 7,
+        "role": "user",
+        "passage": "I actually have a spare screwdriver that I picked up when I organized my computer desk a while back, so I'm all set there. Now, about that cable organizer... I think I'll go with the Anker one, it seems like it'll fit nicely in my bag."
+      }
+    ],
+    "mean_sha256": "53e3456da65b471bc37e4b59b36fdabe3bd74deaac2f53cd3e14e2b61e2dda8e"
+  },
+  "f685340e": {
+    "question": "How often do I play tennis with my friends at the local park previously? How often do I play now?",
+    "question_date": "2023/07/31 (Mon) 11:43",
+    "selected": [
+      {
+        "chat": "session-002",
+        "source": "answer_25df025b_1",
+        "sha256": "788b9e1d81d30353be5c060544e96677733a4c2bdc70e563cd4048aec25aff94"
+      },
+      {
+        "chat": "session-039",
+        "source": "answer_25df025b_2",
+        "sha256": "1a2c870cc3c160eb1b692a4b791f4615d005d6cb005abd79958f5946916e19ca"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-002",
+        "date": "2023/03/11 (Sat) 18:01",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm thinking of ordering some new athletic socks online, but I'm not sure which brand to go with. Can you give me some recommendations? By the way, I was just at the local park last Sunday, and I saw some people playing tennis - reminds me of my own weekly tennis sessions with friends."
+      },
+      {
+        "chat": "session-039",
+        "date": "2023/07/30 (Sun) 04:03",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm looking to plan out my weekend. Can you suggest some jogging routes near my house? Oh, and by the way, I'm planning to play tennis with my friends at the local park this Sunday, like we do every other week."
+      }
+    ],
+    "mean_sha256": "bcc5d938c07a15e4223b0bc38131fd671bab64bd116b0d356598d79dfc12705c"
+  },
+  "7401057b": {
+    "question": "How many free night's stays can I redeem at any Hilton property with my accumulated points?",
+    "question_date": "2023/06/16 (Fri) 09:50",
+    "selected": [
+      {
+        "chat": "session-011",
+        "source": "answer_94650bfa_1",
+        "sha256": "079e133f8d1705ce95869a0c0e684483c8b8410155f68ec0bb92f7eaa664755c"
+      },
+      {
+        "chat": "session-029",
+        "source": "answer_94650bfa_2",
+        "sha256": "4eee0c9298b66938b63b54661ec8bc719bed983a07411884fd556e2573a8899e"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-011",
+        "date": "2023/05/29 (Mon) 16:25",
+        "turn": 5,
+        "role": "user",
+        "passage": "I've accumulated enough points for a single free night's stay at any Hilton property. Since Hilton Lake Las Vegas Resort is a Category 5 hotel, I'm good to redeem my points for a weekend getaway."
+      },
+      {
+        "chat": "session-029",
+        "date": "2023/05/30 (Tue) 12:28",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm planning a trip to Europe in November and considering hotels in Paris with an Eiffel Tower view. Can you help me find some options within my budget? By the way, I've accumulated enough points for two free night's stays at any Hilton property, so I might use that for a separate trip to Las Vegas."
+      }
+    ],
+    "mean_sha256": "a4ac0f1c0f913b9108028c2ea6db19daed3d966e47f81fbf0f93f6378b351580"
+  },
+  "6a1eabeb": {
+    "question": "What was my personal best time in the charity 5K run?",
+    "question_date": "2023/06/25 (Sun) 13:22",
+    "selected": [
+      {
+        "chat": "session-020",
+        "source": "answer_a25d4a91_1",
+        "sha256": "5624a4e673e532c31d544840a6e1540320c21480b09370b2dc1e4012f1185df0"
+      },
+      {
+        "chat": "session-040",
+        "source": "answer_a25d4a91_2",
+        "sha256": "7384a41c9eb8382427c6c0ce835c32119af844650e89723554cfd10e53e5bf9a"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-020",
+        "date": "2023/05/23 (Tue) 13:01",
+        "turn": 5,
+        "role": "user",
+        "passage": "That's really helpful, thanks! I've been doing some running lately, and I'm happy to say that I recently set a personal best time in a charity 5K run with a time of 27:12. Do you have any tips on how to improve my running technique to make me more efficient and effective on the soccer field?"
+      },
+      {
+        "chat": "session-040",
+        "date": "2023/05/30 (Tue) 13:53",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm training for another charity 5K run coming up and I was wondering if you could give me some tips on how to improve my endurance. By the way, I'm hoping to beat my personal best time of 25:50 this time around."
+      }
+    ],
+    "mean_sha256": "c547bef0cf9e8c27c3a64c4b358a8621c79ce0993473974158fa598de93459e7"
+  },
+  "5c40ec5b": {
+    "question": "How many times have I met up with Alex from Germany?",
+    "question_date": "2023/10/30 (Mon) 13:39",
+    "selected": [
+      {
+        "chat": "session-017",
+        "source": "answer_1cb52d0a_1",
+        "sha256": "4f7a2fbce1fb8feaf39a85b8fb04543e7ce9646ed3371dbb17290da24a188680"
+      },
+      {
+        "chat": "session-051",
+        "source": "answer_1cb52d0a_2",
+        "sha256": "fd873f2f8f18871774ca1fb7780daf129b9dd82e37cebadf755e88a62c95cf88"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-017",
+        "date": "2023/08/11 (Fri) 08:32",
+        "turn": 5,
+        "role": "user",
+        "passage": "I'm loving this list! I'm particularly interested in The Particular Sadness of Lemon Cake. I've heard great things about magical realism. Speaking of which, I met this guy Alex from Germany at a music festival a few weeks ago, and we bonded over our shared love of indie rock music. He's actually coming to my city for work soon, and we're planning to meet up. Anyway, back to the book \u2013 do you think it's a good representation of magical realism?"
+      },
+      {
+        "chat": "session-051",
+        "date": "2023/09/30 (Sat) 12:23",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm planning a trip to Germany soon and was wondering if you could recommend some indie rock music venues in Berlin. By the way, speaking of Germany, I've got a friend Alex from there who I met at a music festival, and we've met up twice already - he's really cool."
+      }
+    ],
+    "mean_sha256": "a053e20a6d088c0af003f658e2d0c7708370cc2a30d284bcdb041f3c67ada93a"
+  },
+  "0977f2af": {
+    "question": "What new kitchen gadget did I invest in before getting the Air Fryer?",
+    "question_date": "2023/05/31 (Wed) 07:54",
+    "selected": [
+      {
+        "chat": "session-021",
+        "source": "answer_3bf5b73b_1",
+        "sha256": "01fb816d93b03f7dc88a6eebfe1644bfd19828775bacfcddb8c0951e09dbe20c"
+      },
+      {
+        "chat": "session-040",
+        "source": "answer_3bf5b73b_2",
+        "sha256": "8d1b1b0ac0e6f1e5d342797a2f1f4bdfc0c6b9226c7c53e7e035e690f7c559f8"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-021",
+        "date": "2023/05/21 (Sun) 05:48",
+        "turn": 3,
+        "role": "user",
+        "passage": "I'm actually thinking of using my new Instant Pot to make some of these soups and stews. Do you have any recipes that are specifically designed for pressure cooking?"
+      },
+      {
+        "chat": "session-040",
+        "date": "2023/05/21 (Sun) 22:54",
+        "turn": 3,
+        "role": "user",
+        "passage": "I'm actually thinking of using the Air Fryer I got yesterday to make some crispy sweet potato fries to go with the meals. Do you have any tips on how to get the best results with it?"
+      }
+    ],
+    "mean_sha256": "615b24feb7c346b9a55a60efd25f1952f45b16997521280fff635ce96018cf46"
+  },
+  "gpt4_5438fa52": {
+    "question": "Which event happened first, my attendance at a cultural festival or the start of my Spanish classes?",
+    "question_date": "2023/05/27 (Sat) 16:21",
+    "selected": [
+      {
+        "chat": "session-004",
+        "source": "answer_b10f3828_1",
+        "sha256": "05f77d924477a13ef101f7e697fd7958a0e8a95df505350b3530004f5c0e8d57"
+      },
+      {
+        "chat": "session-025",
+        "source": "answer_b10f3828_2",
+        "sha256": "6bea9696c90d8f6706f9d938525e47665865b390ad738f0f52af5d313da936f6"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-004",
+        "date": "2023/05/27 (Sat) 21:39",
+        "turn": 1,
+        "role": "user",
+        "passage": "Hey, I'm planning a trip to Europe next summer to visit my relatives. I attended a cultural festival in my hometown yesterday, where I met people from various ethnic backgrounds, and it made me think about my own roots. Can you help me find information on visa requirements for European countries?"
+      },
+      {
+        "chat": "session-025",
+        "date": "2023/05/27 (Sat) 14:08",
+        "turn": 5,
+        "role": "user",
+        "passage": "I'll definitely check out those resources. Since I've been taking Spanish classes for the past three months, I'm curious if there are any similarities or cognates between Spanish and French or German that I can leverage to learn faster."
+      }
+    ],
+    "mean_sha256": "3637bdbf5d476621c8b3cf26dffcf1fb8fff6955d797517b841ef0a0e6923b6c"
+  },
+  "gpt4_fa19884d": {
+    "question": "What is the artist that I started to listen to last Friday?",
+    "question_date": "2023/04/05 (Wed) 19:25",
+    "selected": [
+      {
+        "chat": "session-028",
+        "source": "answer_ff201787_1",
+        "sha256": "ac6a4016b30a969b2fc11e268b58adf8948d3020b0f661e72d72e40ef057eb90"
+      },
+      {
+        "chat": "session-034",
+        "source": "answer_ff201787_2",
+        "sha256": "da0852cc81c5129dacf8fb352b35a472f517d625f4f328a34a73d27af67e992e"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-028",
+        "date": "2023/03/25 (Sat) 12:23",
+        "turn": 9,
+        "role": "user",
+        "passage": "I'll definitely consider your advice on buying a ukulele. By the way, I started playing along to my favorite songs on my old keyboard today, and it was a lot of fun! I've been listening to a lot of music featuring the piano, which inspired me to dust off my old keyboard and start playing again."
+      },
+      {
+        "chat": "session-034",
+        "date": "2023/03/31 (Fri) 14:13",
+        "turn": 11,
+        "role": "user",
+        "passage": "I'm also interested in exploring different genres of music and discovering new artists. I recently discovered a bluegrass band that features a banjo player and started enjoying their music today. I've been thinking about trying out the banjo, although I'm not sure if I'm ready for that yet. Do you think you could give me some recommendations for bluegrass musicians or albums that I should check out?"
+      }
+    ],
+    "mean_sha256": "ac11a863f0b812aa343334697e4fdc2fd3b0d023b35d587dbdadbe328be82e85"
+  },
+  "0db4c65d": {
+    "question": "How many days had passed since I finished reading 'The Seven Husbands of Evelyn Hugo' when I attended the book reading event at the local library, where the author of 'The Silent Patient' is discussing her latest thriller novel?",
+    "question_date": "2023/02/10 (Fri) 18:44",
+    "selected": [
+      {
+        "chat": "session-030",
+        "source": "answer_b9e32ff8_1",
+        "sha256": "b62746faa3fd94ad7d7914da9a267c00346e1d6f26204a6d1a9c1ae6cd559e24"
+      },
+      {
+        "chat": "session-040",
+        "source": "answer_b9e32ff8_2",
+        "sha256": "1e7129ebd171cc0b3d6c574102be181f41d8cfc13eefd54fe97feb039d8fac7f"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-030",
+        "date": "2022/12/28 (Wed) 06:50",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm looking for some book recommendations. I just finished a discussion on \"The Seven Husbands of EvelynAGO\" by Taylor Jenkins Reid in an online book club on Facebook, and I'm in the mood for something similar. Do you have any suggestions?"
+      },
+      {
+        "chat": "session-030",
+        "date": "2022/12/28 (Wed) 06:50",
+        "turn": 3,
+        "role": "user",
+        "passage": "Since I just finished reading this Taylor Jenkins Reid book today, I'll definitely check some of these out later today. I've been reading a lot lately, and I'm always looking to discover new authors and genres. Speaking of which, I recently started a book journal to keep track of what I've read and my thoughts on each book. Do you have any tips on how to make the most out of a book journal?"
+      },
+      {
+        "chat": "session-040",
+        "date": "2023/01/15 (Sun) 08:32",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm looking for some book recommendations. I just attended a book reading event at the local library today, where the author of \"The Silent Patient\" was discussing her latest thriller novel. It got me thinking about other thrillers I might enjoy. Can you suggest some similar authors or books?"
+      }
+    ],
+    "mean_sha256": "f343af1a845cb8c92e71f044f6071a46e61e414b48a860eaa4c1e45bd1f0f88a"
+  },
+  "gpt4_6dc9b45b": {
+    "question": "How many months ago did I attend the Seattle International Film Festival?",
+    "question_date": "2021/10/02 (Sat) 03:56",
+    "selected": [
+      {
+        "chat": "session-022",
+        "source": "ultrachat_384387",
+        "sha256": "0b7b76b626c82a6b76a85af4562744b989062b6d75bbe076ff53b3df44af7bd3"
+      },
+      {
+        "chat": "session-042",
+        "source": "answer_c4df007f_1",
+        "sha256": "f918125404ffdcf2d20198d25475e3e327c2f2d20a4946443cf4ac354a3299ee"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-022",
+        "date": "2021/05/19 (Wed) 07:47",
+        "turn": 3,
+        "role": "user",
+        "passage": "Wow, I had no idea the Roaring Twenties had such a big impact on American theater and film! Did any famous movies come out during that time?"
+      },
+      {
+        "chat": "session-042",
+        "date": "2021/06/01 (Tue) 01:58",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm looking for some recommendations for romantic comedies. I just saw \"Coda\" at the Seattle International Film Festival today, and I loved it. I attended SIFF for a week, watched 8 films, and even sat in on a panel discussion about film distribution and marketing. Anyway, what are some other rom-coms you'd suggest?"
+      }
+    ],
+    "mean_sha256": "933ad1b1cb968df68e5849b0b5bd613f0f5700abb1393c58edb8e5689c1f00bf"
+  },
+  "gpt4_fe651585": {
+    "question": "Who became a parent first, Rachel or Alex?",
+    "question_date": "2023/03/17 (Fri) 17:52",
+    "selected": [
+      {
+        "chat": "session-041",
+        "source": "answer_65600ff6_2",
+        "sha256": "80775014b4a5a8ec561c7a0fcbfe5e85b227a8029e4a88a905e1c617ebb0a6bb"
+      },
+      {
+        "chat": "session-047",
+        "source": "answer_65600ff6_1",
+        "sha256": "0ea3b43edf53bd989f9fb597e6ff17e030f8b050cbe3e7f2d5860f05c4a7605b"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-041",
+        "date": "2023/03/17 (Fri) 15:27",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm considering adopting a baby boy from foster care and I'm wondering if you can provide me with some information on the process and requirements for adoption in my state. By the way, my cousin Alex just adopted a baby girl from China in January, so I've seen firsthand how life-changing it can be."
+      },
+      {
+        "chat": "session-047",
+        "date": "2023/03/17 (Fri) 18:54",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm planning a birthday party for my niece, Olivia, who's turning 6 soon. Can you give me some theme ideas and decoration suggestions for a kindergarten-aged girl's party? By the way, I've been busy with my sister-in-law's twins, Jackson and Julia, who were born on February 12th - they're keeping me on my toes!"
+      },
+      {
+        "chat": "session-047",
+        "date": "2023/03/17 (Fri) 18:54",
+        "turn": 9,
+        "role": "user",
+        "passage": "I'm excited to hear that you're planning an Art Studio Party for Olivia! I think the kids will have a blast exploring their creativity at the different art stations. By the way, my sister-in-law, Rachel, is doing great with the twins, Jackson and Julia. They're growing up so fast!"
+      }
+    ],
+    "mean_sha256": "eca4bbfe38ca943893c1c92e61cbc03d38a548373e1a3477bd132d021b6befbc"
+  },
+  "gpt4_1d80365e": {
+    "question": "How many days did I spend on my solo camping trip to Yosemite National Park?",
+    "question_date": "2023/06/01 (Thu) 17:17",
+    "selected": [
+      {
+        "chat": "session-014",
+        "source": "answer_661b711f_1",
+        "sha256": "ac9c3d050ca61398cd889169b661a0f8498faecf15daa648e84db0e5e51bd7c0"
+      },
+      {
+        "chat": "session-033",
+        "source": "answer_661b711f_2",
+        "sha256": "36ed534f0db84115a03ffed292b5e7f8d14d66dd7df05f21af4b67d45a452da2"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-014",
+        "date": "2023/05/15 (Mon) 04:28",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm planning a trip to the Eastern Sierra in July or August and was wondering if you could recommend some scenic hiking trails in the area. By the way, I just started my solo camping trip to Yosemite National Park today and I'm really excited to explore the park."
+      },
+      {
+        "chat": "session-033",
+        "date": "2023/05/17 (Wed) 19:56",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm thinking of planning a trip to the Eastern Sierra in July or August and I was wondering if you could recommend some good camping spots and hiking trails in the area. By the way, I just got back from an amazing solo camping trip to Yosemite National Park today, and I'm already itching to get back out into the mountains."
+      }
+    ],
+    "mean_sha256": "ef9ed6e10115b7d7f31cdb910118250c3afcc4ea88f6e05bc80acef4a3d618ce"
+  },
+  "a3332713": {
+    "question": "What is the total amount I spent on gifts for my coworker and brother?",
+    "question_date": "2023/05/30 (Tue) 21:10",
+    "selected": [
+      {
+        "chat": "session-031",
+        "source": "answer_16ece55f_2",
+        "sha256": "f6d494aa1968223bfa5bfa7c31f2c7e9dd23cf796c973590f1d94e29532b1dc5"
+      },
+      {
+        "chat": "session-035",
+        "source": "answer_16ece55f_1",
+        "sha256": "95c5ec5cf485e72e3d8edfd77574c9aca89decd29baefb74f44cc2aaaa16fa0d"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-031",
+        "date": "2023/05/28 (Sun) 08:47",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm trying to stay on top of my finances and I was wondering if you could help me track my spending on gifts over the past few months. I know I spent a total of $500 on gifts recently, but I'm having trouble breaking it down. By the way, I did get my brother a really nice graduation gift in May - a $100 gift card to his favorite electronics store."
+      },
+      {
+        "chat": "session-035",
+        "date": "2023/05/29 (Mon) 11:32",
+        "turn": 7,
+        "role": "user",
+        "passage": "I think a personalized message would be a great addition to the photo album. I was at a baby shower recently and I made sure to get a gift receipt, just in case my coworker wanted to exchange anything. I purchased her a set of adorable baby clothes and toys from Buy Buy Baby, totaling $100. Anyway, back to the photo album, what's the typical turnaround time for production and shipping? I want to make sure I get it on time for my mom's anniversary."
+      }
+    ],
+    "mean_sha256": "b07a8993a451bb7b3b672cd289c3716ebee963a5bbb13f1e0a95e479221c0de8"
+  },
+  "27016adc": {
+    "question": "What percentage of the countryside property's price is the cost of the renovations I plan to do on my current house?",
+    "question_date": "2023/05/30 (Tue) 18:29",
+    "selected": [
+      {
+        "chat": "session-012",
+        "source": "answer_a37bdf22_2",
+        "sha256": "c6cdf9841acdd64f25dc2e5cc3b6d1a116f7711db10d7b9b0de9282a720978bb"
+      },
+      {
+        "chat": "session-032",
+        "source": "answer_a37bdf22_1",
+        "sha256": "de3acb211836aa857831fbeefd2a6469fc014ab3927f245c5e6277beca185003"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-012",
+        "date": "2023/05/23 (Tue) 08:30",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm considering buying a plot of land in the countryside and I'd like to know more about the process of buying rural property. Can you walk me through the steps involved? I'm looking at a 5-acre property. It's listed at $200,000, which seems like a good deal."
+      },
+      {
+        "chat": "session-032",
+        "date": "2023/05/26 (Fri) 13:07",
+        "turn": 3,
+        "role": "user",
+        "passage": "My renovations, which I estimate will cost around $20,000, include adding a deck and a patio. Do you think these specific renovations will significantly increase my property taxes?"
+      }
+    ],
+    "mean_sha256": "90655d169287250941faa00ac8a4cb7d4f29f7a47bc0ad55804d5846d4549d7a"
+  },
+  "e3038f8c": {
+    "question": "How many rare items do I have in total?",
+    "question_date": "2023/05/30 (Tue) 20:48",
+    "selected": [
+      {
+        "chat": "session-008",
+        "source": "answer_b6018747_2",
+        "sha256": "c97f7d872b417ece53a8d61c42dc16f1f1cbfa22a35a76fa59a6aeb5fdcfe9d9"
+      },
+      {
+        "chat": "session-010",
+        "source": "answer_b6018747_4",
+        "sha256": "164578031280453ce0dd26b2da57d1f1a0b8e7a7b5b8552c2e3f297161ff823b"
+      },
+      {
+        "chat": "session-016",
+        "source": "answer_b6018747_3",
+        "sha256": "c4c2c40c72c7d38326717e04939f86cad3a20eea81f345a4d4357f6b71dc3a1c"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-008",
+        "date": "2023/05/22 (Mon) 15:51",
+        "turn": 5,
+        "role": "user",
+        "passage": "I'll keep that in mind. Yeah, I have 12 rare figurines in my collection, and I'm always looking to improve my knowledge about them. Do you think these appraisers would also be able to help me find a good way to store them safely? I've been meaning to get a better display case or a secure storage solution to protect them from damage."
+      },
+      {
+        "chat": "session-008",
+        "date": "2023/05/22 (Mon) 15:51",
+        "turn": 11,
+        "role": "user",
+        "passage": "I'm excited to add it to my collection of 57 rare records. I've been meaning to update my inventory list, but I've been putting it off. Do you think these appraisers or conservation specialists could help me with that as well?"
+      },
+      {
+        "chat": "session-010",
+        "date": "2023/05/22 (Mon) 21:02",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm looking for a professional book conservator to sign my recently acquired first edition of \"To Kill a Mockingbird\". Do you have any recommendations or know of any reputable services in my area? By the way, I've been collecting rare books for a while now and have a small but valuable collection of 5 books."
+      },
+      {
+        "chat": "session-016",
+        "date": "2023/05/23 (Tue) 22:19",
+        "turn": 5,
+        "role": "user",
+        "passage": "I actually have 25 rare coins that I need to store safely, so I'll definitely consider those factors when choosing between a fireproof safe and a safety deposit box."
+      }
+    ],
+    "mean_sha256": "a172cf81862d7e1a8d231250f1b9a08b812e24471c25e50dd247ea530668bf60"
+  },
+  "720133ac": {
+    "question": "What is the total cost of Lola's vet visit and flea medication?",
+    "question_date": "2023/05/30 (Tue) 18:40",
+    "selected": [
+      {
+        "chat": "session-023",
+        "source": "answer_c9dfeaea_1",
+        "sha256": "e97a1a649724d027c4534f21a4e9fd18d473d0bb55d02a012fd7e79144945d85"
+      },
+      {
+        "chat": "session-046",
+        "source": "answer_c9dfeaea_2",
+        "sha256": "89bf3ab02192a6f91d688ddafd0c1c0fee8f137d1e694dc139c77e70406cdcda"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-023",
+        "date": "2023/05/25 (Thu) 00:43",
+        "turn": 11,
+        "role": "user",
+        "passage": "I'm thinking of checking out the prices of dog beds and pet grooming kits at Petco, maybe they have some good deals on them. By the way, I remember when I took Lola to the vet last week, the consultation fee was $50, which was a discounted price for regular customers."
+      },
+      {
+        "chat": "session-046",
+        "date": "2023/05/30 (Tue) 14:21",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm looking for some advice on cat litter. I just got a new one from Petco last Saturday, but I'm not sure if it's the best one for Lola. Can you recommend any good brands or types of litter that are good for odor control? By the way, I also got her flea and tick prevention medication, it was $25 for a 3-month supply."
+      }
+    ],
+    "mean_sha256": "34015811f6418935f0e41b816c9bff1947e31e4f7b8f99a1462f92d64bb6e7fd"
+  },
+  "157a136e": {
+    "question": "How many years older is my grandma than me?",
+    "question_date": "2024/02/05 (Mon) 23:49",
+    "selected": [
+      {
+        "chat": "session-038",
+        "source": "answer_8de18468_2",
+        "sha256": "65792ca9243aef17822190d3570027bd9272e9cff597e6d0f9b3b8f3dd308ce4"
+      },
+      {
+        "chat": "session-045",
+        "source": "answer_8de18468_1",
+        "sha256": "05d8bd651c4762116ad1457931f2678cbf08bfba80b192385775a3b0d201ab5e"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-038",
+        "date": "2024/02/05 (Mon) 20:35",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm planning a family gathering soon and I need some help with party theme ideas. My grandma's 75th birthday celebration at my aunt's house was really inspiring, and I want to do something similar. Do you have any suggestions for a fun and engaging theme?"
+      },
+      {
+        "chat": "session-045",
+        "date": "2024/02/05 (Mon) 23:21",
+        "turn": 3,
+        "role": "user",
+        "passage": "What are some must-see places in Europe that are worth visiting, especially for someone in their 30s? And, by the way, do you think 32 is considered young or old in the grand scheme of things?"
+      }
+    ],
+    "mean_sha256": "c83f9e386f75d23dabe72d66eb94d18dc960de5670c6aee957cabe107e881cc5"
+  },
+  "e831120c": {
+    "question": "How many weeks did it take me to watch all the Marvel Cinematic Universe movies and the main Star Wars films?",
+    "question_date": "2023/05/30 (Tue) 18:41",
+    "selected": [
+      {
+        "chat": "session-014",
+        "source": "answer_86c505e7_1",
+        "sha256": "0df4eb75387c147fa2853caead4d1dc15d5ba83eed54c219c0d2135e3edebc8f"
+      },
+      {
+        "chat": "session-024",
+        "source": "answer_86c505e7_2",
+        "sha256": "b392e9f1cd4784c5f8f3bbfec43fe762b20690e6a6ae84c73d4a929602738128"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-014",
+        "date": "2023/05/23 (Tue) 23:17",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm trying to organize my movie watching history, can you help me create a list or something? By the way, I've had some crazy movie binges lately, like when I watched all 22 Marvel Cinematic Universe movies in two weeks."
+      },
+      {
+        "chat": "session-024",
+        "date": "2023/05/25 (Thu) 21:00",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm trying to keep track of all the movies I've watched recently. Can you help me organize them in a list or something? By the way, I just finished a Star Wars marathon, watched all the main films in a week and a half, it was a wild ride!"
+      }
+    ],
+    "mean_sha256": "b7b9b8cf59706e5c0865f5d779c60d60ce1f196a4ad9f53793e04fd82ba3360b"
+  },
+  "bc8a6e93_abs": {
+    "question": "What did I bake for my uncle's birthday party?",
+    "question_date": "2023/05/30 (Tue) 15:26",
+    "selected": [
+      {
+        "chat": "session-016",
+        "source": "answer_e6143162_abs",
+        "sha256": "ca7b0ff948c561a5b8c352a19a03e65497f94d64744e1dc0425c0eaf53122120"
+      },
+      {
+        "chat": "session-029",
+        "source": "375354d1_2",
+        "sha256": "78b5f429203cda774fb3006b92ecaad2d789fd205a334bb16156b2723af43ef7"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-016",
+        "date": "2023/05/23 (Tue) 06:24",
+        "turn": 3,
+        "role": "user",
+        "passage": "That's really helpful, thanks! I've actually had a lot of success with lemon-based desserts in the past - I recently made a lemon blueberry cake for my niece's birthday party and it was a huge hit. I was a bit nervous about how it would turn out, but the combination of the tangy lemon and sweet blueberries was perfect. Do you have any tips on how to get the perfect balance of flavors in a lemon dessert?"
+      },
+      {
+        "chat": "session-029",
+        "date": "2023/05/27 (Sat) 01:26",
+        "turn": 3,
+        "role": "user",
+        "passage": "Here's the list of expenses: I spent $70 on a birthday gift for my sister, $40 on groceries for my neighbor Mrs. Johnson, $50 on a baby shower gift for my best friend, $150 on clothes for my younger brother, $25 on office supplies for Rachel, and $80 on a gift basket for my aunt's anniversary."
+      }
+    ],
+    "mean_sha256": "826e6facdde95b82366d54d3948588bb4df78459fda0906f3be3c07914182b7e"
+  },
+  "80ec1f4f_abs": {
+    "question": "How many different museums or galleries did I visit in December?",
+    "question_date": "2023/03/03 (Fri) 23:44",
+    "selected": [
+      {
+        "chat": "session-001",
+        "source": "answer_990c8992_abs_2",
+        "sha256": "584b4d8c0fc5220c10a7cb48594b811385eb266a7dd0b4f812d7d5eca0b28f25"
+      },
+      {
+        "chat": "session-009",
+        "source": "answer_990c8992_abs_3",
+        "sha256": "2aab0a7378ab5040f08b1e7642cdfc7fdf1201e4797085990bbd1dd6e7441169"
+      },
+      {
+        "chat": "session-040",
+        "source": "answer_990c8992_abs_1",
+        "sha256": "06ddf6a8135da9ea9e9595774483bb2f47452a76e26c9505c5d14a318575f29a"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-001",
+        "date": "2023/03/03 (Fri) 00:09",
+        "turn": 11,
+        "role": "user",
+        "passage": "Wait, I think I might have misspoken earlier. Since I met the curator, Rachel Lee, at the opening night of The Art Cube on 15th February, I must have gotten the information about the exhibition and the gallery from her or the gallery's promotional materials. Can I try contacting The Art Cube directly to ask about their event calendar or upcoming exhibitions? Do you think they might have a website or social media page where I can find more information?"
+      },
+      {
+        "chat": "session-009",
+        "date": "2023/03/03 (Fri) 05:32",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm looking for some art inspiration. Can you suggest any local art museums or galleries that offer workshops or classes? By the way, I recently got back into art after attending a guided workshop at the Modern Art Museum in January."
+      },
+      {
+        "chat": "session-040",
+        "date": "2023/03/03 (Fri) 21:35",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm looking for some art supply stores in the city. Do you have any recommendations? By the way, I took my niece to the Natural History Museum on 2/8 and she loved the dinosaur exhibit!"
+      }
+    ],
+    "mean_sha256": "815ba17c30269c40cfd7cdd96c618d753b375478741449a5b556bbc2de10e94f"
+  },
+  "2698e78f_abs": {
+    "question": "How often do I see Dr. Johnson?",
+    "question_date": "2023/06/16 (Fri) 16:18",
+    "selected": [
+      {
+        "chat": "session-001",
+        "source": "answer_9282283d_abs_1",
+        "sha256": "e344d7f0ab5dac68bcf50a3bf4f31e033c48dd308766f2c66b7bad604b927388"
+      },
+      {
+        "chat": "session-031",
+        "source": "answer_9282283d_abs_2",
+        "sha256": "4b7d99326b69a2247fd3ec270985fe2489bd686216fe86c0992cbb67c87fd218"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-001",
+        "date": "2023/05/21 (Sun) 08:12",
+        "turn": 3,
+        "role": "user",
+        "passage": "I've been trying to prioritize self-care activities like yoga and meditation, and it's been helping with my anxiety levels. Do you think these activities can also help with sleep quality? And by the way, I have a therapy session with Dr. Smith coming up soon - it's every two weeks, so I'm looking forward to discussing my progress with her."
+      },
+      {
+        "chat": "session-031",
+        "date": "2023/05/24 (Wed) 11:14",
+        "turn": 5,
+        "role": "user",
+        "passage": "I see what you're doing here, but I think it's a bit too structured for me. I'd rather have some flexibility in my schedule. Can you help me come up with a more general plan to prioritize my tasks and set boundaries, rather than a strict schedule? And by the way, speaking of boundaries, I see Dr. Smith every week, and she's been helping me work on this stuff."
+      }
+    ],
+    "mean_sha256": "66a610fae1b381007e20f9790c1543e11d150e1c9a4f44880c1d283d5d68f9e1"
+  },
+  "6aeb4375_abs": {
+    "question": "How many Italian restaurants have I tried in my city?",
+    "question_date": "2023/06/15 (Thu) 13:37",
+    "selected": [
+      {
+        "chat": "session-033",
+        "source": "answer_3f9693b7_abs_1",
+        "sha256": "f1d9c6dbd298cc3a962753926cefbd7f879bf17e82499d3b59a5e37bfe71d64b"
+      },
+      {
+        "chat": "session-037",
+        "source": "answer_3f9693b7_abs_2",
+        "sha256": "865ab5df542e630f052f294c6461935f13595ca16d4d2d0c7b85705625539888"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-033",
+        "date": "2023/05/20 (Sat) 08:03",
+        "turn": 9,
+        "role": "user",
+        "passage": "By the way, speaking of noodles, have you tried any good Korean restaurants in your city lately? I've tried three different ones recently, and each has its own unique flavor and style."
+      },
+      {
+        "chat": "session-037",
+        "date": "2023/05/26 (Fri) 13:19",
+        "turn": 3,
+        "role": "user",
+        "passage": "I think I'll go with kimchi and bokkeumbap. By the way, have you tried any good Korean restaurants in my city lately? I've tried four different ones so far, and I'm always looking for new recommendations."
+      }
+    ],
+    "mean_sha256": "7bb67d2e882fd9feb367c4b41b4dee95a53093426b901cedc17be00bcc16ed8f"
+  },
+  "a96c20ee_abs": {
+    "question": "At which university did I present a poster for my undergrad course research project?",
+    "question_date": "2023/05/30 (Tue) 12:03",
+    "selected": [
+      {
+        "chat": "session-019",
+        "source": "answer_ef84b994_abs_1",
+        "sha256": "f974ed25e7fabd93326250216153701cf51a956ec9a5d8d6f6df2c6a965cf9bc"
+      },
+      {
+        "chat": "session-052",
+        "source": "answer_ef84b994_abs_2",
+        "sha256": "fbf2eff16ce1cf9e65a1c4ec1ee3e633a13c07eb1a10affbbffe8f2722fa9f04"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-019",
+        "date": "2023/05/23 (Tue) 16:11",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm looking for some information on the latest trends in education technology. I've been interested in this field for a while, and I actually just presented a poster on my thesis research on it at my first research conference over the summer."
+      },
+      {
+        "chat": "session-052",
+        "date": "2023/05/30 (Tue) 02:26",
+        "turn": 1,
+        "role": "user",
+        "passage": "I'm looking for some information on the latest developments in education technology. Do you have any updates on recent research in this area? By the way, I've been to Harvard University to attednd my first research conference and saw some interesting projects on AI in education."
+      }
+    ],
+    "mean_sha256": "f64ac44cac02e972924c669604d9080520c45f138af84604af4b0e02471ad436"
+  },
+  "031748ae_abs": {
+    "question": "How many engineers do I lead when I just started my new role as Software Engineer Manager?",
+    "question_date": "2023/06/06 (Tue) 08:19",
+    "selected": [
+      {
+        "chat": "session-040",
+        "source": "answer_8748f791_abs_1",
+        "sha256": "ec3ff48a96ba8b29b38a29eb4e6186623f98809f7365f845d0541f2b9d6a5d36"
+      },
+      {
+        "chat": "session-045",
+        "source": "answer_8748f791_abs_2",
+        "sha256": "6b4620a039c610f556ccb1f90a84b5fb2212cbd89b92450bc2965deae49ef9ab"
+      }
+    ],
+    "evidence": [
+      {
+        "chat": "session-040",
+        "date": "2023/05/25 (Thu) 19:20",
+        "turn": 11,
+        "role": "user",
+        "passage": "I apologize for the confusion! I lead a team of 4 engineers in my new role as Senior Software Engineer. So, we'll have 4 engineers, plus my manager Rachel, making it a total of 5 people from our team attending the outing."
+      },
+      {
+        "chat": "session-045",
+        "date": "2023/05/27 (Sat) 10:13",
+        "turn": 3,
+        "role": "user",
+        "passage": "That's a great list! I think I'll go with the group hike option. Do you know if there are any nearby parks or nature reserves that are suitable for a 6-person group? And by the way, I've been enjoying my role as Senior Software Engineer for a while, especially the part where I now lead a team of five engineers - it's been a great experience so far, and I'm excited to see how they'll grow under my guidance."
+      }
+    ],
+    "mean_sha256": "7e39b89a89fdade829f2d7baf9dcaa98d1aeb6c5cbf4f8bb60cf04ee4bf2b89b"
+  }
+}

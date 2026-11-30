@@ -1,0 +1,10 @@
+{
+  "question_id": "f8c5f88b",
+  "hypothesis": "I do not have access to your personal purchase history or private information, so I cannot know where you bought your tennis racket.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "9e16ed8186064f63923165e8526f8f99"
+}

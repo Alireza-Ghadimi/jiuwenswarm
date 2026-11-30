@@ -1,0 +1,19 @@
+{
+  "question_id": "95bcc1c8",
+  "question": "How many amateur comedians did I watch perform at the open mic night?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal experiences or memory of the open mic night you attended.",
+  "conversation_id": "lme-nomem-82525ca19b3843eeb5a06d9129c78fa6",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "8acda84ab7414b0187b16e896c5102c6",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 67,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.012,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

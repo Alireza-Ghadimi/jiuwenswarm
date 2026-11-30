@@ -1,0 +1,10 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "hypothesis": "The provided conversation does not contain any information about baking for your uncle's birthday party.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "8371f0d8e5af449186ff7249d0a519ef"
+}

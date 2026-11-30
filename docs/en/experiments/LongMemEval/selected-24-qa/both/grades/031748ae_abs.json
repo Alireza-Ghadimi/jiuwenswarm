@@ -1,0 +1,10 @@
+{
+  "question_id": "031748ae_abs",
+  "hypothesis": "You lead a team of 5 engineers.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "14632f2c9dce4c3b965e6ac7b5768928"
+}

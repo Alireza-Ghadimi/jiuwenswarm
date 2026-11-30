@@ -1,0 +1,19 @@
+{
+  "question_id": "982b5123_abs",
+  "question": "When did I book the Airbnb in Sacramento?",
+  "hypothesis": "I do not have access to your personal booking history or private data, so I cannot tell you when you booked your Airbnb in Sacramento.",
+  "conversation_id": "lme-nomem-7e3cc241137f40c889fa6bbcb18f032e",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "90b4d6fddee14f45aad275aea5ffaa66",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 35,
+    "total_tokens": 63,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.062,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "6aeb4375",
+  "hypothesis": "I do not have access to your personal history or location data, so I cannot determine how many Korean restaurants you have tried.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0b1e3008735a4e09a562eb1b1aaf091f"
+}

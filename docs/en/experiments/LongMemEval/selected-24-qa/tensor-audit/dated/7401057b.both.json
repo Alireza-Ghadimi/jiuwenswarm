@@ -1,0 +1,17 @@
+{
+  "question_id": "7401057b",
+  "tensor_case": "7401057b",
+  "tensor_sha256": "7b32b20b8a2e8d4748a557d95846cbc9af6f3fd65dc6ad0782332ed06e19a7e0",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "d91ac98e32974a3da7e8b1e946c60b2e",
+  "request": "memt|d91ac98e32974a3da7e8b1e946c60b2e|query|89b155a613f746bc8ebb56ebeaefaa07",
+  "prompt_sha256": "73fa8c823a689196e333bbe70847fa5a0602a6e80af7b03bf2aa9ec041e69a37",
+  "input_ids_sha256": "0305e0c6e5198044e793ee1cb872711dbaa4cf6b7106b55ae82636accf375e66",
+  "input_tokens": 4734,
+  "answer": "You can redeem your accumulated Hilton Honors points for two free night's stays at any Hilton property.",
+  "finish_reason": "eos"
+}

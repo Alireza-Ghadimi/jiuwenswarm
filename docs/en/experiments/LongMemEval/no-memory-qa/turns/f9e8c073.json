@@ -1,0 +1,19 @@
+{
+  "question_id": "f9e8c073",
+  "question": "How many sessions of the bereavement support group did I attend?",
+  "hypothesis": "I do not have access to your personal attendance records, so I cannot determine how many sessions you attended.",
+  "conversation_id": "lme-nomem-1d3edca84e8643daadec29f53f319841",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "0da6e77dafa94ae29cb7f94b46b0135e",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 40,
+    "total_tokens": 62,
+    "completion_tokens": 22,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.862,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

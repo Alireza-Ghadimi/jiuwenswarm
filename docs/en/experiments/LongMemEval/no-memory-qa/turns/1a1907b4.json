@@ -1,0 +1,19 @@
+{
+  "question_id": "1a1907b4",
+  "question": "I've been thinking about making a cocktail for an upcoming get-together, but I'm not sure which one to choose. Any suggestions?",
+  "hypothesis": "For a crowd-pleasing option that is easy to prepare in batches, consider making a classic Mojito or a refreshing Sangria.",
+  "conversation_id": "lme-nomem-555cf175f66e43af9322c3d887adcde4",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "52e694ef2cb54bb58f5f42826ffdc14a",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 54,
+    "total_tokens": 82,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.083,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

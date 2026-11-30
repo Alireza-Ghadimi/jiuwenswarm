@@ -1,0 +1,19 @@
+{
+  "question_id": "c19f7a0b",
+  "question": "What time do I usually get home from work on weeknights?",
+  "hypothesis": "I do not have access to your personal schedule or daily routine, so I cannot determine what time you usually get home from work.",
+  "conversation_id": "lme-nomem-b2f8df69877744a3835bed67cb375bd2",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "8248229959dd496eb86eb2a17d87cded",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 40,
+    "total_tokens": 67,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.072,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

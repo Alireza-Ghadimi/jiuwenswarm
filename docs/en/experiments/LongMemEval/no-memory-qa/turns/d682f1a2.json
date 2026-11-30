@@ -1,0 +1,19 @@
+{
+  "question_id": "d682f1a2",
+  "question": "How many different types of food delivery services have I used recently?",
+  "hypothesis": "I do not have access to your personal history or past activities, so I cannot determine how many food delivery services you have used.",
+  "conversation_id": "lme-nomem-e854b8c27fdf41409695a5a2af4d45f7",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "2ebafa2be6c043d6b4d0269d6b7ed7a2",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 66,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.069,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

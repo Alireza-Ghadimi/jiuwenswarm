@@ -1,0 +1,250 @@
+{
+  "case": "2ebe6c90",
+  "question": "How many days did it take me to finish 'The Nightingale' by Kristin Hannah?",
+  "category": "temporal-reasoning",
+  "abstention": false,
+  "candidates": 43,
+  "coefficients": [
+    -0.02266359018444741,
+    0.07709758160273399,
+    0.07417571378837515,
+    0.10791383120399144,
+    0.1768359578513157,
+    0.03606134740647344,
+    0.04437293751979826,
+    0.10092972480343515,
+    0.1861497149463346,
+    0.2622038884164086
+  ],
+  "annotated": [
+    {
+      "chat": "session-020",
+      "source_session_id": "answer_c9d35c00_2",
+      "score": 24753.378093464213,
+      "rank": 1
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "answer_c9d35c00_1",
+      "score": 22973.2538423032,
+      "rank": 2
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-020",
+      "source_session_id": "answer_c9d35c00_2",
+      "score": 24753.378093464213
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "answer_c9d35c00_1",
+      "score": 22973.2538423032
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "1850bfb1",
+      "score": 20605.978093631176
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "sharegpt_jyMHY1J_31",
+      "score": 20380.647236757515
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "8fa64936_1",
+      "score": 20131.443383839884
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "a4e89c45",
+      "score": 20011.616879136876
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "c6bd5277",
+      "score": 19996.095586260864
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "7251948e_1",
+      "score": 19831.617714666823
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "0fe848c5_3",
+      "score": 19784.431595581806
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "0f73eee7_2",
+      "score": 19703.38307903794
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "ultrachat_430183",
+      "score": 19407.681649122856
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "453d354e_1",
+      "score": 19249.81351978604
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "ee82ed2c_1",
+      "score": 19132.5150901761
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "c17f3491",
+      "score": 19105.984982968057
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "sharegpt_4KvVSS8_9",
+      "score": 19003.87485959021
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "83cd701b_1",
+      "score": 18938.92932973979
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "sharegpt_vvrO577_0",
+      "score": 18924.978671931716
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "dddce60a_2",
+      "score": 18832.269810385296
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "b2ec709f_2",
+      "score": 18787.98362914422
+    },
+    {
+      "chat": "session-042",
+      "source_session_id": "sharegpt_oUowgpr_11",
+      "score": 18682.895221478153
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "c3c1f84a_1",
+      "score": 18588.128093700736
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "fe82a033_3",
+      "score": 18564.57916002831
+    },
+    {
+      "chat": "session-024",
+      "source_session_id": "sharegpt_gPmunOt_267",
+      "score": 18365.411901183747
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "ultrachat_474901",
+      "score": 18265.00476632841
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "9ccea2f0_2",
+      "score": 18159.75614988365
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "4d1b9b0d_4",
+      "score": 18071.833365856917
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "ultrachat_68168",
+      "score": 17898.575030857613
+    },
+    {
+      "chat": "session-031",
+      "source_session_id": "sharegpt_Y9mbtnD_0",
+      "score": 17772.268973291484
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "90e55108_3",
+      "score": 17722.25233270189
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "ultrachat_407308",
+      "score": 17621.945596914626
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "ultrachat_205501",
+      "score": 17568.844434317507
+    },
+    {
+      "chat": "session-043",
+      "source_session_id": "sharegpt_WddI4by_0",
+      "score": 17338.671307792745
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "ultrachat_164077",
+      "score": 17258.824885579535
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "ultrachat_1234",
+      "score": 17257.100755513544
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "ultrachat_319337",
+      "score": 17164.766685243852
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "sharegpt_lo6xUTv_0",
+      "score": 16920.40216614377
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "ultrachat_243955",
+      "score": 16862.190450384205
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "ultrachat_391635",
+      "score": 16852.663388764468
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "ultrachat_27073",
+      "score": 16729.015960975834
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "sharegpt_dKuJfSX_23",
+      "score": 16528.739711298993
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "ultrachat_4566",
+      "score": 15804.723991241457
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "ultrachat_442148",
+      "score": 15499.553913930595
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "ultrachat_241976",
+      "score": 15349.430670044201
+    }
+  ]
+}

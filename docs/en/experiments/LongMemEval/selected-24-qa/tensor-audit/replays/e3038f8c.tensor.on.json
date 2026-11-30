@@ -1,0 +1,18 @@
+{
+  "question_id": "e3038f8c",
+  "tensor_case": "e3038f8c",
+  "tensor_sha256": "19f2b0d7c3f6306c0250de59b09fce30bd404a5ec74b1f490882a68c8bcd00cb",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "1d413c5a1b964d6f996aff014ebea93d",
+  "request": "memt|1d413c5a1b964d6f996aff014ebea93d|query|d95342a4388b416bb2971b71af8ada8d",
+  "prompt_sha256": "81fc73859c153c81304f16becfff62090bd9b932b3aafe3da67455298091857a",
+  "input_ids_sha256": "be30416f222acb83b1966ddc8cf5b346e73e3ec4c780fa61f217ac8cd2a01d61",
+  "input_tokens": 36,
+  "answer": "You have 2 rare items in total.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

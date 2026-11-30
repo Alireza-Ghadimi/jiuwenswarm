@@ -1,0 +1,10 @@
+{
+  "question_id": "60036106",
+  "hypothesis": "I do not have access to your personal advertising data or campaign analytics, so I cannot provide the specific reach numbers for your Facebook and Instagram efforts.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d4346c4d5fa24625abbbbeceaf208eb1"
+}

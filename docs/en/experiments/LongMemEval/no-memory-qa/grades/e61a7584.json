@@ -1,0 +1,10 @@
+{
+  "question_id": "e61a7584",
+  "hypothesis": "I do not have access to your personal history or records, so I cannot know how long you have had your cat, Luna.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "7e5465149a8a49fd9ddda71b9b96203d"
+}

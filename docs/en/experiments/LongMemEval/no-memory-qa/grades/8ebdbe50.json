@@ -1,0 +1,10 @@
+{
+  "question_id": "8ebdbe50",
+  "hypothesis": "I do not have access to your personal records or history, so I cannot know which certification you completed last month.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "c06bb55e351340c0a0c1a06fb8b745ad"
+}

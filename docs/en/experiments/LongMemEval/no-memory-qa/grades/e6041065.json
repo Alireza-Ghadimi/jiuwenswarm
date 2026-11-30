@@ -1,0 +1,10 @@
+{
+  "question_id": "e6041065",
+  "hypothesis": "I do not have access to your personal travel history or packing records, so I cannot determine that percentage.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "4a2230ac8e5c4da79e89c7b0506236dd"
+}

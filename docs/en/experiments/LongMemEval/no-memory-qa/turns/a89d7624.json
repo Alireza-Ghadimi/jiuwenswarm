@@ -1,0 +1,19 @@
+{
+  "question_id": "a89d7624",
+  "question": "I'm planning a trip to Denver soon. Any suggestions on what to do there?",
+  "hypothesis": "Denver offers a vibrant mix of outdoor activities like hiking in Red Rocks Park, exploring the historic Union Station, and visiting the Denver Art Museum.",
+  "conversation_id": "lme-nomem-57ea42bf96c942e1887a4e9f7fcec7c1",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "59a984c3d3e3404fb99bbddd1e590f97",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 43,
+    "total_tokens": 72,
+    "completion_tokens": 29,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.138,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

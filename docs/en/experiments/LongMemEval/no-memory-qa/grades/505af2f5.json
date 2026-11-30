@@ -1,0 +1,10 @@
+{
+  "question_id": "505af2f5",
+  "hypothesis": "For a simple and delicious option, try mixing equal parts heavy cream and half-and-half with a splash of vanilla extract and a touch of maple syrup.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "ed8e058b846f481a8b65d0015cf65353"
+}

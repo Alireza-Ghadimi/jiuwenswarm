@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_4929293a",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal information or the specific dates of your cousin's wedding or Michael's engagement party.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "f7060ff9a3444ce1b2fa00a634a8f3a6"
+}

@@ -1,0 +1,8 @@
+{
+  "question_id": "e3038f8c",
+  "answer": "Based on the provided memory, you have a total of 99 rare items (57 rare vinyl records, 25 rare coins, 12 rare figurines, and 5 valuable rare books).",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "4b01ccc3e65f4a1796714ba79004598e"
+}

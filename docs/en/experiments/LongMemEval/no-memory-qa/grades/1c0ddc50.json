@@ -1,0 +1,10 @@
+{
+  "question_id": "1c0ddc50",
+  "hypothesis": "You can listen to audiobooks or podcasts, practice mindfulness meditation, catch up on emails, or learn a new language through mobile apps.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "20b8fabd4de84c8cabfdfebd81b40bd2"
+}

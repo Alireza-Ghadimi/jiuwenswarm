@@ -1,0 +1,17 @@
+{
+  "question_id": "gpt4_5438fa52",
+  "question": "Which event happened first, my attendance at a cultural festival or the start of my Spanish classes?",
+  "hypothesis": "The cultural festival happened first, as you attended it in February and started your Spanish classes in March.",
+  "conversation_id": "lme-nomem-3f8e3ce81d1f4f34a4d7d0d7e8491278",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|75560c503c2449a09fa6f9af07763c50|query|e2e649df4f2c415cb8d409705b4c7bbb",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 45,
+    "completion_tokens": 21,
+    "total_tokens": 66
+  },
+  "seconds": 1.787,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

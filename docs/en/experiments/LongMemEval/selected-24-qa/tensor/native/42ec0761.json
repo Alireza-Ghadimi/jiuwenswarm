@@ -1,0 +1,13 @@
+{
+  "native_session": "7c1e29ad36ac43a7a5bd344cd6e5bb27",
+  "request_id": "memt|7c1e29ad36ac43a7a5bd344cd6e5bb27|query|45c8e78b44df4e01acce0af73241bd03",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "2bf3ade7fdd254b7eb66f692e3258775f94fc08fa0e3a23ace8bdd656f5c8dc4",
+  "memory_updated": false,
+  "input_tokens": 39,
+  "output_tokens": 43,
+  "answer": "I do not have access to your personal belongings or inventory, so I cannot confirm whether you have a spare screwdriver. You will need to check your own tools or purchase one if you do not have one.",
+  "finish_reason": "eos",
+  "prompt_sha256": "a03c896c85175fcbc3ff7bc380330a746f206f499462e2d24245246546c82481"
+}

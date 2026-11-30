@@ -1,0 +1,10 @@
+{
+  "question_id": "08f4fc43",
+  "hypothesis": "The number of days between a specific Sunday and the following Ash Wednesday varies each year, typically falling between 34 and 40 days depending on the date of Easter.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "2d0dc4fb114d4845b8f3e7a10830c077"
+}

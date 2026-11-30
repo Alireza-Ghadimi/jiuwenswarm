@@ -1,0 +1,10 @@
+{
+  "question_id": "c18a7dc8",
+  "hypothesis": "I cannot answer this question because I do not know your current age or the year you graduated from college.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "201cf90caff24504b5056a3f529c35c7"
+}

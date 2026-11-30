@@ -1,0 +1,10 @@
+{
+  "question_id": "603deb26",
+  "hypothesis": "I do not have access to your personal history or memory, so I cannot know how many times you have made a Negroni.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "c1d735e04e484a058242d9813f0e2f84"
+}

@@ -1,0 +1,18 @@
+{
+  "question_id": "gpt4_fa19884d",
+  "tensor_case": "gpt4_fa19884d",
+  "tensor_sha256": "7534d26c45c206a44eb537dfe21ec0927e44f1d5cf26d882cf87ea4626f1325e",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "8440e05b9a6a4d2ea2b2b31577be2b25",
+  "request": "memt|8440e05b9a6a4d2ea2b2b31577be2b25|query|8fa93bb7369244e8b9a467c0a39a7d56",
+  "prompt_sha256": "bf5c33b3d11c3711addc31f6c7727f4b27fc3479fca9a2154ade70d846a14cca",
+  "input_ids_sha256": "7157d0196e450262daba25fa57ddcacad59d226a1ca733e19513a1a796066031",
+  "input_tokens": 4789,
+  "answer": "Based on the provided memory, there is no record of the user starting to listen to a specific artist last Friday; the most recent music-related activity recorded for a Friday (March 31, 2023) involves attending a 'Phantom of the Opera' Q&A and expressing interest in bluegrass music, but not starting a new artist.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

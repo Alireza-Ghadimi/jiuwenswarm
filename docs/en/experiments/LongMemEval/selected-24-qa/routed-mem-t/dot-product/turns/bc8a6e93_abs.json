@@ -1,0 +1,17 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "question": "What did I bake for my uncle's birthday party?",
+  "hypothesis": "The provided conversation history does not contain any information about baking or a birthday party, so it is impossible to determine what you baked.",
+  "conversation_id": "lme-nomem-223fda849bd045faa2cca986b2dd7f18",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|0065e1817b52417dbdb0dcbc439c8434|query|3297604993ce41f3a26f31e217330f66",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "completion_tokens": 27,
+    "total_tokens": 64
+  },
+  "seconds": 5.517,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

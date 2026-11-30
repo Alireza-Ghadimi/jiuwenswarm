@@ -1,0 +1,13 @@
+{
+  "native_session": "471c577cf26b435e8ceb2062baa09158",
+  "request_id": "memt|471c577cf26b435e8ceb2062baa09158|query|9275a86cc5494e9dbaf32d12dfe6375d",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "34015811f6418935f0e41b816c9bff1947e31e4f7b8f99a1462f92d64bb6e7fd",
+  "memory_updated": false,
+  "input_tokens": 40,
+  "output_tokens": 26,
+  "answer": "The total cost is $50, which includes the $25 discounted consultation fee and the $25 flea medication.",
+  "finish_reason": "eos",
+  "prompt_sha256": "b034f6912b10c339ce60b07f1c3e05a4f7ffc5108c00403b7832304e60bf5818"
+}

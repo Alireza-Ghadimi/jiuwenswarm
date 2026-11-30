@@ -1,0 +1,23 @@
+[
+  {
+    "question_id": "6a1eabeb",
+    "reference": "25 minutes and 50 seconds (or 25:50)",
+    "wrong_tensor": "a3332713",
+    "wrong_answer": "I don't have that information in our conversation history.",
+    "wrong_correct": false
+  },
+  {
+    "question_id": "a3332713",
+    "reference": "$200",
+    "wrong_tensor": "27016adc",
+    "wrong_answer": "The total amount spent on gifts for your coworker and brother is $100.",
+    "wrong_correct": false
+  },
+  {
+    "question_id": "27016adc",
+    "reference": "10%",
+    "wrong_tensor": "6a1eabeb",
+    "wrong_answer": "The provided text does not contain information about the cost of renovations for your current house or the price of a countryside property, so it is impossible to calculate this percentage.",
+    "wrong_correct": false
+  }
+]

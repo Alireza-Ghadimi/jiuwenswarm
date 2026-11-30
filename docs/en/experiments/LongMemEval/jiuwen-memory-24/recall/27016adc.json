@@ -1,0 +1,56 @@
+{
+  "question": "What percentage of the countryside property's price is the cost of the renovations I plan to do on my current house?",
+  "case": "27016adc",
+  "evidence": [
+    {
+      "unit_id": "9dfd9f27-46ea-426c-8888-d08cb7cdb166",
+      "score": 0.3333333333333333,
+      "content": "Applying the chain rule of differentiation to the polar form of the wave function derives the Madelung equations, which have the form of the continuity equation and the Euler equation of fluid mechanics."
+    },
+    {
+      "unit_id": "73433988-6702-4336-bb8d-334014fb368d",
+      "score": 0.3,
+      "content": "The user's city government is implementing a plan to switch to electric buses and maintenance vehicles."
+    },
+    {
+      "unit_id": "e47111dc-b226-49f4-9fa6-ad39abc2f16a",
+      "score": 0.3,
+      "content": "The user is interested in the impact of healthcare changes on the overall health of people in Drogheda."
+    },
+    {
+      "unit_id": "88b07470-fb14-4be8-b3b1-398d237e82f9",
+      "score": 0.2962962962962963,
+      "content": "The user is trying to establish a consistent cleaning routine and is looking for advice on how to keep the user's bedroom tidy."
+    },
+    {
+      "unit_id": "ed5893b7-3b5c-43ef-add9-44b4f0651ae3",
+      "score": 0.2692307692307692,
+      "content": "The user is interested in the potential impact of the Belt and Road Initiative (BRI) on China's economy and culture."
+    },
+    {
+      "unit_id": "bca61232-6a44-42c7-9072-8d79455a9e29",
+      "score": 0.2608695652173913,
+      "content": "The user is still loving the soundtrack of \"Hamilton\" and has tried to learn some of the rap lyrics."
+    },
+    {
+      "unit_id": "f739c746-dd26-4d6b-9e1f-0fd5ca1bdb23",
+      "score": 0.25,
+      "content": "On 2023-05-29, the user asked for help calculating the area of the user's farm pasture."
+    },
+    {
+      "unit_id": "7dca74d8-2b37-4afd-bc87-d194ee8ceeb8",
+      "score": 0.25,
+      "content": "On 2023-05-30, the user asked where to find the weights of the portfolios."
+    },
+    {
+      "unit_id": "8cba333d-900b-45bf-af1d-34e342c7a913",
+      "score": 0.25,
+      "content": "On 2023-05-22, the user plans to visit an antique furniture dealer's shop soon to see if he has pieces matching the user's grandmother's Victorian-era chest."
+    },
+    {
+      "unit_id": "7d1bde14-0b30-4f96-be5d-21b4d957f571",
+      "score": 0.23809523809523808,
+      "content": "The user is unsure if Dr. Bronner's castile soap is strong enough to tackle tougher stains."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "edced276_abs",
+  "question": "How many days did I spend in total traveling in Hawaii and in Seattle?",
+  "hypothesis": "I do not have access to your personal travel history, so I cannot determine the total number of days you spent traveling in Hawaii and Seattle.",
+  "conversation_id": "lme-nomem-b950c541d49e48c2b2da951b0529d092",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "c9e1277ec49140f68fd709f60f908595",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 70,
+    "completion_tokens": 29,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.129,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

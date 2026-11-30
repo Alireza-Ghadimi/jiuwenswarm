@@ -1,0 +1,10 @@
+{
+  "question_id": "71315a70",
+  "hypothesis": "I do not have access to your personal records or history, so I cannot determine how many hours you have spent on your abstract ocean sculpture.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "bbf37688189f427281c61083e403b9f9"
+}

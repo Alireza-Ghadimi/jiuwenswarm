@@ -1,0 +1,19 @@
+{
+  "question_id": "eace081b",
+  "question": "Where am I planning to stay for my birthday trip to Hawaii?",
+  "hypothesis": "I do not have access to your personal plans or itinerary, so I cannot know where you are staying for your birthday trip to Hawaii.",
+  "conversation_id": "lme-nomem-3e88e06b005249d9bc3172b5eef4a3f3",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "fed94f9f9da546a4aa30554c18c303bd",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 67,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.061,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

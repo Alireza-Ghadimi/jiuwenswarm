@@ -1,0 +1,10 @@
+{
+  "question_id": "8a137a7f",
+  "hypothesis": "I cannot determine what type of bulb you replaced because you have not provided any details about the lamp or the bulb in your question.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0a3cb67e0e104d2caf3f34025a3118f2"
+}

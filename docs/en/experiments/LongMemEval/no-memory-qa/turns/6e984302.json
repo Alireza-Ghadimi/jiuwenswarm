@@ -1,0 +1,19 @@
+{
+  "question_id": "6e984302",
+  "question": "I mentioned an investment for a competition four weeks ago? What did I buy?",
+  "hypothesis": "I do not have access to your personal history or past conversations, so I cannot know what investment you mentioned or purchased.",
+  "conversation_id": "lme-nomem-5980981d810f4b019415ca17d9b05ef8",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "82b0a3d8aa7c4bd6b3ca513db26fe324",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "total_tokens": 67,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.982,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

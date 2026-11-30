@@ -1,0 +1,19 @@
+{
+  "question_id": "0862e8bf_abs",
+  "question": "What is the name of my hamster?",
+  "hypothesis": "I do not have access to your personal information, so I do not know the name of your hamster.",
+  "conversation_id": "lme-nomem-2cee044ec2c7402896222db84ec9863b",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "4b300b84245a498bad882511e8c5a493",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 35,
+    "total_tokens": 58,
+    "completion_tokens": 23,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.905,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

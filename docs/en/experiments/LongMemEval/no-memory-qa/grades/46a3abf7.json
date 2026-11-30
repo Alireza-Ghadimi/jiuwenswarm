@@ -1,0 +1,10 @@
+{
+  "question_id": "46a3abf7",
+  "hypothesis": "I do not have access to your personal information or physical possessions, so I cannot determine how many tanks you currently have.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d8f89bac754b49f8bd4da0b62488c316"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "a4996e51",
+  "question": "How many hours do I work in a typical week during peak campaign seasons?",
+  "hypothesis": "During peak campaign seasons, it is common for staff and volunteers to work 50 to 70+ hours per week.",
+  "conversation_id": "lme-nomem-bd5dfafb628c4b6fa05f6775abf54d22",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "004e5fcfa38f4dfda2335fe38d6aae1a",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 68,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.058,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

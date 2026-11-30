@@ -1,0 +1,8 @@
+{
+  "question_id": "gpt4_5438fa52",
+  "answer": "The start of your Spanish classes happened first, as you mentioned taking them three months ago, while the cultural festival was a recent event that occurred last weekend.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "60c7fef6072a4fa0a973d526623037b5"
+}

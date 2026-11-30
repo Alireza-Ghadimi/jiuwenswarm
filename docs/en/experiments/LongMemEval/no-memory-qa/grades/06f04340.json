@@ -1,0 +1,10 @@
+{
+  "question_id": "06f04340",
+  "hypothesis": "Since you haven't specified which ingredients you have grown, I cannot provide a specific recipe, but generally, a simple stir-fry, salad, or roasted dish is an excellent way to highlight fresh homegrown produce.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d991cb14a08f4cf0a61ab53f40bae506"
+}

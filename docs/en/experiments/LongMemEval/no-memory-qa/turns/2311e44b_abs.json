@@ -1,0 +1,19 @@
+{
+  "question_id": "2311e44b_abs",
+  "question": "How many pages do I have left to read in 'Sapiens'?",
+  "hypothesis": "I cannot determine how many pages you have left to read in *Sapiens* because I do not know which edition you are using or how far along you are in the book.",
+  "conversation_id": "lme-nomem-050eb4758b334ff5b89135b52a6c96e4",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "1424d916a6c04bd194dafdf63716c52f",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 79,
+    "completion_tokens": 38,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.445,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "6a1eabeb",
+  "hypothesis": "The provided conversation does not state your personal best time in the charity 5K run.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "39e9b5067c4c45858d23104c205c72f4"
+}

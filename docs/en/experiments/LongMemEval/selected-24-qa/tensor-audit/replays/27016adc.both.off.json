@@ -1,0 +1,18 @@
+{
+  "question_id": "27016adc",
+  "tensor_case": "27016adc",
+  "tensor_sha256": "223752702df339fb081b3b628258e5ee352ebdc2fd719b96829c3a4c813247f4",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "370c7758c50c446eb288801e2850cd94",
+  "request": "memt|370c7758c50c446eb288801e2850cd94|query|5c76805c72534f2fad2243c5d6a5d3bd",
+  "prompt_sha256": "1038ff0e4ccdf28d7e9e4453be8a0a37a4cd49a891b54dfbcb09f1dfa3ce241e",
+  "input_ids_sha256": "3fb9a40e75de66e34bc2ad24be5056d1ac6fac3baa25b25b09f260021a9ead56",
+  "input_tokens": 4721,
+  "answer": "The renovation cost of $20,000 represents 10% of the $200,000 price of the rural property.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "1568498a",
+  "hypothesis": "I cannot answer this question because I do not have access to your previous game history or memory of past interactions.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "66263f269ce7483dba0a46b02a30c7d9"
+}

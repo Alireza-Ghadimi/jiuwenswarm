@@ -1,0 +1,19 @@
+{
+  "question_id": "2a1811e2",
+  "question": "How many days had passed between the Hindu festival of Holi and the Sunday mass at St. Mary's Church?",
+  "hypothesis": "The provided text does not contain information regarding the dates of Holi or the Sunday mass at St. Mary's Church, so it is impossible to determine the number of days that passed between them.",
+  "conversation_id": "lme-nomem-6c209a3b7fbd428b949d1f98263b95f1",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "1b5c2b355a0040e0b20d5d1cb4d16174",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 49,
+    "total_tokens": 89,
+    "completion_tokens": 40,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.492,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

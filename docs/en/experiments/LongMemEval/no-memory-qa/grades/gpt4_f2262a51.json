@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_f2262a51",
+  "hypothesis": "I do not have access to your personal medical records or history, so I cannot determine how many doctors you have visited.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "c95ebaafad1449d2895ea6ad1583482e"
+}

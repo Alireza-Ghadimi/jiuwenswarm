@@ -1,0 +1,19 @@
+{
+  "question_id": "07741c44",
+  "question": "Where do I initially keep my old sneakers?",
+  "hypothesis": "You should initially keep your old sneakers in a clean, dry place away from direct sunlight, such as a closet or storage box, to prevent damage and preserve their condition.",
+  "conversation_id": "lme-nomem-db0afd61838e47faad9dfedca9109a4c",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "c2287c7742044e919ac7f0e72ba2791c",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 35,
+    "total_tokens": 70,
+    "completion_tokens": 35,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.306,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

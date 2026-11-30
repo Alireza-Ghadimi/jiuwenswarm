@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_fe651585",
+  "hypothesis": "Alex became a parent first, as she adopted a baby girl in January 2023, whereas Rachel's twins were born in February 2023.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "92f49658d72e46de920a8122d52b343e"
+}

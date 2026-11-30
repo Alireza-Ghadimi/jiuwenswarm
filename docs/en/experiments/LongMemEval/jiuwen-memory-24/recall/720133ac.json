@@ -1,0 +1,56 @@
+{
+  "question": "What is the total cost of Lola's vet visit and flea medication?",
+  "case": "720133ac",
+  "evidence": [
+    {
+      "unit_id": "d41f445f-16cd-4a61-8caf-25b199489ffd",
+      "score": 0.3125,
+      "content": "The user's friend Rachel borrowed the user's pet grooming kit."
+    },
+    {
+      "unit_id": "1ee94f3d-909b-4707-8b5f-a6adf202afa6",
+      "score": 0.2916666666666667,
+      "content": "The SpaceCat component calculates the angle between the mouse cursor and the center of the space cat image to rotate the eyes."
+    },
+    {
+      "unit_id": "31add294-0fc7-4bdf-9479-b53c9e28747c",
+      "score": 0.2727272727272727,
+      "content": "The user's mortgage broker is named Mike."
+    },
+    {
+      "unit_id": "17bb7c95-7601-4eca-98fb-835e73a8617b",
+      "score": 0.2702702702702703,
+      "content": "On 2023-05-20, the user asked the assistant for the assistant's opinion on using Instagram's Reels feature to drive traffic to the user's YouTube channel."
+    },
+    {
+      "unit_id": "5ed83040-8212-4372-a51e-32693153a717",
+      "score": 0.25,
+      "content": "The SpaceCat React component uses the useEffect and useState hooks to track mouse cursor movement and rotate the cat's eyes."
+    },
+    {
+      "unit_id": "7923926b-49cd-4441-9c9e-9ef3252e0ec7",
+      "score": 0.2222222222222222,
+      "content": "The user's music box does not have a maker's mark or signature."
+    },
+    {
+      "unit_id": "52083246-b8ea-4a7f-8a0d-4ac9b670e444",
+      "score": 0.21428571428571427,
+      "content": "The user's music box plays perfectly and has intricate carvings."
+    },
+    {
+      "unit_id": "dd269255-7d62-4380-a574-492173abb232",
+      "score": 0.20689655172413793,
+      "content": "On 2023-05-18, the user took Lola to the vet and received a discounted consultation fee of $50 as a regular customer."
+    },
+    {
+      "unit_id": "00f6810c-43be-48c9-8eac-53698f68834c",
+      "score": 0.1875,
+      "content": "The user adds steamed carrots and green beans to Max's dog food."
+    },
+    {
+      "unit_id": "de7a8dba-0a12-470e-8a1a-c032feca78c7",
+      "score": 0.1875,
+      "content": "The user is an art enthusiast fascinated by Monet's water lily paintings."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "question_id": "f685340e",
+  "tensor_case": "f685340e",
+  "tensor_sha256": "b286d525ba7af29a2a0c40839b1a46a86f5cd3f363180d1b2c310529a60871ff",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "7eb60fc83688454b9a22990b1a061d12",
+  "request": "memt|7eb60fc83688454b9a22990b1a061d12|query|dd1c18f6e25f43f198ddddc119d1f1e8",
+  "prompt_sha256": "857af03f737e7d54ebeff0cd53f6c1886c862aef422e5750b5e2ad78ceff39e1",
+  "input_ids_sha256": "e4031640bf58dc6c4727e2a8b4231640048241d3ce73d156f0f45f4d370b3668",
+  "input_tokens": 48,
+  "answer": "The provided text does not contain information about your past or current tennis playing frequency.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

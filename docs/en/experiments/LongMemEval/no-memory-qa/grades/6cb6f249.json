@@ -1,0 +1,10 @@
+{
+  "question_id": "6cb6f249",
+  "hypothesis": "I do not have access to your personal history or activity logs, so I cannot determine how many days you took social media breaks.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "7bb43798421e4c1db62a30e46fd8fed4"
+}

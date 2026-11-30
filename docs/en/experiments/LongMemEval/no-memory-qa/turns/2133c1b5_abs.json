@@ -1,0 +1,19 @@
+{
+  "question_id": "2133c1b5_abs",
+  "question": "How long have I been living in my current apartment in Shinjuku?",
+  "hypothesis": "I do not have access to your personal information or living history, so I cannot determine how long you have lived in your apartment.",
+  "conversation_id": "lme-nomem-3dcbac5136884ce1beb11c83d3f7842d",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "47f1d0d6bba04088ab950d4c64ce3e16",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 68,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.03,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

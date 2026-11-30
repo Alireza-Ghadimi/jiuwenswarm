@@ -1,0 +1,10 @@
+{
+  "question_id": "edced276",
+  "hypothesis": "I do not have access to your personal travel history, so I cannot determine the total number of days you spent traveling in Hawaii and New York City.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "fabe97c8a0534ba688bdac4a29dec3b8"
+}

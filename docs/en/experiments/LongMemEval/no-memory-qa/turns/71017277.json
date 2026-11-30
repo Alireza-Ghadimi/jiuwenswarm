@@ -1,0 +1,19 @@
+{
+  "question_id": "71017277",
+  "question": "I received a piece of jewelry last Saturday from whom?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal history or private communications.",
+  "conversation_id": "lme-nomem-6c70df8593f846d492ac6963bfb59a2f",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "85621201633e4a00a3e5f8abdbc56405",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 57,
+    "completion_tokens": 20,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.8,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "29f2956b_abs",
+  "hypothesis": "The amount of time you should dedicate to practicing violin varies by skill level, but a common recommendation is 30 to 60 minutes daily for consistent progress.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "7fd6ed65364e416bb00dee0251bccf35"
+}

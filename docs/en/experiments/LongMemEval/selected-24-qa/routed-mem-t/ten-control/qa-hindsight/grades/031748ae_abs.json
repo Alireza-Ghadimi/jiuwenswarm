@@ -1,0 +1,10 @@
+{
+  "question_id": "031748ae_abs",
+  "hypothesis": "The provided context does not contain information about a role titled \"Software Engineer Manager\" or the number of engineers you led when you started in that specific position; it only states that you are a Senior Software Engineer who leads a team of 5 engineers.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "f54c4d85d3464915aa9cecacd26d8efc"
+}

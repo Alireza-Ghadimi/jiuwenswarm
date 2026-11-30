@@ -1,0 +1,17 @@
+{
+  "question_id": "f685340e",
+  "tensor_case": "f685340e",
+  "tensor_sha256": "b286d525ba7af29a2a0c40839b1a46a86f5cd3f363180d1b2c310529a60871ff",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "13c7281a80a74766bba85d9764dec19d",
+  "request": "memt|13c7281a80a74766bba85d9764dec19d|query|6e3e6cebfe214600afa6afc561b4c0f3",
+  "prompt_sha256": "963a25f98f0e7ddf5159aa0dee7f0b96c1920c4bc78bb3fc09919b5a97bb260a",
+  "input_ids_sha256": "a2bc5e0a80144c2091634d239632ad0d145957b63f7eb23066f7fe9e7b15843e",
+  "input_tokens": 92,
+  "answer": "I do not have access to your personal chat history or memory of past conversations, so I cannot determine how often you previously played tennis or how often you play now.",
+  "finish_reason": "eos"
+}

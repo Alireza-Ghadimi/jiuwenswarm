@@ -1,0 +1,19 @@
+{
+  "question_id": "c8c3f81d",
+  "question": "What brand are my favorite running shoes?",
+  "hypothesis": "I do not have access to your personal preferences or purchase history, so I cannot know which brand of running shoes you favor.",
+  "conversation_id": "lme-nomem-ca8f6b87cdbd4abaa6b66b6706cbf0a7",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "6b6a12a0b0da41558a6f27ca987974c0",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 34,
+    "total_tokens": 60,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.975,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

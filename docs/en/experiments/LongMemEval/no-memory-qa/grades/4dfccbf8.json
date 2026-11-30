@@ -1,0 +1,10 @@
+{
+  "question_id": "4dfccbf8",
+  "hypothesis": "I do not have access to your personal history or past interactions, so I cannot know what you did with Rachel.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "adb170ec675f40f188e4d38064822e9a"
+}

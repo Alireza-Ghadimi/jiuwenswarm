@@ -1,0 +1,19 @@
+{
+  "question_id": "157a136e",
+  "question": "How many years older is my grandma than me?",
+  "hypothesis": "I cannot determine the age difference because you have not provided your age or your grandma's age.",
+  "conversation_id": "lme-nomem-9729cf61cb754c0fa6cea3547b8088a7",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "57482ae3023340ba84fdecb83de2b9f1",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 56,
+    "completion_tokens": 20,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.774,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

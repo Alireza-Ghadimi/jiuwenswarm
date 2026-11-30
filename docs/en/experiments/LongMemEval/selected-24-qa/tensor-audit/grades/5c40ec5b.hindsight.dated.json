@@ -1,0 +1,8 @@
+{
+  "question_id": "5c40ec5b",
+  "answer": "You have met up with Alex from Germany twice.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "9ab2a1bc3d504ae4b4004b21a1bc7cab"
+}

@@ -1,0 +1,17 @@
+{
+  "question_id": "gpt4_fe651585",
+  "question": "Who became a parent first, Rachel or Alex?",
+  "hypothesis": "Rachel became a parent first, as she gave birth to twins in January, while Alex is expecting a baby in February.",
+  "conversation_id": "lme-nomem-5a81b9c3c63d41c7999f071381260dd7",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|9a6d3b3f44254d03abc5db0b41128c28|query|5fb45652986a4e7ba30245325407887e",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "completion_tokens": 25,
+    "total_tokens": 61
+  },
+  "seconds": 2.137,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

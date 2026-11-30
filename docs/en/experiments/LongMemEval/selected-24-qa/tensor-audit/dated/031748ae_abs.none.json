@@ -1,0 +1,17 @@
+{
+  "question_id": "031748ae_abs",
+  "tensor_case": "031748ae_abs",
+  "tensor_sha256": "44dfae4e45b5e7cff07e15919b823cb5ab1e2e5b7d7ed2fb1626af597972e1ef",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "50beca9a405f4c91bec1f51dc89863d0",
+  "request": "memt|50beca9a405f4c91bec1f51dc89863d0|query|2fd92e8aa814452a9b646f719a6fefdb",
+  "prompt_sha256": "dfb5164fe656438cd398440c0271b4a51b4c1afc565315078911e3d232feda3f",
+  "input_ids_sha256": "71dfb7c8153a13849fe5f036f1eac1e7355ee75407b5fb0ce76e1186977677fc",
+  "input_tokens": 88,
+  "answer": "I do not have access to your personal chat history or specific employment details, so I cannot determine how many engineers you lead.",
+  "finish_reason": "eos"
+}

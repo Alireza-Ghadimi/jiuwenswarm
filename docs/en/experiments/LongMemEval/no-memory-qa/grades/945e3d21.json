@@ -1,0 +1,10 @@
+{
+  "question_id": "945e3d21",
+  "hypothesis": "While individual needs vary, attending yoga classes two to three times per week is generally recommended to effectively help manage anxiety.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "72d52efdba6642778cf1a03ee6289447"
+}

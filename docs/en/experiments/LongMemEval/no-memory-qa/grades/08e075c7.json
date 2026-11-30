@@ -1,0 +1,10 @@
+{
+  "question_id": "08e075c7",
+  "hypothesis": "I do not have access to your personal usage history or account data, so I cannot determine how long you have been using your Fitbit Charge 3.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "4f0631254cd44c8aac259b02e8b69b69"
+}

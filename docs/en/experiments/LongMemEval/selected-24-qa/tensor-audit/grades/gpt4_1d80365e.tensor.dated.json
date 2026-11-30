@@ -1,0 +1,8 @@
+{
+  "question_id": "gpt4_1d80365e",
+  "answer": "You spent 4 days on your solo camping trip to Yosemite National Park.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "c33d63272d7b46f4a19b5bdd2083f2b2"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "7e00a6cb",
+  "question": "I'm planning my trip to Amsterdam again and I was wondering, what was the name of that hostel near the Red Light District that you recommended last time?",
+  "hypothesis": "I do not have a memory of our past conversations, so I cannot recall the specific hostel I recommended previously.",
+  "conversation_id": "lme-nomem-cfcfcc50acf2412f83f1fd331a374ec4",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "2f75c8d89efe4e5caa1319850114f26f",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 57,
+    "total_tokens": 80,
+    "completion_tokens": 23,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.913,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

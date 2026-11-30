@@ -1,0 +1,10 @@
+{
+  "question_id": "2698e78f_abs",
+  "hypothesis": "You do not see Dr. Johnson; you see Dr. Smith every week for help with boundary-setting and related issues.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "149136427a554518830baaa1d4a7ce26"
+}

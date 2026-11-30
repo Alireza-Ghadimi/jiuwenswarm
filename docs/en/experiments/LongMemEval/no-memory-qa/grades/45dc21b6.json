@@ -1,0 +1,10 @@
+{
+  "question_id": "45dc21b6",
+  "hypothesis": "I do not have access to your personal history or past actions, so I cannot know how many of Emma's recipes you have tried.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "feaf742784a94281b96db249d09e2cac"
+}

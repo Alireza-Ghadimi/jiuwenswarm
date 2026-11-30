@@ -1,0 +1,10 @@
+{
+  "question_id": "618f13b2",
+  "hypothesis": "I do not have access to your personal history or physical activities, so I cannot know how many times you have worn your sneakers.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "992cc1b24a254074b7855b2011f3127a"
+}

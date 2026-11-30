@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_f420262c",
+  "hypothesis": "I do not have access to your personal travel history or past flight records, so I cannot determine which airlines you have flown with.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "88840cab35764966830858c7919d63a9"
+}

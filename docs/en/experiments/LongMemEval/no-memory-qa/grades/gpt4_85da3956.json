@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_85da3956",
+  "hypothesis": "I do not have access to your personal attendance records or history, so I cannot determine when you attended the 'Summer Nights' festival.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "dc01cfb673ef4b219ead863ef23a5a68"
+}

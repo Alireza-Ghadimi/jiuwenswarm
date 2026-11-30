@@ -1,0 +1,10 @@
+{
+  "question_id": "577d4d32",
+  "hypothesis": "There is no universal time, but you should establish a consistent daily cutoff that allows you to disconnect and recharge before sleep.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "de8d8d2b3b124577b26ec52af8279c98"
+}

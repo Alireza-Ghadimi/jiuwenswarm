@@ -1,0 +1,19 @@
+{
+  "question_id": "9ee3ecd6",
+  "question": "How many points do I need to earn to redeem a free skincare product at Sephora?",
+  "hypothesis": "You need 150 Beauty Insider points to redeem a free skincare product at Sephora.",
+  "conversation_id": "lme-nomem-0ffb685fcf4c4e228816f5dd73852802",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "0c4ad9c6f5f74bee9d411568d1735236",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 44,
+    "total_tokens": 64,
+    "completion_tokens": 20,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.802,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

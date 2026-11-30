@@ -1,0 +1,17 @@
+{
+  "question_id": "gpt4_1d80365e",
+  "question": "How many days did I spend on my solo camping trip to Yosemite National Park?",
+  "hypothesis": "The provided conversation does not mention a solo camping trip to Yosemite National Park, so the number of days spent on such a trip cannot be determined from the text.",
+  "conversation_id": "lme-nomem-88a20fa83c8946709faed29848fdbb4e",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|3afc3906f8b6446e9bc3ff5d24a45c6e|query|dce9ab1bc12442fd89aea5efec6de1bb",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 33,
+    "total_tokens": 75
+  },
+  "seconds": 5.976,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

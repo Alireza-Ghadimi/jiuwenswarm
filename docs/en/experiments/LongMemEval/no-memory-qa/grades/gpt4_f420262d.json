@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_f420262d",
+  "hypothesis": "I do not have access to your personal travel history or past interactions, so I cannot know which airline you flew with on Valentine's Day.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "63ebc7330afb4aecb99a0fd69d5e359f"
+}

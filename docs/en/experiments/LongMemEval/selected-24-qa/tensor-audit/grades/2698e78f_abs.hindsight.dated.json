@@ -1,0 +1,8 @@
+{
+  "question_id": "2698e78f_abs",
+  "answer": "The provided memory does not contain any information about a Dr. Johnson; it only records that you see Dr. Smith for therapy.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "7fbeb86999454b8191f69ea11e3eb9aa"
+}

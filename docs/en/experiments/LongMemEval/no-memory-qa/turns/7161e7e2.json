@@ -1,0 +1,19 @@
+{
+  "question_id": "7161e7e2",
+  "question": "I'm checking our previous chat about the shift rotation sheet for GM social media agents. Can you remind me what was the rotation for Admon on a Sunday?",
+  "hypothesis": "I do not have access to your previous chat history or specific internal documents like a shift rotation sheet, so I cannot tell you what Admon's schedule was on a Sunday.",
+  "conversation_id": "lme-nomem-c70abcd5fb6a4eadb548c8f015b0acc4",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "1bcb1ad364ce465eac7d716c2da85027",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 58,
+    "total_tokens": 94,
+    "completion_tokens": 36,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.374,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

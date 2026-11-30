@@ -1,0 +1,13 @@
+{
+  "native_session": "9f56d404467e4541886b9b39f4896ce9",
+  "request_id": "memt|9f56d404467e4541886b9b39f4896ce9|query|c3c566068aa64b03a347f987ab5b7b58",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "4ae107f03d43e365a635d21431461de96fe2fc714b228847f0fb07866dc7a5a3",
+  "memory_updated": false,
+  "input_tokens": 37,
+  "output_tokens": 26,
+  "answer": "I don't have access to your personal history or location data, so I cannot know how many Italian restaurants you have tried.",
+  "finish_reason": "eos",
+  "prompt_sha256": "6e668798fe26a1ef6f7317475b3a7904beaec84430ae463550bdab8224357939"
+}

@@ -1,0 +1,17 @@
+{
+  "question_id": "5c40ec5b",
+  "tensor_case": "5c40ec5b",
+  "tensor_sha256": "fd9fed47760113f79807991fd275c8016d3ebb771d0d080603b16789876d5fcd",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "0df9032309d14d1788f5ffe904cfa096",
+  "request": "memt|0df9032309d14d1788f5ffe904cfa096|query|6a9e9ecfc9784a309a70a0cbd7062eb3",
+  "prompt_sha256": "21234624c81110393a0278a8a8f83c8e1fe6ce1a1f982b8c4d4fb9ca58e182a2",
+  "input_ids_sha256": "aa2fdc179ec7a1691b31329ad90b2f448fe7de38dc001ffa8c19f79ef36c0570",
+  "input_tokens": 82,
+  "answer": "You have met up with Alex from Germany twice.",
+  "finish_reason": "eos"
+}

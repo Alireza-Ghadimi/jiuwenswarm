@@ -1,0 +1,19 @@
+{
+  "question_id": "c4f10528",
+  "question": "I'm planning to visit Bandung again and I was wondering if you could remind me of the name of that restaurant in Cihampelas Walk that serves a great Nasi Goreng?",
+  "hypothesis": "You are likely thinking of **Nasi Goreng Kambing Pak Darto**, which is a popular spot located within Cihampelas Walk (Cipaganti) known for its goat fried rice.",
+  "conversation_id": "lme-nomem-44609110251e4d83aadd1c0aadf0fe83",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "7ee9fa630640469c86543fb600acc4d3",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 62,
+    "total_tokens": 105,
+    "completion_tokens": 43,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.643,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

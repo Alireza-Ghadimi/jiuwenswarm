@@ -1,0 +1,56 @@
+{
+  "question": "Which event happened first, my attendance at a cultural festival or the start of my Spanish classes?",
+  "case": "gpt4_5438fa52",
+  "evidence": [
+    {
+      "unit_id": "8bac9ba7-c89b-4c52-9d00-57999e92f3f2",
+      "score": 0.3,
+      "content": "On 2023-05-27, the user asked for more information about the yoga program at The Yoga House, specifically regarding the style of yoga, level of difficulty, and experience of the instructors."
+    },
+    {
+      "unit_id": "f6ac551e-f45c-4a95-b7a6-d9bf3c266432",
+      "score": 0.2537313432835821,
+      "content": "The assistant provided a step-by-step guide to create an IFTTT applet that plays a favorite music playlist or radio station on a smart speaker with a voice assistant at a specific time every day, including connecting the speaker and music service, setting a time trigger, selecting the play action, configuring the playlist, and saving the applet."
+    },
+    {
+      "unit_id": "eafa5c57-9406-4965-b2ba-7ea94f148dc2",
+      "score": 0.25,
+      "content": "On 2023-05-27, the user asked the assistant if focusing on a specific type of cuisine, such as Italian or Mexican, would make the restaurant roundup more interesting."
+    },
+    {
+      "unit_id": "14ddbc60-5953-49fa-997c-0c1179c49f8e",
+      "score": 0.25,
+      "content": "Echo and Delay add a repeating trail of sound to a mix or create a repeating pattern to enhance and extend certain parts of a track, which can be used to create builds or a more atmospheric sound within the mix."
+    },
+    {
+      "unit_id": "bccb6056-df45-49f4-9604-90ea656122d8",
+      "score": 0.23809523809523808,
+      "content": "On 2023-05-27, the user stated readiness to start working on the scrapbook or journal."
+    },
+    {
+      "unit_id": "0d015e8b-e4e6-4c92-a20c-4f000bac87f7",
+      "score": 0.23076923076923078,
+      "content": "On 2023-05-27, the user decided to start working on the scrapbook or journal, planning to organize memories, choose a theme and design, and write engaging captions and journal entries."
+    },
+    {
+      "unit_id": "ac1279fd-f5b3-40e7-937e-cd880b8100df",
+      "score": 0.22580645161290322,
+      "content": "On 2023-05-27, the user asked for the average cost of a 7-day retreat at The Yoga House, including accommodations and meals."
+    },
+    {
+      "unit_id": "3bfe25c4-83f5-4823-ba6c-379e488ce99b",
+      "score": 0.2222222222222222,
+      "content": "The user aims to do a full push-up by the end of the summer."
+    },
+    {
+      "unit_id": "d8d1bd78-5868-4349-b0f4-f6d5b5914a37",
+      "score": 0.2222222222222222,
+      "content": "On 2023-05-27, the user helped with the setup for the annual Church Flea Market, which was a big success."
+    },
+    {
+      "unit_id": "32f4d9df-2ce9-443c-a0d7-215c2d77e590",
+      "score": 0.2222222222222222,
+      "content": "On 2023-05-27, the user asked about the stages of lung cancer."
+    }
+  ]
+}

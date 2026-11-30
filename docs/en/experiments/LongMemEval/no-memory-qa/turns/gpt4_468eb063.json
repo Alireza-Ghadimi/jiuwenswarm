@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_468eb063",
+  "question": "How many days ago did I meet Emma?",
+  "hypothesis": "I do not have access to your personal history or memories, so I cannot know when you met Emma.",
+  "conversation_id": "lme-nomem-7017ac282b6e436996e97001ef1459e4",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "d950ac1d1e2e414f96f22996d8440b71",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 35,
+    "total_tokens": 57,
+    "completion_tokens": 22,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.855,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

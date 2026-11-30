@@ -1,0 +1,13 @@
+{
+  "native_session": "86f82f1840914e5fb0269baf0dd1cea0",
+  "request_id": "memt|86f82f1840914e5fb0269baf0dd1cea0|query|6c675ef4f09c4f36951e379fe16b3fb0",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "7b32b20b8a2e8d4748a557d95846cbc9af6f3fd65dc6ad0782332ed06e19a7e0",
+  "memory_updated": false,
+  "input_tokens": 44,
+  "output_tokens": 56,
+  "answer": "The number of free night's stays you can redeem depends on the specific Hilton property and room type, as points are required per night rather than a fixed number of stays, and you can redeem points for any number of nights as long as you have sufficient points in your account.",
+  "finish_reason": "eos",
+  "prompt_sha256": "051a9b18c351a253f7b1a62cd947e9cee59232e5d12de143b281315bdb38fbd6"
+}

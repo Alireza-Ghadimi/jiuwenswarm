@@ -1,0 +1,19 @@
+{
+  "question_id": "4baee567",
+  "question": "I was looking back at our previous chat and I wanted to confirm, how many times did the Chiefs play the Jaguars at Arrowhead Stadium?",
+  "hypothesis": "The Kansas City Chiefs have played the Jacksonville Jaguars once at Arrowhead Stadium, during the 2018 NFL season.",
+  "conversation_id": "lme-nomem-28f823005d1d4f678db449e41ebef9f0",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "30c418c07e5040c2866c207cc7b2041d",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 54,
+    "total_tokens": 80,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.011,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

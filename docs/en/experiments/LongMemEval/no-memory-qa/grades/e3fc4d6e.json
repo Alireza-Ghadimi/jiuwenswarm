@@ -1,0 +1,10 @@
+{
+  "question_id": "e3fc4d6e",
+  "hypothesis": "The President's Chief Advisor for Science and Technology mentioned in the context of the Lawrence Livermore National Laboratory fusion breakthrough is Arati Prabhakar.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "53f03985703842e3a0b120cbae112cd2"
+}

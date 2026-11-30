@@ -1,0 +1,56 @@
+{
+  "question": "How many weeks did it take me to watch all the Marvel Cinematic Universe movies and the main Star Wars films?",
+  "case": "e831120c",
+  "evidence": [
+    {
+      "unit_id": "059dd612-cfd7-40bf-8ae3-0f3299782087",
+      "score": 0.3333333333333333,
+      "content": "On 2023-05-25, the user watched all the main Star Wars films in a week and a half."
+    },
+    {
+      "unit_id": "04b7de97-37c8-4e9a-9292-85fff81eac47",
+      "score": 0.3181818181818182,
+      "content": "On 2023-05-25, the user watched all 22 Marvel Cinematic Universe movies in about two weeks."
+    },
+    {
+      "unit_id": "deff9355-c1e0-4d6a-97aa-195f39e704db",
+      "score": 0.25,
+      "content": "The user noted that it is good to see the government taking steps to address the opioid epidemic."
+    },
+    {
+      "unit_id": "b369b7dc-73f5-415c-87e7-580c30def1c7",
+      "score": 0.22580645161290322,
+      "content": "On 2023-05-26, the user plans to explore the Breathe app and Workout app on the Apple Watch to incorporate them into the daily routine."
+    },
+    {
+      "unit_id": "66f1843b-5a3e-4a96-9992-1c9967bcc3e4",
+      "score": 0.2222222222222222,
+      "content": "The user believes that many modern artists are respectful of the tradition and culture behind Celtic music and seek to honor it in their reinterpretations."
+    },
+    {
+      "unit_id": "131b81d7-d58f-4574-a9f0-9a8b811241b9",
+      "score": 0.2028985507246377,
+      "content": "On 2023-05-26, the user decided to check out the Headspace and Calm apps, noting they had already been using the Calm app to listen to guided meditation sessions and found it helpful. The user also plans to look into Insight Timer and Buddhify to compare them, and intends to start with short meditation sessions of 5-10 minutes."
+    },
+    {
+      "unit_id": "830fb438-8ce7-4e0b-8edf-a000edf12017",
+      "score": 0.2,
+      "content": "The user recommends documentaries to friends and family."
+    },
+    {
+      "unit_id": "518c4e81-22d5-4f02-944f-54c5c90f6c86",
+      "score": 0.2,
+      "content": "The user prefers physical books to avoid eye strain from screens and to disconnect from the digital world."
+    },
+    {
+      "unit_id": "d2d658ab-742e-40cf-b734-2ca3abbde34d",
+      "score": 0.2,
+      "content": "The user asked how the government plans to address the opioid epidemic and support those affected by addiction."
+    },
+    {
+      "unit_id": "a7b82d16-5c54-4344-97fc-8d413ad817be",
+      "score": 0.19230769230769232,
+      "content": "On 2023-05-24, the user decided to check the Task Manager to see which apps are running in the background."
+    }
+  ]
+}

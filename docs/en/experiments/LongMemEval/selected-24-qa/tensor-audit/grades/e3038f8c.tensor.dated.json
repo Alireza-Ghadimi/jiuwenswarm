@@ -1,0 +1,8 @@
+{
+  "question_id": "e3038f8c",
+  "answer": "You have 2 rare items in total.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "be1db77016ce4d4c93eb162dcee00c68"
+}

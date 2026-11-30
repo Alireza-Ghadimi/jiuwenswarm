@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_d6585ce9",
+  "question": "Who did I go with to the music event last Saturday?",
+  "hypothesis": "I do not have access to your personal history or memories, so I cannot know who you went with to the music event.",
+  "conversation_id": "lme-nomem-2619b0f39e0b4cea8eef1b806d78d08f",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "e337aa4ee0aa455db96df1f486b47ea2",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 38,
+    "total_tokens": 64,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.996,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,17 @@
+{
+  "question_id": "a96c20ee_abs",
+  "tensor_case": "a96c20ee_abs",
+  "tensor_sha256": "bce47bf5e779e9720509952bba836242c1965c906ed0ace19bd74675f8810ff0",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "a1ddc56a0fea4979ae8bea2129a4fb28",
+  "request": "memt|a1ddc56a0fea4979ae8bea2129a4fb28|query|893a803b48234add8d0262b63207cfb7",
+  "prompt_sha256": "cbe7f33968ab3011dab42d516a7a27df39844ead6c05cbb461701fc0584cab57",
+  "input_ids_sha256": "33d8150c8a0af882f66b56e59853ecbfb3f7090368a6b5a8f554970d50ff5a1a",
+  "input_tokens": 4731,
+  "answer": "You presented a poster for your undergrad course research project at Harvard University.",
+  "finish_reason": "eos"
+}

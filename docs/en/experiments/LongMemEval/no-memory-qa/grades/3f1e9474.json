@@ -1,0 +1,10 @@
+{
+  "question_id": "3f1e9474",
+  "hypothesis": "I do not have access to your personal history or past conversations, so I cannot know who you spoke with about destiny.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a2dfef06743146558afac2225618efe4"
+}

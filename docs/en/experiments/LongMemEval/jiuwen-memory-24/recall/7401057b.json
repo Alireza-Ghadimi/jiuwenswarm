@@ -1,0 +1,56 @@
+{
+  "question": "How many free night's stays can I redeem at any Hilton property with my accumulated points?",
+  "case": "7401057b",
+  "evidence": [
+    {
+      "unit_id": "875fdfcc-6d0f-4123-acd5-e4c88d632779",
+      "score": 0.2972972972972973,
+      "content": "On 2023-05-30, the user has accumulated enough points for two free night's stays at any Hilton property and might use them for a separate trip to Las Vegas."
+    },
+    {
+      "unit_id": "146dc2f6-5525-49ca-81d0-b7bc69425fb5",
+      "score": 0.16,
+      "content": "Bernadette Birkett, George Wendt's real-life wife, played Norm's wife Vera in several episodes of Cheers."
+    },
+    {
+      "unit_id": "5a1d036b-0a4c-48e3-9ec3-00b453547a7c",
+      "score": 0.12,
+      "content": "The user believes progress in transitioning to renewable energy sources is slow and expresses frustration with the oil industry's negative impact."
+    },
+    {
+      "unit_id": "8b4eeead-1f81-4552-b670-19d89add8844",
+      "score": 0.10526315789473684,
+      "content": "The user is interested in the significance of Toni Morrison's Nobel Prize win for literature."
+    },
+    {
+      "unit_id": "3a80f3a3-ef72-4d43-af76-27ce0a61b12d",
+      "score": 0.1,
+      "content": "The user uses high-quality visuals and engages with others on Instagram, and wants to take Instagram-worthy photos of Sicily's natural landscapes."
+    },
+    {
+      "unit_id": "75dbbac3-dfad-446e-8995-53b31a8f79b6",
+      "score": 0.09523809523809523,
+      "content": "The user's team for the Walk for Hunger & 5K Run is named \"Hunger Heroes\"."
+    },
+    {
+      "unit_id": "b2fbcb1b-9ffc-4600-a597-8a25de9bbb36",
+      "score": 0.09302325581395349,
+      "content": "On 2023-05-30, the user asked the assistant to compare the breakfast buffet at the Pullman Paris Tour Eiffel with the one at the Hilton Paris Eiffel Tower in terms of quality, variety, and atmosphere."
+    },
+    {
+      "unit_id": "0c557868-1c17-4bb6-9520-3c58b3efa626",
+      "score": 0.09259259259259259,
+      "content": "On 2023-06-01, the assistant provided a live report stating Argentina was dominating France in the FIFA World Cup with a 2-0 lead, highlighting Di Maria's second goal as beautiful and noting Argentina's superior counter-attacking play and passing skills."
+    },
+    {
+      "unit_id": "52281d56-b9c0-414a-adf1-ee3c49a2eb8b",
+      "score": 0.07692307692307693,
+      "content": "The user has seen success with Instagram Stories and Twitter Chats."
+    },
+    {
+      "unit_id": "3261e2e7-5448-4166-83a3-494820ac53a5",
+      "score": 0.07407407407407407,
+      "content": "On 2023-06-08, the user asked the assistant for help getting started with the free \"Take10\" program on Headspace."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "09ba9854",
+  "hypothesis": "I cannot provide a specific savings amount because you have not specified the location, distance, or current prices for the train and taxi services.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "88be857388314ab9ab2364ac448e8022"
+}

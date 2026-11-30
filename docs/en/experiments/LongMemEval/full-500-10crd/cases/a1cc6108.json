@@ -1,0 +1,250 @@
+{
+  "case": "a1cc6108",
+  "question": "How old was I when Alex was born?",
+  "category": "multi-session",
+  "abstention": false,
+  "candidates": 43,
+  "coefficients": [
+    0.007009628912183053,
+    0.029683405729539574,
+    0.05752843637336949,
+    0.04256891387282862,
+    0.19280070353919906,
+    0.07517577911863005,
+    0.012920125669676468,
+    0.09326686118182687,
+    0.131902004049481,
+    0.28881395181359687
+  ],
+  "annotated": [
+    {
+      "chat": "session-021",
+      "source_session_id": "answer_17dc2f5b_1",
+      "score": 2899.579543060899,
+      "rank": 1
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "answer_17dc2f5b_2",
+      "score": 2688.408198157724,
+      "rank": 2
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-021",
+      "source_session_id": "answer_17dc2f5b_1",
+      "score": 2899.579543060899
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "answer_17dc2f5b_2",
+      "score": 2688.408198157724
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "3c3a9042_4",
+      "score": 2646.0996056645845
+    },
+    {
+      "chat": "session-042",
+      "source_session_id": "ac72b02a_2",
+      "score": 2558.043650181369
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "59b87367",
+      "score": 2423.251832982303
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "f32e8c80",
+      "score": 2243.456314408608
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "5b5eb39b_1",
+      "score": 2089.337286744324
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "508d552e_6",
+      "score": 2029.8898883891184
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "eaebb274_2",
+      "score": 1760.6090575667038
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "sharegpt_wrN9uUo_43",
+      "score": 1649.0583882442422
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "298a07de_5",
+      "score": 1623.9685122120234
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "f67d993a_3",
+      "score": 1579.7413558930193
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "sharegpt_9eEV9T3_8",
+      "score": 1454.1801427059056
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "eac8188a",
+      "score": 1393.1061005599984
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "fb328ace_1",
+      "score": 1314.554106245967
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "fce56dfb_4",
+      "score": 1271.3427100650333
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "sharegpt_jpiaPoJ_29",
+      "score": 1217.950095718456
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "0e3f4574_2",
+      "score": 1199.0844436749635
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "31e254b5",
+      "score": 1145.288616565043
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "001cefa7_2",
+      "score": 1067.2621984872983
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "7df4c735_1",
+      "score": 852.6775631715996
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "sharegpt_0IFEMjM_0",
+      "score": 775.7629197834899
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "sharegpt_efcAzKB_101",
+      "score": 740.5240304222771
+    },
+    {
+      "chat": "session-024",
+      "source_session_id": "ultrachat_576912",
+      "score": 717.0815163882988
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "sharegpt_cM3OvaA_0",
+      "score": 664.7162946912389
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "d87e86f6_1",
+      "score": 536.0357774148833
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "sharegpt_vmvA9cT_0",
+      "score": 499.252242480012
+    },
+    {
+      "chat": "session-043",
+      "source_session_id": "7285299a_4",
+      "score": 455.8175253767931
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "sharegpt_eBOaucG_46",
+      "score": 381.2766853238022
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "ultrachat_211607",
+      "score": 371.6106551759523
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "17a561cb_2",
+      "score": 192.25397370818771
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "ultrachat_437310",
+      "score": 169.1332008095136
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "ultrachat_203508",
+      "score": 130.1156129226228
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "6dfc99bf_1",
+      "score": 106.61271668103035
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "ultrachat_537993",
+      "score": -1.877865118745457
+    },
+    {
+      "chat": "session-031",
+      "source_session_id": "sharegpt_b76JUGd_65",
+      "score": -20.106938829070458
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "ccecc714",
+      "score": -47.765086534442034
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "ultrachat_27772",
+      "score": -70.06228862765292
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "5aa88956_2",
+      "score": -247.76830486841507
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "a841ef89_1",
+      "score": -308.88634788693344
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "ultrachat_152948",
+      "score": -341.4019992065561
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "sharegpt_rzqzdfT_0",
+      "score": -484.70660755657
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "sharegpt_uzWssIJ_11",
+      "score": -1022.9561515777442
+    }
+  ]
+}

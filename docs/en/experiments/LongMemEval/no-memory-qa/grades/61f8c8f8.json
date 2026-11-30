@@ -1,0 +1,10 @@
+{
+  "question_id": "61f8c8f8",
+  "hypothesis": "I cannot answer this question because you have not provided your current 5K run time or your previous year's time.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "6f8a5b7ff9bc4b84a80c43b034fba3fe"
+}

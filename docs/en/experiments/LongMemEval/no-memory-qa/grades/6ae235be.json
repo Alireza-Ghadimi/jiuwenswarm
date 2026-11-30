@@ -1,0 +1,10 @@
+{
+  "question_id": "6ae235be",
+  "hypothesis": "The Lake Charles Refinery primarily utilizes fluid catalytic cracking, hydrocracking, and coking processes to convert heavy crude oils into high-value transportation fuels and petrochemical feedstocks.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "1d000a88b9224c00b5773f39b376a8bf"
+}

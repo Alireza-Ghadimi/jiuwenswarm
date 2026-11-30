@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_e072b769",
+  "hypothesis": "I do not have access to your personal account history or activity logs, so I cannot determine when you started using the Ibotta app.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "11f0c4b9587a4cd98f6ba77bac4ddc44"
+}

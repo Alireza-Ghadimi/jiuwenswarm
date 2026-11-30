@@ -1,0 +1,17 @@
+{
+  "question_id": "0977f2af",
+  "question": "What new kitchen gadget did I invest in before getting the Air Fryer?",
+  "hypothesis": "The provided conversation does not mention any kitchen gadgets or investments made before the Air Fryer.",
+  "conversation_id": "lme-nomem-87b47d1cce7641e796b939e9e8a6b8e9",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|752cf2658fab4a2b9acb874df300a154|query|c2c965afa2a9404da94a30e80b3c3039",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 19,
+    "total_tokens": 60
+  },
+  "seconds": 1.985,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

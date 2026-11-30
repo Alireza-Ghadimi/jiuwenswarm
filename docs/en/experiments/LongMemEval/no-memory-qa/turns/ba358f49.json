@@ -1,0 +1,19 @@
+{
+  "question_id": "ba358f49",
+  "question": "How many years will I be when my friend Rachel gets married?",
+  "hypothesis": "I cannot answer this question because you have not provided your current age or Rachel's current age and the date of her wedding.",
+  "conversation_id": "lme-nomem-108eaef8e2d74b7e97ff6df21fcdd221",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "5f0674505456421fb2d9d07f48695df5",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 65,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.003,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

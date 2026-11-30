@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_7f6b06db",
+  "hypothesis": "I do not have access to your personal travel history or past interactions, so I cannot determine the order of your trips.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "5dbd85e6c1164473b35d4337d71564cc"
+}

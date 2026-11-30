@@ -1,0 +1,19 @@
+{
+  "question_id": "50635ada",
+  "question": "What was my previous frequent flyer status on United Airlines before I got the current status?",
+  "hypothesis": "I do not have access to your personal account information or travel history, so I cannot determine your previous United Airlines frequent flyer status.",
+  "conversation_id": "lme-nomem-c3a58ea8f2714de3b135c59c95b4b832",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "c85be74479094565af5836830690e105",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 43,
+    "total_tokens": 70,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.037,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

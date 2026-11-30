@@ -1,0 +1,8 @@
+{
+  "question_id": "2698e78f_abs",
+  "answer": "I do not have access to your personal chat history or medical records, so I cannot determine how often you see Dr. Johnson.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "afd2fdeeec084d1196ad44ea98d35b5d"
+}

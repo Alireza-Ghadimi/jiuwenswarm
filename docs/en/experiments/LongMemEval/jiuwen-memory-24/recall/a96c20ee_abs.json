@@ -1,0 +1,56 @@
+{
+  "question": "At which university did I present a poster for my undergrad course research project?",
+  "case": "a96c20ee_abs",
+  "evidence": [
+    {
+      "unit_id": "a0af7930-d994-45dd-bbc8-9e90741017e6",
+      "score": 0.17391304347826086,
+      "content": "On 2023-05-25, the user asked for a recommended filter for a 5-gallon shrimp tank."
+    },
+    {
+      "unit_id": "a83b7b71-dfb7-44b4-8957-0707c7cc1bf9",
+      "score": 0.16666666666666666,
+      "content": "The user has been feeling restless for a few months."
+    },
+    {
+      "unit_id": "c7f35234-07be-4d2c-8738-b7ba6c230bf8",
+      "score": 0.15384615384615385,
+      "content": "The recommended size for a Twitter card image is 1200x628 pixels."
+    },
+    {
+      "unit_id": "12e8a4a6-2560-4ca9-8af4-24a621e43d1a",
+      "score": 0.15384615384615385,
+      "content": "The user moved to Denver for work a few months ago."
+    },
+    {
+      "unit_id": "910bb62e-b337-48a0-9c26-e26614e87726",
+      "score": 0.1388888888888889,
+      "content": "On 2023-05-25, the user asked for the recommended substrate for a shrimp tank, specifying a preference for something gentle on cherry shrimp that prevents excessive digging or burrowing."
+    },
+    {
+      "unit_id": "9be7281f-e8aa-4259-91f2-269f7b7ea169",
+      "score": 0.13513513513513514,
+      "content": "On 2023-05-26, the user decided to include a personalized gift tag with a sweet message for the niece's gift and asked for suggestions for the tag or message."
+    },
+    {
+      "unit_id": "38f783a5-f115-423a-814c-1e6b58ed0823",
+      "score": 0.12903225806451613,
+      "content": "The user decided to go for a staggered setup for the new wheels and tires for drifting, having seen professional drifters use it and because it looks aggressive."
+    },
+    {
+      "unit_id": "e1620d8c-d708-408c-afac-0c416a166f3f",
+      "score": 0.125,
+      "content": "The user is interested in which Assyrian texts have survived to the present day."
+    },
+    {
+      "unit_id": "8e886980-adf5-459a-ad5f-6a4f7458b9ca",
+      "score": 0.125,
+      "content": "On 2023-05-26, the user purchased a scented candle for $20 during an online shopping spree and considers it a potential gift for their niece."
+    },
+    {
+      "unit_id": "4e010513-7a5e-4bf8-8e96-93c375f1cb92",
+      "score": 0.12,
+      "content": "On 2023-05-26, the user asked for recommendations for a gaming mouse to complement their PS5 and gaming style."
+    }
+  ]
+}

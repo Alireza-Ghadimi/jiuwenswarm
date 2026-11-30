@@ -1,0 +1,17 @@
+{
+  "question_id": "031748ae_abs",
+  "question": "How many engineers do I lead when I just started my new role as Software Engineer Manager?",
+  "hypothesis": "You lead a team of 4 engineers.",
+  "conversation_id": "lme-nomem-68e3c8c3f7794f1e832c2f799ab1958e",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|458941e633a744f7acdf49420b78e8b0|query|8ea5881d16374423b95be6f05475e4b9",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 44,
+    "completion_tokens": 10,
+    "total_tokens": 54
+  },
+  "seconds": 1.452,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "d23cf73b",
+  "hypothesis": "I do not have access to your personal history or activities, so I cannot determine how many cuisines you have cooked or tried.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "8c09bf1b065e4decbe5ae26248bfd1fb"
+}

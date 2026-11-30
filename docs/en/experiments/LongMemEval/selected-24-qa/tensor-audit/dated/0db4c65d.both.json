@@ -1,0 +1,17 @@
+{
+  "question_id": "0db4c65d",
+  "tensor_case": "0db4c65d",
+  "tensor_sha256": "339745231b0b17a718b5a91e389f9b44babdf0e0b4d95da8b93bd5713e22eb9a",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "049625913cc54156aa6e1152633823aa",
+  "request": "memt|049625913cc54156aa6e1152633823aa|query|b17c74d01d9642eeaf807cbea8d905f9",
+  "prompt_sha256": "61493a7531b03a7a11a528ece55f56a59bf4bdbae81af19949484348855094b0",
+  "input_ids_sha256": "3ef65cbff950f33425e53afe6c2f0a212112ea75f804aa7660bdfc8c51a0d7fc",
+  "input_tokens": 4873,
+  "answer": "13 days had passed.",
+  "finish_reason": "eos"
+}

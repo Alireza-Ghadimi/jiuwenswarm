@@ -1,0 +1,19 @@
+{
+  "question_id": "06f04340",
+  "question": "What should I serve for dinner this weekend with my homegrown ingredients?",
+  "hypothesis": "Since you haven't specified which ingredients you have grown, I cannot provide a specific recipe, but generally, a simple stir-fry, salad, or roasted dish is an excellent way to highlight fresh homegrown produce.",
+  "conversation_id": "lme-nomem-dec2a54b5bfd45fcbfed9f9285bef415",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "d26d60fbd87f469caab2380a4833bff7",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 40,
+    "total_tokens": 84,
+    "completion_tokens": 44,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.644,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

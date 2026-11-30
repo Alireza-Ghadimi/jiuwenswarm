@@ -1,0 +1,10 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "hypothesis": "The provided conversation history does not contain any information about baking or a birthday party, so it is impossible to determine what you baked.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "a693b6d1fc5947939363d749095bbea4"
+}

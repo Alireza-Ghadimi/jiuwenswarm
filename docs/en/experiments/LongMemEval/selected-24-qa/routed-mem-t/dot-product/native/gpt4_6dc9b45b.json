@@ -1,0 +1,353 @@
+{
+  "metric": "dot_product",
+  "question_tensor_sha256": "38ad1309e101711b03e594a27550691ef1ff1157199a9ceeadb34d049db0a9b1",
+  "ranking": [
+    {
+      "chat_id": "session-021",
+      "source_session_id": "9adc81d7_2",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-021/memt.safetensors",
+      "tensor_sha256": "cf06d9906e31eed3b4e6c36a4b7f63d18c230aea4a35b76753b17a074089317a",
+      "dot_product": 218020.7826490995
+    },
+    {
+      "chat_id": "session-042",
+      "source_session_id": "answer_c4df007f_1",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-042/memt.safetensors",
+      "tensor_sha256": "f918125404ffdcf2d20198d25475e3e327c2f2d20a4946443cf4ac354a3299ee",
+      "dot_product": 217347.82403508617
+    },
+    {
+      "chat_id": "session-009",
+      "source_session_id": "ad225935",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-009/memt.safetensors",
+      "tensor_sha256": "0f5b0e2769f48e9153de2514d41f93d1ad8a2ab796b1dff3861a9a811e7a0657",
+      "dot_product": 215573.27391184724
+    },
+    {
+      "chat_id": "session-013",
+      "source_session_id": "e7cc239c_4",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-013/memt.safetensors",
+      "tensor_sha256": "dff4fc54f4b37a787f996eaf6657b985177a69013b87c6c532bb1bbeaf493984",
+      "dot_product": 214172.45322641885
+    },
+    {
+      "chat_id": "session-033",
+      "source_session_id": "1fd71f84",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-033/memt.safetensors",
+      "tensor_sha256": "6d952d6525a89045bc588b76d5ce163d3df5d22a5a1bd4271c8ed7ec6cec960a",
+      "dot_product": 213790.70108328722
+    },
+    {
+      "chat_id": "session-001",
+      "source_session_id": "1e058dfd_1",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-001/memt.safetensors",
+      "tensor_sha256": "3a2f477f320c1aaae58e863401177d427b32d8de44fc05522b34d1c88a6949d3",
+      "dot_product": 213285.09047071816
+    },
+    {
+      "chat_id": "session-041",
+      "source_session_id": "d8f48b0a",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-041/memt.safetensors",
+      "tensor_sha256": "5c921a979e77d8afac6e9b2ff1fb2796a5b16d08d8aa4b716dcad9def954bdd0",
+      "dot_product": 213233.93265349575
+    },
+    {
+      "chat_id": "session-038",
+      "source_session_id": "a8fae4b8_1",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-038/memt.safetensors",
+      "tensor_sha256": "d6081261c00e19e3961f97820b7acd9d178f06cff7aa26a7db58977641a21838",
+      "dot_product": 213213.5476742623
+    },
+    {
+      "chat_id": "session-017",
+      "source_session_id": "71279ffc_1",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-017/memt.safetensors",
+      "tensor_sha256": "210a0b94a6f2f5f0e2c0ae60c8c4281f6275382419c705f4941b8a7969a072dc",
+      "dot_product": 213051.8715997443
+    },
+    {
+      "chat_id": "session-014",
+      "source_session_id": "ee2660c0_1",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-014/memt.safetensors",
+      "tensor_sha256": "1ce6fb5af404577fc8d553cba1725ae8c52beced0eb289ff476ad4586c69da23",
+      "dot_product": 212988.57482112592
+    },
+    {
+      "chat_id": "session-025",
+      "source_session_id": "afa0c2e7_5",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-025/memt.safetensors",
+      "tensor_sha256": "23113e572e9ed5879d5c08e539f2b8496f86138e9064f3d22e4c2037a219f99f",
+      "dot_product": 212758.09526611306
+    },
+    {
+      "chat_id": "session-008",
+      "source_session_id": "27639dd8_1",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-008/memt.safetensors",
+      "tensor_sha256": "446ad28abbc20389ff84ab2f87214adae64a34226400057cedba82bb3d87ba4c",
+      "dot_product": 212079.21880220989
+    },
+    {
+      "chat_id": "session-002",
+      "source_session_id": "94ff80d3",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-002/memt.safetensors",
+      "tensor_sha256": "07cb7171b024e5fc154121c75285773657f1716e728bd192a5b1d9e7ec8190ae",
+      "dot_product": 211835.1274959494
+    },
+    {
+      "chat_id": "session-027",
+      "source_session_id": "9752e18d",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-027/memt.safetensors",
+      "tensor_sha256": "926c9b07c5449634195f7dd26f86a7a530d6bbc630f04c0d9438bc4cf66313c4",
+      "dot_product": 211550.3171734389
+    },
+    {
+      "chat_id": "session-036",
+      "source_session_id": "d5a8d732_2",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-036/memt.safetensors",
+      "tensor_sha256": "4bf9bd90c68a4d325208a986f8a4d6286bc6c2a2e112b42b3b8d4f64d4fe7e4d",
+      "dot_product": 211088.24896248998
+    },
+    {
+      "chat_id": "session-018",
+      "source_session_id": "cfcf5340_2",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-018/memt.safetensors",
+      "tensor_sha256": "a66b999100c9873bb25fb0714d45fb9df41f286c03c2a48038d2adfd8dd0f005",
+      "dot_product": 211050.95965937315
+    },
+    {
+      "chat_id": "session-047",
+      "source_session_id": "sharegpt_OC2Sumh_3",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-047/memt.safetensors",
+      "tensor_sha256": "11314383e232c3cdd4d532d0d909a9376e62022f41782ef15761f2f28787bd49",
+      "dot_product": 210830.34336549602
+    },
+    {
+      "chat_id": "session-039",
+      "source_session_id": "sharegpt_uYiyT6n_5",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-039/memt.safetensors",
+      "tensor_sha256": "45684fcc943b2efbe96f9f818441534ce7307451200daab45e0963da69fc9aa2",
+      "dot_product": 209874.21992047108
+    },
+    {
+      "chat_id": "session-006",
+      "source_session_id": "5ff94163_1",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-006/memt.safetensors",
+      "tensor_sha256": "7a37f6da53c3843af77e06d1828df77ec520e3fd81a3c4e484f425e1ed3c1fe8",
+      "dot_product": 209569.09055304676
+    },
+    {
+      "chat_id": "session-019",
+      "source_session_id": "110f5707",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-019/memt.safetensors",
+      "tensor_sha256": "b2ecfa7c8776f13b6e4a88036e90910e55ab9fb1408560f8da7ef6a7dabfffba",
+      "dot_product": 209356.12833904423
+    },
+    {
+      "chat_id": "session-010",
+      "source_session_id": "33c1a6d2_1",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-010/memt.safetensors",
+      "tensor_sha256": "59eabc98d18c3b024873e5bd8493b85f0f95940e57399bd25c3a08e15c90312e",
+      "dot_product": 208653.33640387602
+    },
+    {
+      "chat_id": "session-023",
+      "source_session_id": "sharegpt_u1AM5RT_281",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-023/memt.safetensors",
+      "tensor_sha256": "f34321914c7333c10c31703fcc9bf5b692c68349260aefb1da7890e078a61201",
+      "dot_product": 207706.8489036051
+    },
+    {
+      "chat_id": "session-015",
+      "source_session_id": "ultrachat_453768",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-015/memt.safetensors",
+      "tensor_sha256": "de9ad4c08dda2f25cb443063912657ce6db3342e46ba32240b0b2d1600fc3c73",
+      "dot_product": 207693.22669616377
+    },
+    {
+      "chat_id": "session-004",
+      "source_session_id": "8765ab16_2",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-004/memt.safetensors",
+      "tensor_sha256": "08fc17fd6fa9ffa2cb0ed8ac6491fe88206fe44d6dda7f92b49a8b1c328abc3a",
+      "dot_product": 207668.89620502578
+    },
+    {
+      "chat_id": "session-032",
+      "source_session_id": "4ead7ddc_1",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-032/memt.safetensors",
+      "tensor_sha256": "714628e268e6651dd9b93adba92580c62b7db2cbdaf0d86929572bf57c1dcb1e",
+      "dot_product": 207352.26011164606
+    },
+    {
+      "chat_id": "session-035",
+      "source_session_id": "de877349",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-035/memt.safetensors",
+      "tensor_sha256": "e00498a76d3cafa8b03af4dd9ac884e88f5806b227a154c18300827798176e6a",
+      "dot_product": 207172.99553305397
+    },
+    {
+      "chat_id": "session-031",
+      "source_session_id": "56911dc5_2",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-031/memt.safetensors",
+      "tensor_sha256": "ef1ae140aeeb63a237f47cf662d4855fbd8c480abca3e14f94bfde1271cd86ab",
+      "dot_product": 207146.8403381475
+    },
+    {
+      "chat_id": "session-046",
+      "source_session_id": "ultrachat_384959",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-046/memt.safetensors",
+      "tensor_sha256": "904b149751a49ab8835c60bb4a221d21d994c76f3529b65f843b2604a31215da",
+      "dot_product": 207007.95262151107
+    },
+    {
+      "chat_id": "session-011",
+      "source_session_id": "ultrachat_112350",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-011/memt.safetensors",
+      "tensor_sha256": "3b8900095b7154139b0934d7a8564aac1510d8f1e67bfd5bfd39259622dd4b92",
+      "dot_product": 206486.63697474654
+    },
+    {
+      "chat_id": "session-044",
+      "source_session_id": "ultrachat_56765",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-044/memt.safetensors",
+      "tensor_sha256": "677efac74067b2f26e2932976fe05f7d15a7111e99bf8bee7b66460d39b069e0",
+      "dot_product": 206446.2962269245
+    },
+    {
+      "chat_id": "session-045",
+      "source_session_id": "sharegpt_CMplLnT_29",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-045/memt.safetensors",
+      "tensor_sha256": "19ce7721fe353f8b5db7072fe890ce2442f1b543f19770e38f656e24f4487f15",
+      "dot_product": 206131.48225894154
+    },
+    {
+      "chat_id": "session-016",
+      "source_session_id": "ultrachat_35147",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-016/memt.safetensors",
+      "tensor_sha256": "1c81c532f6c42c2dc01882e13881d87e4bbb73f5be62fecfd5e27b851043309f",
+      "dot_product": 205836.18221021036
+    },
+    {
+      "chat_id": "session-022",
+      "source_session_id": "ultrachat_384387",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-022/memt.safetensors",
+      "tensor_sha256": "0b7b76b626c82a6b76a85af4562744b989062b6d75bbe076ff53b3df44af7bd3",
+      "dot_product": 205462.71373366937
+    },
+    {
+      "chat_id": "session-012",
+      "source_session_id": "ultrachat_13098",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-012/memt.safetensors",
+      "tensor_sha256": "c8baa95c02f76bbe6604ab6427842513cbff164809efc02a470d1a3c1751a1d7",
+      "dot_product": 204812.5690027264
+    },
+    {
+      "chat_id": "session-024",
+      "source_session_id": "ultrachat_355155",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-024/memt.safetensors",
+      "tensor_sha256": "1a93f96fab4314e6b3612df5b836175043a20e20f260939f2748053ca7c0ef6d",
+      "dot_product": 204374.27011620335
+    },
+    {
+      "chat_id": "session-037",
+      "source_session_id": "ultrachat_374344",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-037/memt.safetensors",
+      "tensor_sha256": "8aaaa33226f3871511a1763a8f88bdb94e08df11688711d0242b89596ba13268",
+      "dot_product": 203969.95426875132
+    },
+    {
+      "chat_id": "session-026",
+      "source_session_id": "sharegpt_7svnJOO_41",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-026/memt.safetensors",
+      "tensor_sha256": "d45705806faf51b272fdd33c7ef6f554cee7707839d72d7fab96440efe082c46",
+      "dot_product": 203708.06747567264
+    },
+    {
+      "chat_id": "session-028",
+      "source_session_id": "sharegpt_3PNkmkB_0",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-028/memt.safetensors",
+      "tensor_sha256": "e2f2238957068c6a10709c44b2b82a853f5ec2d94560121ff3f20a27ec4fdaab",
+      "dot_product": 203445.72993734028
+    },
+    {
+      "chat_id": "session-020",
+      "source_session_id": "sharegpt_jyynvvk_0",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-020/memt.safetensors",
+      "tensor_sha256": "f9735f351daa95a4f1faa73b36b04472b2178fc66f9a8ac4b2d81a5eb2ae9ad0",
+      "dot_product": 202552.34891055562
+    },
+    {
+      "chat_id": "session-003",
+      "source_session_id": "ultrachat_289017",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-003/memt.safetensors",
+      "tensor_sha256": "f74079929b42412b32c532a8af3f14b50353e47d832c2b931306d8d78b6b9d9e",
+      "dot_product": 202525.39409466845
+    },
+    {
+      "chat_id": "session-034",
+      "source_session_id": "sharegpt_yIFExGF_0",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-034/memt.safetensors",
+      "tensor_sha256": "6a9b2e7c03df5f669ab6f8efaab3cf78ae2ad0fc23bcad21cf36c82c801a9dc8",
+      "dot_product": 201375.55205037055
+    },
+    {
+      "chat_id": "session-007",
+      "source_session_id": "ultrachat_202184",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-007/memt.safetensors",
+      "tensor_sha256": "370eb817b0adde02f6a2d6610fa9c6ef31186237e619b0a49d24bae0d5928895",
+      "dot_product": 199872.06044079116
+    },
+    {
+      "chat_id": "session-029",
+      "source_session_id": "sharegpt_0SDNlJ3_63",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-029/memt.safetensors",
+      "tensor_sha256": "6dea5907ee69d5a8e25486cabb838d56995387240283391256eb96a68cf4868a",
+      "dot_product": 199754.71206406958
+    },
+    {
+      "chat_id": "session-048",
+      "source_session_id": "sharegpt_1EkMTFG_7",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-048/memt.safetensors",
+      "tensor_sha256": "0a5d2359a62e652a0e3ddd6da22540bd5c42a2807f39f76560b71d4e66743cef",
+      "dot_product": 197169.85683501992
+    },
+    {
+      "chat_id": "session-005",
+      "source_session_id": "sharegpt_aBSgCpn_0",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-005/memt.safetensors",
+      "tensor_sha256": "fffcefaf5fba18c1492746b224ead491334d771d895f668785a11516ea5c9c63",
+      "dot_product": 193352.8786269369
+    },
+    {
+      "chat_id": "session-043",
+      "source_session_id": "sharegpt_6nMbTDR_0",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-043/memt.safetensors",
+      "tensor_sha256": "c25b0f003795a087f0f34f820f2c7dc575da78cd22c04d76488e720c0f53625b",
+      "dot_product": 182665.57338733267
+    },
+    {
+      "chat_id": "session-030",
+      "source_session_id": "sharegpt_PCUZ2Sa_0",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-030/memt.safetensors",
+      "tensor_sha256": "6dd8d792becfb57aa525514281c7a74387091f9b8e458bff53cda250de455d02",
+      "dot_product": 176555.3035514744
+    },
+    {
+      "chat_id": "session-040",
+      "source_session_id": "sharegpt_VW7V5Me_0",
+      "tensor_path": "cases/gpt4_6dc9b45b/session-040/memt.safetensors",
+      "tensor_sha256": "b515669cc4e0c11546295e76a40fc0f45afa990b188d4c84e4b4ca43ac00fb63",
+      "dot_product": 170893.8778336282
+    }
+  ],
+  "native_session": "558335c136eb41438f774672db2e7328",
+  "request_id": "memt|558335c136eb41438f774672db2e7328|query|50fa08599acc418babc8e1e7b0d2a4d2",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "cf06d9906e31eed3b4e6c36a4b7f63d18c230aea4a35b76753b17a074089317a",
+  "memory_updated": false,
+  "input_tokens": 39,
+  "output_tokens": 29,
+  "answer": "The provided conversation history does not contain any information about you attending the Seattle International Film Festival, so it is impossible to determine when that occurred.",
+  "finish_reason": "eos",
+  "prompt_sha256": "05e31230e0832efd36654ea0d56aa4516bd09d7a89c4a0e5f83a4a632496880d"
+}

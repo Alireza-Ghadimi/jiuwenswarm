@@ -1,0 +1,19 @@
+{
+  "question_id": "0bb5a684",
+  "question": "How many days before the team meeting I was preparing for did I attend the workshop on 'Effective Communication in the Workplace'?",
+  "hypothesis": "The provided text does not contain information about when you attended the workshop or when your team meeting is scheduled, so it is impossible to determine the number of days between these events.",
+  "conversation_id": "lme-nomem-567e7a8d040d40639921440e74ad5dc3",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "97e9e5966fc24127a8cd888ae3c3e402",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 50,
+    "total_tokens": 86,
+    "completion_tokens": 36,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.38,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

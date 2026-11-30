@@ -1,0 +1,10 @@
+{
+  "question_id": "e4e14d04",
+  "hypothesis": "The provided text does not contain information about your membership duration in 'Book Lovers Unite' or the timing of your meetup attendance.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "139b93e8506a4600b49785f625179a28"
+}

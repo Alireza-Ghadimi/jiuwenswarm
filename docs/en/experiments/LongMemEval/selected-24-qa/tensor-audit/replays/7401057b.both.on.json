@@ -1,0 +1,18 @@
+{
+  "question_id": "7401057b",
+  "tensor_case": "7401057b",
+  "tensor_sha256": "7b32b20b8a2e8d4748a557d95846cbc9af6f3fd65dc6ad0782332ed06e19a7e0",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "c73e7838a30140cd8a184fc383dcbe7f",
+  "request": "memt|c73e7838a30140cd8a184fc383dcbe7f|query|61cfddc326a6486baeca70be34697539",
+  "prompt_sha256": "8b3726d8b84517d4e3526aecaff79936d2c8f4911bcd28e35563ffff4d68fd69",
+  "input_ids_sha256": "0e1d160da0519c28cbcad4a80306538d6ea01e3273141cf3a68d9b4122723d74",
+  "input_tokens": 4692,
+  "answer": "You can redeem your accumulated points for two free night's stays at any Hilton property.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

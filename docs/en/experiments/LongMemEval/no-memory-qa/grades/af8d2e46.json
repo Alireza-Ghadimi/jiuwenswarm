@@ -1,0 +1,10 @@
+{
+  "question_id": "af8d2e46",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal packing list or travel history.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "2c291316cc0f4085a1f45fbab55fc2de"
+}

@@ -1,0 +1,17 @@
+{
+  "question_id": "2698e78f_abs",
+  "question": "How often do I see Dr. Johnson?",
+  "hypothesis": "The provided conversation does not contain any information regarding Dr. Johnson or the frequency of your appointments with them.",
+  "conversation_id": "lme-nomem-944c429a0b364872bf04cee96d93b8ef",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|371d8f18962f470b966c8cf195578a07|query|516656233aa0490a88c76e88c304a816",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 35,
+    "completion_tokens": 22,
+    "total_tokens": 57
+  },
+  "seconds": 5.285,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

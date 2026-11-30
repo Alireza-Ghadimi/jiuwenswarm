@@ -1,0 +1,10 @@
+{
+  "question_id": "dad224aa",
+  "hypothesis": "I do not have access to your personal schedule, so I cannot determine what time you wake up on Saturday mornings.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "05e0c2c835174720bc677e098c1cbf52"
+}

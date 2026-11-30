@@ -1,0 +1,8 @@
+{
+  "question_id": "0db4c65d",
+  "answer": "14 days had passed since the user finished reading 'The Seven Husbands of Evelyn Hugo' on December 28, 2022, and attended the book reading event on January 15, 2023.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "5e8ecaba33f049cea5044f2deb1d90aa"
+}

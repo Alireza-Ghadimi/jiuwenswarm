@@ -1,0 +1,19 @@
+{
+  "question_id": "10e09553",
+  "question": "How many largemouth bass did I catch with Alex on the earlier fishing trip to Lake Michigan before the 7/22 trip?",
+  "hypothesis": "The premise of your question is factually impossible because largemouth bass do not inhabit Lake Michigan, so you could not have caught any there.",
+  "conversation_id": "lme-nomem-2163389425074817a7b9d9d090187534",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "09b617b7c6264f4ea3e3a13ee10d1019",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 53,
+    "total_tokens": 82,
+    "completion_tokens": 29,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.157,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

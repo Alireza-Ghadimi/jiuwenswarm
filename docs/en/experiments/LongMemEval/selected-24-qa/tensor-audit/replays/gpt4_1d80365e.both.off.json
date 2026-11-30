@@ -1,0 +1,18 @@
+{
+  "question_id": "gpt4_1d80365e",
+  "tensor_case": "gpt4_1d80365e",
+  "tensor_sha256": "2713e48e1be6205a8be2a83e634e84e5545548c74b457c7867c8f52343c315cb",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "d6e0940dd78b409eb9dabc481cdc6858",
+  "request": "memt|d6e0940dd78b409eb9dabc481cdc6858|query|8e47487f184e4904b943bd52781f4f88",
+  "prompt_sha256": "2125a0ef4a73a30b64907ff5d6adaebb2037945467f1f746a1d093ffa7a22c44",
+  "input_ids_sha256": "11e2088559b6d7cbf9fd23879109055c7a4ae89cb98dee660f4149cfb709a344",
+  "input_tokens": 4728,
+  "answer": "The provided memory does not specify the duration of the solo camping trip to Yosemite National Park, only that it started on May 15, 2023, and the user returned by May 17, 2023.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

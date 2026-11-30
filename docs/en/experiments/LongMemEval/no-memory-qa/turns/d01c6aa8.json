@@ -1,0 +1,19 @@
+{
+  "question_id": "d01c6aa8",
+  "question": "How old was I when I moved to the United States?",
+  "hypothesis": "I do not have access to your personal history, so I cannot determine how old you were when you moved to the United States.",
+  "conversation_id": "lme-nomem-f63f9b989a9e4f6ea17445e98d2389a6",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "469b839dff084b319a543882b8a306af",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 38,
+    "total_tokens": 65,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.038,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "b0479f84",
+  "hypothesis": "If you enjoy nature, \"Our Planet\" is visually stunning; for true crime, \"Making a Murderer\" is a gripping classic; and for something thought-provoking, \"My Octopus Teacher\" offers a unique perspective on human-animal connection.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "d0b4358b072641c184d103f2f7ed1b4e"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_93159ced_abs",
+  "question": "How long have I been working before I started my current job at Google?",
+  "hypothesis": "I do not have access to your personal employment history, so I cannot determine how long you worked before joining Google.",
+  "conversation_id": "lme-nomem-78188a1b4e9a4e8aa1b27c73aa9d5f8b",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "ea427625a6824e57a27ce9159f1c73df",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 65,
+    "completion_tokens": 24,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.966,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

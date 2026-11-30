@@ -1,0 +1,240 @@
+{
+  "case": "6cb6f249",
+  "question": "How many days did I take social media breaks in total?",
+  "category": "multi-session",
+  "abstention": false,
+  "candidates": 41,
+  "coefficients": [
+    -0.04718666875845573,
+    0.03232406680380749,
+    0.11433691859372605,
+    0.01896347964437708,
+    0.2875049077677296,
+    0.0376931824508628,
+    0.026852345080590378,
+    0.0108266274046662,
+    0.15519294164731848,
+    0.3485954125937369
+  ],
+  "annotated": [
+    {
+      "chat": "session-023",
+      "source_session_id": "answer_a4204937_1",
+      "score": 10774.686674661343,
+      "rank": 1
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "answer_a4204937_2",
+      "score": 9439.64828213484,
+      "rank": 2
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-023",
+      "source_session_id": "answer_a4204937_1",
+      "score": 10774.686674661343
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "answer_a4204937_2",
+      "score": 9439.64828213484
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "ultrachat_404221",
+      "score": 9136.32876729119
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "9b6db1a9_2",
+      "score": 8950.42817149058
+    },
+    {
+      "chat": "session-031",
+      "source_session_id": "f0e71553_5",
+      "score": 8732.050188692489
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "579b27c1",
+      "score": 8714.759318121025
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "f584ba36_2",
+      "score": 8514.963189118565
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "67620dbc_2",
+      "score": 8498.483156775777
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "ultrachat_43916",
+      "score": 8494.046391565429
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "ultrachat_566265",
+      "score": 7929.9101405962465
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "7a7a4bf0_4",
+      "score": 7851.454801356617
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "sharegpt_IkYYvSd_79",
+      "score": 7816.302683257898
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "cbe70f21",
+      "score": 7760.874980835867
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "ultrachat_313645",
+      "score": 7747.937737647519
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "32fc393b_2",
+      "score": 7742.418922850912
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "sharegpt_WjpyexI_8",
+      "score": 7571.40627287136
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "e839253d",
+      "score": 7437.907301141331
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "e964ad75",
+      "score": 7394.93916256586
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "ultrachat_66052",
+      "score": 7374.883594158087
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "sharegpt_O97C4Pd_11",
+      "score": 7334.28209598905
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "402e0082_3",
+      "score": 7302.461292681267
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "sharegpt_h0un5Rm_167",
+      "score": 7226.090476133128
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "ultrachat_374192",
+      "score": 7192.4810391929395
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "ba58c694",
+      "score": 7137.055110755299
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "e81ede8d",
+      "score": 7123.641853153059
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "sharegpt_ZQknCag_0",
+      "score": 7101.401809051862
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "sharegpt_IsRvBnc_0",
+      "score": 6978.649770643154
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "sharegpt_NenH8FZ_61",
+      "score": 6978.245000036859
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "91223fd5_1",
+      "score": 6958.810021565914
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "44ae7596_1",
+      "score": 6913.8691766646425
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "ultrachat_566245",
+      "score": 6804.333371032589
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "79bb1298_2",
+      "score": 6803.09083837596
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "d3b71fa1",
+      "score": 6790.423262336919
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "ultrachat_69022",
+      "score": 6669.623723755756
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "ultrachat_219372",
+      "score": 6627.7116773138905
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "889e286f",
+      "score": 6436.444564232183
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "sharegpt_Fu7Zegf_125",
+      "score": 6304.00784280345
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "5edfe253_1",
+      "score": 6265.110125552138
+    },
+    {
+      "chat": "session-024",
+      "source_session_id": "sharegpt_U73BMUh_0",
+      "score": 6081.94813224472
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "sharegpt_JTaoEJT_23",
+      "score": 6042.875781406082
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "89a1800c_3",
+      "score": 5793.013410443695
+    }
+  ]
+}

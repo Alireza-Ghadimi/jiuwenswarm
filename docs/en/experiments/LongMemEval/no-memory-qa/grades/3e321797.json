@@ -1,0 +1,10 @@
+{
+  "question_id": "3e321797",
+  "hypothesis": "I do not have a memory of our previous conversation, but generally, it is recommended to leave a tomato and lemon juice mixture on the under-eye area for only 10 to 15 minutes to avoid skin irritation.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "e014801938f24383974cd0ee1901b01b"
+}

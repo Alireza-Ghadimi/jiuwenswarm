@@ -1,0 +1,10 @@
+{
+  "question_id": "1a1907b4",
+  "hypothesis": "For a crowd-pleasing option that is easy to prepare in batches, consider making a classic Mojito or a refreshing Sangria.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0cee4f1f471146e0975cf13897421b3a"
+}

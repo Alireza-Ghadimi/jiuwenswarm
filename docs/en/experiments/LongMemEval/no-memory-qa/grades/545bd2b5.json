@@ -1,0 +1,10 @@
+{
+  "question_id": "545bd2b5",
+  "hypothesis": "I do not have access to your personal device data or Instagram account activity, so I cannot determine your daily screen time average.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "4b4ea980106f4fb08f9f2879bd4ad33b"
+}

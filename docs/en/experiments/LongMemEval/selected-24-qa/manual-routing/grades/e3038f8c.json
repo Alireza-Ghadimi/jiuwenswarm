@@ -1,0 +1,10 @@
+{
+  "question_id": "e3038f8c",
+  "hypothesis": "You have a total of 10 rare items: 5 rare coins, 1 antique vase, and 4 rare books.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "6b2e5147c74c493ebf65aab6eb963be8"
+}

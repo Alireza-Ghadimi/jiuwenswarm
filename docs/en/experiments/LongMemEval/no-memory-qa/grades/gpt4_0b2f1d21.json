@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_0b2f1d21",
+  "hypothesis": "I cannot answer this question because the necessary context regarding the timeline of these events is missing.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "f4d2a46806444449b1aa486b48acb86c"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "af082822",
+  "hypothesis": "I do not have access to your personal schedule or past activities, so I cannot determine when you attended that sale.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "67d839e2693a452d9ff961168a718133"
+}

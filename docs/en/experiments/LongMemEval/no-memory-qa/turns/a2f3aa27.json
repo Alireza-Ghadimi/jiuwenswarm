@@ -1,0 +1,19 @@
+{
+  "question_id": "a2f3aa27",
+  "question": "How many followers do I have on Instagram now?",
+  "hypothesis": "I do not have access to your personal Instagram account or real-time data, so I cannot tell you how many followers you currently have.",
+  "conversation_id": "lme-nomem-669bc01b188b4b8999372cc4cf3949d3",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "44a4f0453dbf4f318471e88be3759828",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 64,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.065,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

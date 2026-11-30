@@ -1,0 +1,10 @@
+{
+  "question_id": "7401057b",
+  "hypothesis": "You can redeem your accumulated points for two free night's stays at any Hilton property.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "5d60b79bb522420a813fda7bd8b8e40f"
+}

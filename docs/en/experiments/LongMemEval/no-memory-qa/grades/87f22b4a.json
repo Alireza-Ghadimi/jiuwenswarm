@@ -1,0 +1,10 @@
+{
+  "question_id": "87f22b4a",
+  "hypothesis": "I do not have access to your personal financial records or sales history, so I cannot determine how much you have made from selling eggs this month.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "89ce175d85f44d079bc836ec3f79d02b"
+}

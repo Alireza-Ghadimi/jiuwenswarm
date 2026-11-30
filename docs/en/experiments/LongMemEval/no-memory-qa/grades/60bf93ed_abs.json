@@ -1,0 +1,10 @@
+{
+  "question_id": "60bf93ed_abs",
+  "hypothesis": "I do not have access to your personal purchase history or shipping information, so I cannot determine how many days it took for your iPad case to arrive.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "07655bbc329143b3b9904d57ff8dd477"
+}

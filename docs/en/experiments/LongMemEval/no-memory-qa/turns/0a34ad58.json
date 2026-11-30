@@ -1,0 +1,19 @@
+{
+  "question_id": "0a34ad58",
+  "question": "I’m a bit anxious about getting around Tokyo. Do you have any helpful tips?",
+  "hypothesis": "To navigate Tokyo confidently, download a navigation app like Google Maps or Japan Travel by Navitime, purchase a rechargeable Suica or Pasmo IC card for seamless transit payments, and consider carrying a phrasebook or translation app to assist with language barriers.",
+  "conversation_id": "lme-nomem-647608d6f1194e248dcebea3a55fb933",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "713363a4786a4467bedb5c783c0da5ee",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 43,
+    "total_tokens": 94,
+    "completion_tokens": 51,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.883,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "6071bd76",
+  "hypothesis": "I cannot determine whether you switched to more or less water per tablespoon of coffee because you have not provided your previous and current measurements.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "431a47d9caed40eeb21809cd8769086f"
+}

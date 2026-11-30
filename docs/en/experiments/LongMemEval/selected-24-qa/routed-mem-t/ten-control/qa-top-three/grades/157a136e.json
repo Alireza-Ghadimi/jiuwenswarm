@@ -1,0 +1,10 @@
+{
+  "question_id": "157a136e",
+  "hypothesis": "The provided conversation does not contain information about your age or your grandma's age, so it is impossible to determine the age difference.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "079251a1b83347bd9902c2956427a6f3"
+}

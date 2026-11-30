@@ -1,0 +1,56 @@
+{
+  "question": "How often do I play tennis with my friends at the local park previously? How often do I play now?",
+  "case": "f685340e",
+  "evidence": [
+    {
+      "unit_id": "fdb9fbe3-342a-4d89-bc9c-d1d682de7a1f",
+      "score": 0.4666666666666667,
+      "content": "The user plays tennis with friends at the local park every other week."
+    },
+    {
+      "unit_id": "b0923129-9956-4f22-89b0-52e3aa3864aa",
+      "score": 0.3103448275862069,
+      "content": "On 2023-03-11, the user planned to play tennis with friends at the local park on Sunday, 2023-03-12."
+    },
+    {
+      "unit_id": "23a3882c-6298-40a0-a5c5-4627e2e74251",
+      "score": 0.3103448275862069,
+      "content": "On 2023-07-30, the user plans to play tennis with friends at the local park on Sunday, 2023-07-30."
+    },
+    {
+      "unit_id": "848cb2b7-bfe9-47fc-ad02-f0accac0c314",
+      "score": 0.2631578947368421,
+      "content": "On 2023-04-10, the user attended the Artisan Market at the local library."
+    },
+    {
+      "unit_id": "48027c4f-8bb0-4836-9417-f22c583a1880",
+      "score": 0.25,
+      "content": "On 2023-03-11, the user visited the local park and saw people playing tennis."
+    },
+    {
+      "unit_id": "1673afb2-8186-4fd0-8265-b06c604e60da",
+      "score": 0.2,
+      "content": "On 2023-07-30, the user stated that the user recently signed up for swim lessons at the local pool."
+    },
+    {
+      "unit_id": "7d8d0194-1be6-4246-bdc0-c8d3babc3c96",
+      "score": 0.18181818181818182,
+      "content": "On 2023-03-30, the user mentioned selling handmade candles and knitted scarves at the craft fair at the local community center on 2023-03-23."
+    },
+    {
+      "unit_id": "35e69a28-de07-461c-8292-7377c2595fcb",
+      "score": 0.17647058823529413,
+      "content": "The user plays tennis for fun with friends rather than being inspired by professional players."
+    },
+    {
+      "unit_id": "fafaba1b-8103-45fd-96f4-d88b224a429c",
+      "score": 0.1702127659574468,
+      "content": "On 2023-04-11, the user asked the assistant for information about the Artisan Market at the local library on April 10th, the feedback received there, and how that feedback influenced the decision to create a new line of candles."
+    },
+    {
+      "unit_id": "856ea71d-ab72-4192-a0d2-a0fe989d280e",
+      "score": 0.14705882352941177,
+      "content": "On 2023-03-27, the user is planning a trip to Las Vegas, staying at the Bellagio with friends for a concert on 2023-05-20."
+    }
+  ]
+}

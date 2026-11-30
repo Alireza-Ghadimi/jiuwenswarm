@@ -1,0 +1,10 @@
+{
+  "question_id": "dcfa8644",
+  "hypothesis": "The question cannot be answered because the dates of purchase for the Adidas shoes and the realization of the broken shoelace are not provided.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "f31733bf8e5f4eb5af5337080f7ab236"
+}

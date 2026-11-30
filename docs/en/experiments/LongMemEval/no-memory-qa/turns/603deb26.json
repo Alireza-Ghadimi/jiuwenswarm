@@ -1,0 +1,19 @@
+{
+  "question_id": "603deb26",
+  "question": "How many times have I tried making a Negroni at home since my friend Emma showed me how to make it?",
+  "hypothesis": "I do not have access to your personal history or memory, so I cannot know how many times you have made a Negroni.",
+  "conversation_id": "lme-nomem-206029552c704e4a9197d44590d0809e",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "9d203644afdf4fbaa9cbd9c5f24e6545",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 50,
+    "total_tokens": 78,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.083,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

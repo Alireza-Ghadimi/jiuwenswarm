@@ -1,0 +1,8 @@
+{
+  "question_id": "f685340e",
+  "answer": "You previously played tennis every other week on Sunday, and you are currently planning to play on Sunday, July 30, 2023.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "fe82ad86fcd14917a021f24f1e7648c3"
+}

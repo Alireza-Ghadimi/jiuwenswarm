@@ -1,0 +1,19 @@
+{
+  "question_id": "a08a253f",
+  "question": "How many days a week do I attend fitness classes?",
+  "hypothesis": "The provided text does not contain information about your fitness class schedule, so I cannot determine how many days a week you attend.",
+  "conversation_id": "lme-nomem-c8037871e65a4d7ca3ed3bf9d9777bb2",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "249ee0d7b75349c094439e8ee5940020",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 63,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.03,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

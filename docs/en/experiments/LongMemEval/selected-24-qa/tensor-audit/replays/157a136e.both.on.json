@@ -1,0 +1,18 @@
+{
+  "question_id": "157a136e",
+  "tensor_case": "157a136e",
+  "tensor_sha256": "93abd6fa911f07fd7472f70ae133a0feb28c2c667db052db3b110bef2dcda758",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "2f6e8a057df14d7684c4061cd3a0a449",
+  "request": "memt|2f6e8a057df14d7684c4061cd3a0a449|query|36a9078533a64142a0b65e39d8a69991",
+  "prompt_sha256": "a16aef0daabadacc45f4d2d1496ad0b12da6643253df2ff0ea23ab078ee57c81",
+  "input_ids_sha256": "8050a11d363a9ea0e6198670fcad1506e1aa6acf170503daf31614370f3e6e5a",
+  "input_tokens": 4768,
+  "answer": "Your grandma is 43 years older than you.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

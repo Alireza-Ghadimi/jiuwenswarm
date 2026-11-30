@@ -1,0 +1,10 @@
+{
+  "question_id": "031748ae_abs",
+  "hypothesis": "The provided text does not specify the exact number of engineers you lead; it only states that you lead a team of 5 engineers.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "2fce6332f7584904bca74491c184ee21"
+}

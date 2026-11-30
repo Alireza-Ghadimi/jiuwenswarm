@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_8279ba02",
+  "hypothesis": "I do not have access to your personal purchase history or past interactions, so I cannot determine when you bought a smoker.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "cb4712aae756481d932d8e2cd9f3fd42"
+}

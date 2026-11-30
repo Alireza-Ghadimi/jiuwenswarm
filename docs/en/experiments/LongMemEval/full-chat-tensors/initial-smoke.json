@@ -1,0 +1,107 @@
+{
+  "sample": [
+    [
+      "gpt4_483dd43c",
+      "session-036",
+      4253
+    ],
+    [
+      "8a137a7f",
+      "session-003",
+      7997
+    ],
+    [
+      "5d3d2817",
+      "session-011",
+      10622
+    ],
+    [
+      "6222b6eb",
+      "session-011",
+      13234
+    ],
+    [
+      "4c36ccef",
+      "session-031",
+      14675
+    ],
+    [
+      "gpt4_85da3956",
+      "session-030",
+      16137
+    ],
+    [
+      "5a4f22c0",
+      "session-012",
+      17114
+    ],
+    [
+      "eac54add",
+      "session-010",
+      18440
+    ],
+    [
+      "2133c1b5",
+      "session-027",
+      3327
+    ],
+    [
+      "f35224e0",
+      "session-052",
+      5125
+    ],
+    [
+      "a4996e51",
+      "session-006",
+      6994
+    ],
+    [
+      "4388e9dd",
+      "session-028",
+      8960
+    ],
+    [
+      "gpt4_7bc6cf22",
+      "session-003",
+      12394
+    ],
+    [
+      "982b5123_abs",
+      "session-033",
+      15370
+    ],
+    [
+      "1a1907b4",
+      "session-003",
+      20832
+    ],
+    [
+      "852ce960",
+      "session-009",
+      78361
+    ]
+  ],
+  "trials": [
+    {
+      "writers": 1,
+      "verified": 16,
+      "peak_outstanding": 1,
+      "seconds": 57.86,
+      "chats_per_hour": 995.5,
+      "min_available_gib": 41.342,
+      "max_relative_l2_vs_serial": 0.0,
+      "passed": true
+    },
+    {
+      "writers": 2,
+      "verified": 16,
+      "peak_outstanding": 2,
+      "seconds": 47.97,
+      "chats_per_hour": 1200.8,
+      "min_available_gib": 41.382,
+      "max_relative_l2_vs_serial": 0.03308778173209156,
+      "passed": false
+    }
+  ],
+  "selected_writers": 1
+}

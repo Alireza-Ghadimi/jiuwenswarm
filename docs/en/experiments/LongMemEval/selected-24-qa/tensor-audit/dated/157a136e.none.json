@@ -1,0 +1,17 @@
+{
+  "question_id": "157a136e",
+  "tensor_case": "157a136e",
+  "tensor_sha256": "93abd6fa911f07fd7472f70ae133a0feb28c2c667db052db3b110bef2dcda758",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "27df2c2b50c74aacbd8bf685eae5ea08",
+  "request": "memt|27df2c2b50c74aacbd8bf685eae5ea08|query|5509f5c5469f48a2818c79f6610770a7",
+  "prompt_sha256": "34eacf2d2b433ae645c534b6409b460ff547e2ff13b3c2e0263fb218e61b3fb1",
+  "input_ids_sha256": "fd1adcaa342562f02f03b59957b337336d1f2364ac9097380462d1edc22b83a9",
+  "input_tokens": 80,
+  "answer": "I do not have access to your personal information or chat history regarding your age or your grandma's age, so I cannot determine the age difference.",
+  "finish_reason": "eos"
+}

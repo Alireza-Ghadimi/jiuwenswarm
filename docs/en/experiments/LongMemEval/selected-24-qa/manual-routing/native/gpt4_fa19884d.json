@@ -1,0 +1,13 @@
+{
+  "native_session": "672c0acba88b47e385b020d586600f81",
+  "request_id": "memt|672c0acba88b47e385b020d586600f81|query|03190a82b2ce42cb85e2ef7caa7f7c79",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "ac11a863f0b812aa343334697e4fdc2fd3b0d023b35d587dbdadbe328be82e85",
+  "memory_updated": false,
+  "input_tokens": 39,
+  "output_tokens": 19,
+  "answer": "The provided conversation history does not contain any information about what artist you listened to last Friday.",
+  "finish_reason": "eos",
+  "prompt_sha256": "421ad99125017754a7df409aa313807eb8742b6db4692994717d441fbd387d98"
+}

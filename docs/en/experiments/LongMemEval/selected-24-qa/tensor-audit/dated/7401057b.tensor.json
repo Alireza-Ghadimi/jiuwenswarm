@@ -1,0 +1,17 @@
+{
+  "question_id": "7401057b",
+  "tensor_case": "7401057b",
+  "tensor_sha256": "7b32b20b8a2e8d4748a557d95846cbc9af6f3fd65dc6ad0782332ed06e19a7e0",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "8dbbafa0950c4fdcb24fe04552e9dad2",
+  "request": "memt|8dbbafa0950c4fdcb24fe04552e9dad2|query|5787f292ef4b435e8cda9f8eabfb0cc3",
+  "prompt_sha256": "95e0d0007bc888ef8e6ea56697e1414156dc9ccd8f1e51552886fbc9678e127f",
+  "input_ids_sha256": "7b9d149c57fbb108aa572a0469accc9f6f97acd1173854bd717bc88ff2161c0d",
+  "input_tokens": 88,
+  "answer": "You can redeem your accumulated Hilton Honors points for free night stays at any Hilton property, with the number of nights depending on the specific hotel and room type, as points are required for each night of the stay.",
+  "finish_reason": "eos"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "21436231",
+  "question": "How many largemouth bass did I catch on my fishing trip to Lake Michigan?",
+  "hypothesis": "I cannot answer this question because I do not have access to your personal fishing records or history.",
+  "conversation_id": "lme-nomem-3c1dda519bf445168e7c69b2dc23c38f",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "67c056a69b53455a89284084ddf85603",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "total_tokens": 62,
+    "completion_tokens": 20,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.795,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

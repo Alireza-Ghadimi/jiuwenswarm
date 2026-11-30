@@ -1,0 +1,10 @@
+{
+  "question_id": "2ce6a0f2",
+  "hypothesis": "I do not have access to your personal attendance records or calendar, so I cannot determine how many art-related events you attended.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "873aadf6f388496d828cc85e0937523b"
+}

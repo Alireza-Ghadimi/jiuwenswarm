@@ -1,0 +1,18 @@
+{
+  "question_id": "gpt4_fe651585",
+  "tensor_case": "gpt4_fe651585",
+  "tensor_sha256": "2150c161ff2e13a2473f800abd05e2bc081f9c0375d466a36ebf77eb8866cabe",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "c9f85f14a98a4a60972b04ca47cca742",
+  "request": "memt|c9f85f14a98a4a60972b04ca47cca742|query|6b950ad0e184457d8c0dea69e0e096d0",
+  "prompt_sha256": "205f389521bf522f87d2671bd58aaae05f1448fe9752c3f53831ddbc61f7f57c",
+  "input_ids_sha256": "8d60694e93788d9d2b3bc6421edb5aa36f80d3c96c55ba73de85cbf5582a1258",
+  "input_tokens": 4603,
+  "answer": "Alex became a parent first. Alex adopted a baby girl in January 2023, while Rachel's twins, Jackson and Julia, were born on February 12, 2023.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

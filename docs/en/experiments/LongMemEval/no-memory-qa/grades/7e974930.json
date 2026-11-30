@@ -1,0 +1,10 @@
+{
+  "question_id": "7e974930",
+  "hypothesis": "I do not have access to your personal financial records or transaction history, so I cannot determine how much you earned at the Downtown Farmers Market.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "35777423d7ac461188fd7f092b70e47e"
+}

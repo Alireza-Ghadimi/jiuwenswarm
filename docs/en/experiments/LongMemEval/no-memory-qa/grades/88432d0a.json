@@ -1,0 +1,10 @@
+{
+  "question_id": "88432d0a",
+  "hypothesis": "I do not have access to your personal history or activities, so I cannot determine how many times you baked something in the past two weeks.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "caead9114eff453b90fc3a9e0101dba1"
+}

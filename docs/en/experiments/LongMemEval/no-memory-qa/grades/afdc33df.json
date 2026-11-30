@@ -1,0 +1,10 @@
+{
+  "question_id": "afdc33df",
+  "hypothesis": "Adopt the \"clean as you go\" habit by washing dishes and wiping surfaces immediately after use to prevent messes from accumulating.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "f67ecb8bc97e4159958769b30054c027"
+}

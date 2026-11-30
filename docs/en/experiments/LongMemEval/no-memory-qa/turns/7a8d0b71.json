@@ -1,0 +1,19 @@
+{
+  "question_id": "7a8d0b71",
+  "question": "I'm looking back at our previous chat about the DHL Wellness Retreats campaign. Can you remind me how much was allocated for influencer marketing in the campaign plan?",
+  "hypothesis": "I do not have access to your previous chat history, so I cannot provide the specific influencer marketing budget allocated in that prior conversation.",
+  "conversation_id": "lme-nomem-0a1ecb2f316d401e8c68d8007b296fb9",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "b4acff67700d4765bf25148378b2bdfe",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 58,
+    "total_tokens": 85,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.087,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "73d42213",
+  "hypothesis": "I do not have access to your personal schedule or past activities, so I cannot determine what time you reached the clinic on Monday.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "080464b1a1cf4e169c1e413899861ec5"
+}

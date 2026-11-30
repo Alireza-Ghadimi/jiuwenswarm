@@ -1,0 +1,18 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "tensor_case": "gpt4_6dc9b45b",
+  "tensor_sha256": "123895a858a578887e69d8e0353f043ecb9550df0b3d9c1ca3fe50f57acac798",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "9e594deefd1e47299e1c5c20f910ab7c",
+  "request": "memt|9e594deefd1e47299e1c5c20f910ab7c|query|30db09265827413580d853dcbf9f6312",
+  "prompt_sha256": "f5f6e3e6673dd05e14bd6b58d52984078f75849da762240f068c80d3ca9555de",
+  "input_ids_sha256": "72cee39a3c975c2fc1fd0b22080220da5303f41884f88e1aee034870b5367ed7",
+  "input_tokens": 4789,
+  "answer": "You attended the Seattle International Film Festival (SIFF) on June 1, 2021. Depending on the current date, this was approximately 10 to 11 months ago.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

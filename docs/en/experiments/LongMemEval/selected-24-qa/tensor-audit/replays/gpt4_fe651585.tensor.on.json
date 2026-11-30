@@ -1,0 +1,18 @@
+{
+  "question_id": "gpt4_fe651585",
+  "tensor_case": "gpt4_fe651585",
+  "tensor_sha256": "2150c161ff2e13a2473f800abd05e2bc081f9c0375d466a36ebf77eb8866cabe",
+  "arm": "tensor",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "2a7e83814fdc485caeac66b1aba96171",
+  "request": "memt|2a7e83814fdc485caeac66b1aba96171|query|d4072a0e1c2748a2abdb17b4a4d06775",
+  "prompt_sha256": "f76bf0afd7930abfc55b5b9e49c0eef887610705a9e606bf34d6dea854f89755",
+  "input_ids_sha256": "cab18ac881bd1295a56372a42f8189f50930769556123336a8578f26960678d3",
+  "input_tokens": 36,
+  "answer": "Rachel became a parent first, as she gave birth to Jackson in February 2012, while Alex and his wife gave birth to Julia in January 2013.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

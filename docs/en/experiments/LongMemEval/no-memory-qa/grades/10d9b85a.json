@@ -1,0 +1,10 @@
+{
+  "question_id": "10d9b85a",
+  "hypothesis": "I do not have access to your personal schedule or attendance records, so I cannot determine how many days you spent attending those events in April.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "572d68439584456fa6b27098838f7533"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "352ab8bd",
+  "question": "Can you remind me what was the average improvement in framerate when using the Hardware-Aware Modular Training (HAMT) agent in the 'To Adapt or Not to Adapt? Real-Time Adaptation for Semantic Segmentation' submission?",
+  "hypothesis": "The provided text does not contain information regarding the average framerate improvement achieved by the Hardware-Aware Modular Training (HAMT) agent in the specified submission.",
+  "conversation_id": "lme-nomem-c0a7f424157d400490644f9b98c797d0",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "2d7314037be9434693e8cbb036858f84",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 71,
+    "total_tokens": 102,
+    "completion_tokens": 31,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.214,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

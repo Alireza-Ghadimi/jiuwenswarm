@@ -1,0 +1,8 @@
+{
+  "question_id": "80ec1f4f_abs",
+  "answer": "Based on the chat history, you visited the **Art Institute of Chicago** and the **Museum of Contemporary Art Chicago** in December.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "2504e93fb6b04c41b62b9efd20077903"
+}

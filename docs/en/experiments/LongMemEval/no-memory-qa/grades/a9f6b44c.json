@@ -1,0 +1,10 @@
+{
+  "question_id": "a9f6b44c",
+  "hypothesis": "I do not have access to your personal records or schedule, so I cannot determine how many bikes you serviced or planned to service in March.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "e59fc0fc71a34f73b99f9646d1d15770"
+}

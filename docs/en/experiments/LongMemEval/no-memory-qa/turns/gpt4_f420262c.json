@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_f420262c",
+  "question": "What is the order of airlines I flew with from earliest to latest before today?",
+  "hypothesis": "I do not have access to your personal travel history or past flight records, so I cannot determine which airlines you have flown with.",
+  "conversation_id": "lme-nomem-5dd2e4debc154591962dae15ab45c41e",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "3732dc07c08848f981603b094108425e",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "total_tokens": 69,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.045,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

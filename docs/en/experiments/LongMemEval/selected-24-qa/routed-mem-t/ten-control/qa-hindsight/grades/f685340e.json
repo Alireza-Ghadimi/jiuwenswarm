@@ -1,0 +1,10 @@
+{
+  "question_id": "f685340e",
+  "hypothesis": "You previously played tennis with your friends every other week on Sunday, and you are currently playing this Sunday, July 30, 2023.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "677d32401f984c7d9f3d81754dfad2fd"
+}

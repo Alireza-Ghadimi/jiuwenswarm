@@ -1,0 +1,13 @@
+{
+  "native_session": "3037ee20be85403882787eeef0e43d0d",
+  "request_id": "memt|3037ee20be85403882787eeef0e43d0d|query|1fdaec735429402fa53fd9be543f5759",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "bce47bf5e779e9720509952bba836242c1965c906ed0ace19bd74675f8810ff0",
+  "memory_updated": false,
+  "input_tokens": 41,
+  "output_tokens": 11,
+  "answer": "You presented your poster at the University of Cambridge.",
+  "finish_reason": "eos",
+  "prompt_sha256": "c5e81d7b9b70ee453fe9292e8ee0e08b68f52f55bac2a9a373c8aa82a294c701"
+}

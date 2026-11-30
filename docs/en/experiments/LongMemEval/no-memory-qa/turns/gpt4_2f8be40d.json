@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_2f8be40d",
+  "question": "How many weddings have I attended in this year?",
+  "hypothesis": "I do not have access to your personal calendar or attendance records, so I cannot determine how many weddings you have attended this year.",
+  "conversation_id": "lme-nomem-2d9cd241cb2f45d1b3ca6a26a090de8c",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "6ec0ce66559f44618f3308b438c2e58b",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 63,
+    "completion_tokens": 27,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.033,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

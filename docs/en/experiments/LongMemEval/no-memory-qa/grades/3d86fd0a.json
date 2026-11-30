@@ -1,0 +1,10 @@
+{
+  "question_id": "3d86fd0a",
+  "hypothesis": "I do not have access to your personal history or memories, so I cannot know where you met Sophia.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "18407b8809214b4b82631918fd103cce"
+}

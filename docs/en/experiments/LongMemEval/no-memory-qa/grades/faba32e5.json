@@ -1,0 +1,10 @@
+{
+  "question_id": "faba32e5",
+  "hypothesis": "The provided text does not contain information about Alex marinating BBQ ribs, so the duration cannot be determined.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a9201dd28f8a44c2b51358afdec49978"
+}

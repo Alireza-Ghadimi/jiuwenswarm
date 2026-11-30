@@ -1,0 +1,10 @@
+{
+  "question_id": "8464fc84",
+  "hypothesis": "There is no single universally recognized \"famous deli\" specifically known for cured meats and cheeses located immediately inside the Vatican, as the Vatican City itself is primarily a religious and administrative state with limited commercial dining options; however, visitors often frequent high-quality Italian delicatessens in the surrounding Trastevere or Prati neighborhoods, such as **Salumeria Roscioli** (though technically in Rome's historic center, it is highly renowned) or local shops like **Salumeria del Vaticano** in the Prati district.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "cae5ba88aed24cfbb580bf2c56dffb8f"
+}

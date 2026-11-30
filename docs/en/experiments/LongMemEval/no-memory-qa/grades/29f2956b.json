@@ -1,0 +1,10 @@
+{
+  "question_id": "29f2956b",
+  "hypothesis": "The optimal daily practice time varies by individual goals and experience level, but most experts recommend starting with 15 to 30 minutes of focused practice per day.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "5cd3cc36de3443b6ae6eef514bd7c3ea"
+}

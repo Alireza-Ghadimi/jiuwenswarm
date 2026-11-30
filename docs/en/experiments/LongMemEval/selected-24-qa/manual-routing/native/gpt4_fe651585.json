@@ -1,0 +1,13 @@
+{
+  "native_session": "9a6d3b3f44254d03abc5db0b41128c28",
+  "request_id": "memt|9a6d3b3f44254d03abc5db0b41128c28|query|5fb45652986a4e7ba30245325407887e",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "eca4bbfe38ca943893c1c92e61cbc03d38a548373e1a3477bd132d021b6befbc",
+  "memory_updated": false,
+  "input_tokens": 36,
+  "output_tokens": 25,
+  "answer": "Rachel became a parent first, as she gave birth to twins in January, while Alex is expecting a baby in February.",
+  "finish_reason": "eos",
+  "prompt_sha256": "f76bf0afd7930abfc55b5b9e49c0eef887610705a9e606bf34d6dea854f89755"
+}

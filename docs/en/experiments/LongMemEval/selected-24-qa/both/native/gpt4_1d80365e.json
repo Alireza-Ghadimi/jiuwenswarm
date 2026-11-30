@@ -1,0 +1,13 @@
+{
+  "native_session": "878f5d5db15f49c8abf0c11a4227f002",
+  "request_id": "memt|878f5d5db15f49c8abf0c11a4227f002|query|7f54ace1e5804a8c85e6000ebe7c801a",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "2713e48e1be6205a8be2a83e634e84e5545548c74b457c7867c8f52343c315cb",
+  "memory_updated": false,
+  "input_tokens": 4728,
+  "output_tokens": 43,
+  "answer": "You spent 4 days on your solo camping trip to Yosemite National Park, arriving on May 15, 2023, and returning on May 19, 2023.",
+  "finish_reason": "eos",
+  "prompt_sha256": "2125a0ef4a73a30b64907ff5d6adaebb2037945467f1f746a1d093ffa7a22c44"
+}

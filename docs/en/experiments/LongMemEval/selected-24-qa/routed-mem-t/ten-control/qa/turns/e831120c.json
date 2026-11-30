@@ -1,0 +1,17 @@
+{
+  "question_id": "e831120c",
+  "question": "How many weeks did it take me to watch all the Marvel Cinematic Universe movies and the main Star Wars films?",
+  "hypothesis": "It took you two weeks to watch all the Marvel Cinematic Universe movies and one and a half weeks to watch the main Star Wars films.",
+  "conversation_id": "lme-nomem-9af9b3d6d8ad4071bff137fd4cfae9a4",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|86ea9c11280e40868e3ab742650c8eef|query|5f7c238096e64aa88d4a0cee716cac95",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 49,
+    "completion_tokens": 29,
+    "total_tokens": 78
+  },
+  "seconds": 2.261,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

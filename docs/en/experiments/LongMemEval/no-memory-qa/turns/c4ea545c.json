@@ -1,0 +1,19 @@
+{
+  "question_id": "c4ea545c",
+  "question": "Do I go to the gym more frequently than I did previously?",
+  "hypothesis": "I do not have access to your personal history or current habits, so I cannot determine if you are going to the gym more frequently than before.",
+  "conversation_id": "lme-nomem-d541625b8e8f4faba72de6a609b08734",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "5e0fa5986610480f8257200223cf5664",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 69,
+    "completion_tokens": 30,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.141,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

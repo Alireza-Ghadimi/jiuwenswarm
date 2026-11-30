@@ -1,0 +1,10 @@
+{
+  "question_id": "27016adc",
+  "hypothesis": "The provided conversation does not contain information about the cost of renovations for your current house or the price of the countryside property, so it is impossible to calculate that percentage.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "5dc72a35fa30421184f8c84baf8e51db"
+}

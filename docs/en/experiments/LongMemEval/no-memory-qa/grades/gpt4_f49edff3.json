@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_f49edff3",
+  "hypothesis": "The chronological order of these events cannot be determined because the provided text does not include specific dates or temporal markers for any of them.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d85a0a6520414d8abcef4694cc49661e"
+}

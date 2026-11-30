@@ -1,0 +1,10 @@
+{
+  "question_id": "3249768e",
+  "hypothesis": "I do not have access to your previous conversation history, so I cannot recall the specific fifth bottle recommended in that prior discussion.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "45f094e2004448ec8b2dd8644ce16e6a"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "dad224aa",
+  "question": "What time do I wake up on Saturday mornings?",
+  "hypothesis": "I do not have access to your personal schedule, so I cannot determine what time you wake up on Saturday mornings.",
+  "conversation_id": "lme-nomem-66325379f8d84153a3ccc889f60aeb85",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "c520a3873c6146baa515a76156b2b9a7",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 60,
+    "completion_tokens": 24,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.931,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

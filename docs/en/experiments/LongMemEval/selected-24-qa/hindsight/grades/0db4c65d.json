@@ -1,0 +1,10 @@
+{
+  "question_id": "0db4c65d",
+  "hypothesis": "18 days had passed.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "a8d1879b86d84e47a3fa6b1045676b5f"
+}

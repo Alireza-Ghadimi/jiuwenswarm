@@ -1,0 +1,10 @@
+{
+  "question_id": "b86304ba",
+  "hypothesis": "The question cannot be answered because the specific amount you paid for the painting is not provided.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "cf7e1b0bd17048eba8c952e5aec88742"
+}

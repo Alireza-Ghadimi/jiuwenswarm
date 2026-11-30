@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_af6db32f",
+  "question": "How many days ago did I watch the Super Bowl?",
+  "hypothesis": "I do not have access to your personal viewing history, so I cannot determine when you watched the Super Bowl.",
+  "conversation_id": "lme-nomem-899175ac202840eab6a26c9e447675e1",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "aff08c76bf0f4cbd921d835be5ab2eaf",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 60,
+    "completion_tokens": 23,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.895,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

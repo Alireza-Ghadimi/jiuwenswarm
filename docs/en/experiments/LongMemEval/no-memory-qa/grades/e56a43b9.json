@@ -1,0 +1,10 @@
+{
+  "question_id": "e56a43b9",
+  "hypothesis": "I cannot determine your specific discount as it depends on your individual account status, loyalty program tier, or any active promotions applied to your FreshMart account.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "b21cee90699f473a953bea87d0776c7e"
+}

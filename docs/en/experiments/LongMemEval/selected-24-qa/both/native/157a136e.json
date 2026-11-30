@@ -1,0 +1,13 @@
+{
+  "native_session": "6613920353244951b410ea499a5b8a3f",
+  "request_id": "memt|6613920353244951b410ea499a5b8a3f|query|587a117d6bfc4430b271d2183a531a8a",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "93abd6fa911f07fd7472f70ae133a0feb28c2c667db052db3b110bef2dcda758",
+  "memory_updated": false,
+  "input_tokens": 4768,
+  "output_tokens": 12,
+  "answer": "Your grandma is 43 years older than you.",
+  "finish_reason": "eos",
+  "prompt_sha256": "a16aef0daabadacc45f4d2d1496ad0b12da6643253df2ff0ea23ab078ee57c81"
+}

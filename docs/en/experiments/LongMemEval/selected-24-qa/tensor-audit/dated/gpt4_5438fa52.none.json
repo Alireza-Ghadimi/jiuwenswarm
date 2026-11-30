@@ -1,0 +1,17 @@
+{
+  "question_id": "gpt4_5438fa52",
+  "tensor_case": "gpt4_5438fa52",
+  "tensor_sha256": "d11c1ec2cd4d9214e52e8c7dde50e4969a37f91d193efe8dcef181c9afcad717",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "9e89bff611e04dbeb03848c3415e68d6",
+  "request": "memt|9e89bff611e04dbeb03848c3415e68d6|query|c598ce7828d04ad6a457025283a9e953",
+  "prompt_sha256": "1bf352a005382470f2b12e4fbbc8fb9167eb23c864d4a7314a012bb909eccba8",
+  "input_ids_sha256": "d958f5831d1b6513dc85d1eb608371689d651f6887c7e5706c0180b4c35d93fd",
+  "input_tokens": 89,
+  "answer": "I do not have access to your personal chat history or memory of past events, so I cannot determine which event happened first.",
+  "finish_reason": "eos"
+}

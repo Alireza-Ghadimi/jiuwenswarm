@@ -1,0 +1,18 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "tensor_case": "gpt4_6dc9b45b",
+  "tensor_sha256": "123895a858a578887e69d8e0353f043ecb9550df0b3d9c1ca3fe50f57acac798",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "9dbb58e665a2431593799436ca3ee01d",
+  "request": "memt|9dbb58e665a2431593799436ca3ee01d|query|a2f2e7c5652a4081ac24a094c1a21750",
+  "prompt_sha256": "f5f6e3e6673dd05e14bd6b58d52984078f75849da762240f068c80d3ca9555de",
+  "input_ids_sha256": "72cee39a3c975c2fc1fd0b22080220da5303f41884f88e1aee034870b5367ed7",
+  "input_tokens": 4789,
+  "answer": "You attended the Seattle International Film Festival in June 2021, which was approximately 12 months ago from the current date of June 2022.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

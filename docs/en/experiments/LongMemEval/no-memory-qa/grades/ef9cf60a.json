@@ -1,0 +1,10 @@
+{
+  "question_id": "ef9cf60a",
+  "hypothesis": "I do not have access to your personal financial records or transaction history, so I cannot determine how much you spent on gifts for your sister.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "127bed17fc2949fcae713676ac66364d"
+}

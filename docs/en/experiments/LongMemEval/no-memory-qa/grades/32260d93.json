@@ -1,0 +1,10 @@
+{
+  "question_id": "32260d93",
+  "hypothesis": "Since I don't know your specific preferences, I recommend the critically acclaimed series *Severance* for a mind-bending thriller or the classic film *The Shawshank Redemption* for an uplifting drama.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "b9fdc106954849848de9234ed3b8acd8"
+}

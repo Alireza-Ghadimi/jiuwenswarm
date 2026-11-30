@@ -1,0 +1,10 @@
+{
+  "question_id": "2318644b",
+  "hypothesis": "I cannot answer this question because you have not provided the specific amounts you spent on accommodations in Hawaii and Tokyo.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "7cbb095c91aa403497d35d6a70cc0d31"
+}

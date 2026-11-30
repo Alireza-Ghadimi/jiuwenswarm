@@ -1,0 +1,10 @@
+{
+  "question_id": "2133c1b5_abs",
+  "hypothesis": "I do not have access to your personal information or living history, so I cannot determine how long you have lived in your apartment.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "86751215c7b64160885f17660c281737"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "2698e78f_abs",
+  "hypothesis": "The provided conversation does not mention Dr. Johnson, so it is not possible to determine how often you see them.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "0cbc9c64eb3a4e53a8f5dd7b4960979b"
+}

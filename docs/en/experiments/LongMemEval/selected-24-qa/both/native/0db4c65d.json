@@ -1,0 +1,13 @@
+{
+  "native_session": "02a161b90432435fa6d4eeeb755deabd",
+  "request_id": "memt|02a161b90432435fa6d4eeeb755deabd|query|39160aa821c24b9fa35548a8df4186ef",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "339745231b0b17a718b5a91e389f9b44babdf0e0b4d95da8b93bd5713e22eb9a",
+  "memory_updated": false,
+  "input_tokens": 4831,
+  "output_tokens": 7,
+  "answer": "10 days had passed.",
+  "finish_reason": "eos",
+  "prompt_sha256": "362267e4e474be7447b37abc148961b4b22caa0b9763fb3cc8701651fbb81aae"
+}

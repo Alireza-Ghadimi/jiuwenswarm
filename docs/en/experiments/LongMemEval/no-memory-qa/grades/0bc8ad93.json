@@ -1,0 +1,10 @@
+{
+  "question_id": "0bc8ad93",
+  "hypothesis": "I do not have access to your past conversations or personal history, so I cannot determine whether you visited the museum with a friend.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "7b1f506f5a3f4762ae5c0adbc9ffc2f9"
+}

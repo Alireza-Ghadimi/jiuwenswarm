@@ -1,0 +1,10 @@
+{
+  "question_id": "86b68151",
+  "hypothesis": "I do not have access to your personal purchase history or private information, so I cannot know where you bought your bookshelf.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "8b10d98d5cd14e7ba72ed95a20193917"
+}

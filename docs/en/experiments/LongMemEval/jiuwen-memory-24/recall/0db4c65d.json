@@ -1,0 +1,56 @@
+{
+  "question": "How many days had passed since I finished reading 'The Seven Husbands of Evelyn Hugo' when I attended the book reading event at the local library, where the author of 'The Silent Patient' is discussing her latest thriller novel?",
+  "case": "0db4c65d",
+  "evidence": [
+    {
+      "unit_id": "ae9e06b2-c9f2-4d3e-a670-c757e4076978",
+      "score": 0.6176470588235294,
+      "content": "On 2023-01-15, the user attended a book reading event at the local library where the author of \"The Silent Patient\" discussed her latest thriller novel."
+    },
+    {
+      "unit_id": "2ab79560-40fc-4b6f-a1ac-c8f390086fe1",
+      "score": 0.3409090909090909,
+      "content": "On 2022-12-28, the user asked for book recommendations similar to \"The Seven Husbands of Evelyn Hugo\" by Taylor Jenkins Reid, which the user had just finished discussing in an online book club on Facebook."
+    },
+    {
+      "unit_id": "df6d7db3-2a38-4ddd-991b-c15993561a2e",
+      "score": 0.3333333333333333,
+      "content": "The user's train is delayed."
+    },
+    {
+      "unit_id": "107fa2fb-01ca-4679-9be7-9d8a5e4787cd",
+      "score": 0.3333333333333333,
+      "content": "The user is in the city center."
+    },
+    {
+      "unit_id": "d7a6c405-8b1f-4d64-b368-bff5f38d22e3",
+      "score": 0.3170731707317073,
+      "content": "On 2022-12-28, the user stated they finished reading \"The Seven Husbands of Evelyn Hugo\" by Taylor Jenkins Reid and planned to check out the assistant's book suggestions later that day."
+    },
+    {
+      "unit_id": "58205123-35e6-4c4e-bbdf-49ddb60d92cc",
+      "score": 0.3076923076923077,
+      "content": "The user's cousin's wife is named Rachel."
+    },
+    {
+      "unit_id": "24b03810-8c7d-4fd7-923c-4909de48db59",
+      "score": 0.3,
+      "content": "The user considers the weekly tidying session the most important aspect of maintaining the closet's organization."
+    },
+    {
+      "unit_id": "bde323e6-34c1-4c3e-a35b-129857044faa",
+      "score": 0.2608695652173913,
+      "content": "On 2022-12-13, the user asked for information on the history of the Maryland House of Delegates."
+    },
+    {
+      "unit_id": "234645ce-f1e3-47ef-ac09-36cabcad70ff",
+      "score": 0.25,
+      "content": "The user likes the idea of having a physical journal."
+    },
+    {
+      "unit_id": "b654393c-7f92-4f58-a370-b67baa228c8d",
+      "score": 0.24390243902439024,
+      "content": "On 2023-01-06, the user added L'Anse aux Meadows in Newfoundland, Canada, and the Viking Museum at Borg in Lofoten, Norway, to their bucket list of places to visit."
+    }
+  ]
+}

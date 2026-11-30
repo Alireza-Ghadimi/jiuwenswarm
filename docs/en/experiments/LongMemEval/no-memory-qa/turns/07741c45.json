@@ -1,0 +1,19 @@
+{
+  "question_id": "07741c45",
+  "question": "Where do I currently keep my old sneakers?",
+  "hypothesis": "I do not have access to your personal belongings or physical location, so I cannot know where you keep your old sneakers.",
+  "conversation_id": "lme-nomem-dba813f9bf0b47b8b6662fb61fca2eee",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "66814005c4fe42d6b42e506768e1038c",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 35,
+    "total_tokens": 60,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.96,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

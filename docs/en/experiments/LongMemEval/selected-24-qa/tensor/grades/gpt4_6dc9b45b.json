@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "hypothesis": "You attended the Seattle International Film Festival 2 months ago.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "27195d20085f4240953b94acfea4f843"
+}

@@ -1,0 +1,17 @@
+{
+  "question_id": "f685340e",
+  "question": "How often do I play tennis with my friends at the local park previously? How often do I play now?",
+  "hypothesis": "You previously played tennis with your friends every other week, and you are now playing every Sunday.",
+  "conversation_id": "lme-nomem-d0a4c15e94a744a59840090434437b5c",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|1039e83b5fe24bacac046f1cd6b54bb0|query|bcd306b285e5439aae89ad03d31fcf2f",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 48,
+    "completion_tokens": 20,
+    "total_tokens": 68
+  },
+  "seconds": 2.058,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

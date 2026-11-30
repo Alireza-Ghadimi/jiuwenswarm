@@ -1,0 +1,17 @@
+{
+  "question_id": "27016adc",
+  "question": "What percentage of the countryside property's price is the cost of the renovations I plan to do on my current house?",
+  "hypothesis": "The provided text does not contain information regarding the price of a countryside property or the specific percentage of that price represented by your renovation costs.",
+  "conversation_id": "lme-nomem-ff3e8f192d8f426392e6b976db4411c2",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|59aaa7a5a2284c16b03ea24fd24aca59|query|56085944d591467db6bee77e6db30549",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 49,
+    "completion_tokens": 28,
+    "total_tokens": 77
+  },
+  "seconds": 2.214,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

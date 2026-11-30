@@ -1,0 +1,17 @@
+{
+  "question_id": "80ec1f4f_abs",
+  "tensor_case": "80ec1f4f_abs",
+  "tensor_sha256": "77944091a66ef9e83263a64eb7b8e367a20b5aad078209d2a19ba410f59e4297",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "709c1f0921d64f26903a4b7515b38d53",
+  "request": "memt|709c1f0921d64f26903a4b7515b38d53|query|6b9e3f3ee4e04d6ba721687292de975c",
+  "prompt_sha256": "b244f846212e2766d1e3729cef20b7823c64fcde0889f70f0806bb0e1abc070d",
+  "input_ids_sha256": "821715efaab009deabc8f0d3f8400f728724b6985b83c8203eb823427c88b77b",
+  "input_tokens": 4818,
+  "answer": "Based on the provided chat history, there is no record of you visiting any museums or galleries in December. The earliest specific visit mentioned is to the Modern Art Museum in January 2023.",
+  "finish_reason": "eos"
+}

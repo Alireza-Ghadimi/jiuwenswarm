@@ -1,0 +1,56 @@
+{
+  "question": "What was my personal best time in the charity 5K run?",
+  "case": "6a1eabeb",
+  "evidence": [
+    {
+      "unit_id": "00979bd2-69a5-4809-bed0-fff9c05c47e8",
+      "score": 0.3076923076923077,
+      "content": "On 2023-05-23, the user recently set a personal best time of 27:12 in a charity 5K run."
+    },
+    {
+      "unit_id": "d86ad584-2b05-435f-a6c1-ef59bd911266",
+      "score": 0.2,
+      "content": "The user is interested in whether the adoption of technology in religious settings will continue after the pandemic."
+    },
+    {
+      "unit_id": "c00a493c-6508-465e-9fd8-8695afd74cb6",
+      "score": 0.16666666666666666,
+      "content": "The user is looking for recommendations on the best spots to see Quetzals in Costa Rica."
+    },
+    {
+      "unit_id": "80381b3d-2c41-47f7-bea5-ad797f6b3302",
+      "score": 0.16666666666666666,
+      "content": "The user is interested in the discovery of exoplanets and the possibility of life beyond Earth."
+    },
+    {
+      "unit_id": "46980f74-cc11-4492-9704-8f5b3729257d",
+      "score": 0.14705882352941177,
+      "content": "On 2023-05-30, the user stated that they are getting ready for a charity 5K run and asked the assistant for tips on how to improve their endurance."
+    },
+    {
+      "unit_id": "bade57ef-5812-4917-be63-f005705e8264",
+      "score": 0.13333333333333333,
+      "content": "On 2023-05-15, the user decided to increase the number of litter boxes in the home to address Whiskers' inconsistent litter box usage."
+    },
+    {
+      "unit_id": "2e6ad860-0365-4a51-80ab-5a7a7ce18bd8",
+      "score": 0.13043478260869565,
+      "content": "The user is interested in whether the trend of using augmented and virtual reality in religious settings will continue to grow."
+    },
+    {
+      "unit_id": "c711f969-579b-49ab-9e61-c2eb1d68925a",
+      "score": 0.12962962962962962,
+      "content": "On 2023-05-25, the user expressed excitement to participate in the tree planting activity and asked whether there are opportunities to get involved in the planning and organization of these activities, or if it is mainly just showing up and participating on the day of the event."
+    },
+    {
+      "unit_id": "7d5fce57-3fd8-47c7-b078-b71386462d0b",
+      "score": 0.12903225806451613,
+      "content": "The user is interested in the song 'Werewolves of London' by Warren Zevon, its appearance in the movie Happy Gilmore, and a remix by Redfoo."
+    },
+    {
+      "unit_id": "3668280b-ecd7-4168-be57-40000965c57c",
+      "score": 0.1282051282051282,
+      "content": "On 2023-04-23, the user asked for historical sites or museums in Paris that offer a unique perspective on the city's history, similar to the USS Arizona Memorial in Hawaii."
+    }
+  ]
+}

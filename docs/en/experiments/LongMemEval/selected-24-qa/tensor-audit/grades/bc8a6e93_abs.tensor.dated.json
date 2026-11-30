@@ -1,0 +1,8 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "answer": "You baked a big, fancy cake with a lot of layers and decorations for your uncle's birthday party.",
+  "raw_judgment": "no",
+  "correct": false,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "0e6fea8f6a73498daf0545dfb021561e"
+}

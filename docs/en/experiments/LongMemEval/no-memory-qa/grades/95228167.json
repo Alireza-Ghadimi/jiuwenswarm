@@ -1,0 +1,10 @@
+{
+  "question_id": "95228167",
+  "hypothesis": "Focus on finding a guitar that feels comfortable to hold and play, has a tone you enjoy, and stays in tune reliably, rather than getting overwhelmed by excessive features.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "559e8c08fabe445087b85310d6bf936b"
+}

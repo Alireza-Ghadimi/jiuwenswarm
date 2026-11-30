@@ -1,0 +1,19 @@
+{
+  "question_id": "75499fd8",
+  "question": "What breed is my dog?",
+  "hypothesis": "I cannot determine your dog's breed because you have not provided a photo or description of the dog.",
+  "conversation_id": "lme-nomem-aaf559477ff5486081ab0efbb547bb34",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "811e51d350f04f159bc6aabd49d1d64a",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 32,
+    "total_tokens": 53,
+    "completion_tokens": 21,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.862,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

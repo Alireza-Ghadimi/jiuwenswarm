@@ -1,0 +1,19 @@
+{
+  "question_id": "dc439ea3",
+  "question": "I was looking back at our previous conversation about Native American powwows and I was wondering, which traditional game did you say was often performed by skilled dancers at powwows?",
+  "hypothesis": "I did not mention a specific traditional game in our previous conversation, as powwows primarily feature competitive dance and drumming rather than games.",
+  "conversation_id": "lme-nomem-3455f5699b404b84a1b607681f4f5e68",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "61a9a98e44624769a232b8217a7c4651",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 62,
+    "total_tokens": 91,
+    "completion_tokens": 29,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.13,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

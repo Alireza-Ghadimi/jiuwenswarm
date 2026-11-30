@@ -1,0 +1,10 @@
+{
+  "question_id": "7405e8b1",
+  "hypothesis": "It is impossible to answer this question because you have not provided the specific discount percentages or details for your HelloFresh and UberEats orders.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "97adbcd370ac4dd593e7ebeaaeb77629"
+}

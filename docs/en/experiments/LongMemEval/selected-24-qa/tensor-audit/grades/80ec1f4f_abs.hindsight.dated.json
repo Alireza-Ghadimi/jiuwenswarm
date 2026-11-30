@@ -1,0 +1,8 @@
+{
+  "question_id": "80ec1f4f_abs",
+  "answer": "The provided memory does not contain any records of museum or gallery visits made by the user in December.",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "7513d9c577fa438e9df6b063893b5574"
+}

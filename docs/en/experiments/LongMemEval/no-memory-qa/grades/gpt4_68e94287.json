@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_68e94287",
+  "hypothesis": "I do not have access to your personal history or social media activity, so I cannot determine which event occurred first.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "7aacd20cf4354916b941f29a59eeaed3"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "e8a79c70",
+  "question": "I was going through our previous conversation about making a classic French omelette, and I wanted to confirm - how many eggs did you say we need for the recipe?",
+  "hypothesis": "I do not have access to our previous conversation history, but a classic French omelette typically uses two to three eggs.",
+  "conversation_id": "lme-nomem-4355dda2080d4ee99d0b5f82922f3f87",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "ee4d28910aaa4147b61baecee0a91fa7",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 60,
+    "total_tokens": 86,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.031,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

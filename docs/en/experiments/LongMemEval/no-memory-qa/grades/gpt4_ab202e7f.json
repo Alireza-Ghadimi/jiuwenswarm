@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_ab202e7f",
+  "hypothesis": "I do not have access to your personal history or actions, so I cannot determine how many kitchen items you have replaced or fixed.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0c08d51cbc4e4d828eb7522c17e34ecc"
+}

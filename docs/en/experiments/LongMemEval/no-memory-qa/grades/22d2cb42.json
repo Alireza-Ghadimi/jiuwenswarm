@@ -1,0 +1,10 @@
+{
+  "question_id": "22d2cb42",
+  "hypothesis": "I do not have access to your personal history or records, so I cannot know where you had your guitar serviced.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "e25d53c6c8834d52a03d7820f09afc7e"
+}

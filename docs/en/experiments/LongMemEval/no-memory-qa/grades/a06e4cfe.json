@@ -1,0 +1,10 @@
+{
+  "question_id": "a06e4cfe",
+  "hypothesis": "There is no single correct ratio for your preference, as it varies by individual taste, though a classic dry martini typically ranges from 3:1 to 6:1 gin to vermouth.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a64cb5f24b0444eda8bcdb0683e9f089"
+}

@@ -1,0 +1,17 @@
+{
+  "question_id": "6a1eabeb",
+  "question": "What was my personal best time in the charity 5K run?",
+  "hypothesis": "Your personal best time in the charity 5K run was 25:50.",
+  "conversation_id": "lme-nomem-71b0b2f26faa48078eb4cb8fe3260081",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|871fe6b844dd47da85859c9d5c9403f8|query|fda5c5db2cc24887a398189264f3ca6d",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 40,
+    "completion_tokens": 20,
+    "total_tokens": 60
+  },
+  "seconds": 4.771,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

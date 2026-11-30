@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_385a5000",
+  "question": "Which seeds were started first, the tomatoes or the marigolds?",
+  "hypothesis": "The provided text does not contain information about when the tomatoes or marigolds were started.",
+  "conversation_id": "lme-nomem-70de545318c549bb9205f26927e1d8c9",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "fb4d00ce5e7c4e3b90bd32197c63d305",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 40,
+    "total_tokens": 59,
+    "completion_tokens": 19,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.795,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

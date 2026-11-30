@@ -1,0 +1,10 @@
+{
+  "question_id": "75832dbd",
+  "hypothesis": "I cannot provide specific recommendations without knowing your field of interest, as recent publications and conferences vary significantly across disciplines.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "ffb7ea35e9fa47f6b037eae41af35426"
+}

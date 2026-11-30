@@ -1,0 +1,10 @@
+{
+  "question_id": "ba358f49_abs",
+  "hypothesis": "I cannot answer this question because I do not know your current age, your planned wedding date, or Rachel's current age.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "d4cb15838c4346f6a87f0b0dd3ca424f"
+}

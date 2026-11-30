@@ -1,0 +1,19 @@
+{
+  "question_id": "8550ddae",
+  "question": "What type of cocktail recipe did I try last weekend?",
+  "hypothesis": "I do not have access to your personal history or past activities, so I cannot know what cocktail you tried last weekend.",
+  "conversation_id": "lme-nomem-5a4479d01da7454e8016cadc85709013",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "9140e691bfe147a4a77fd26b79767300",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 62,
+    "completion_tokens": 25,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.058,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

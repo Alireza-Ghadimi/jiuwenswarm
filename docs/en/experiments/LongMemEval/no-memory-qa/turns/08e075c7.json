@@ -1,0 +1,19 @@
+{
+  "question_id": "08e075c7",
+  "question": "How long have I been using my Fitbit Charge 3?",
+  "hypothesis": "I do not have access to your personal usage history or account data, so I cannot determine how long you have been using your Fitbit Charge 3.",
+  "conversation_id": "lme-nomem-38a80d6440c74b2294fbf3aa1ef912a2",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "68bd55211c734dea80ea6abd6217fbec",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 71,
+    "completion_tokens": 32,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.237,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

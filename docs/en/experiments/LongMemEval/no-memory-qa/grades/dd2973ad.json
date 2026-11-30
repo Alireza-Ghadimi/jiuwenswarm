@@ -1,0 +1,10 @@
+{
+  "question_id": "dd2973ad",
+  "hypothesis": "I do not have access to your personal schedule or history, so I cannot determine what time you went to bed.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "24d29ad5ce3a4bbfa0ceb80c40a45756"
+}

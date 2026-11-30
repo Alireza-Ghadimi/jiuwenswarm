@@ -1,0 +1,10 @@
+{
+  "question_id": "ec81a493",
+  "hypothesis": "I cannot answer this question because you have not specified which artist or album you are referring to.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "5f302a84f9f140679ffb340effce73d2"
+}

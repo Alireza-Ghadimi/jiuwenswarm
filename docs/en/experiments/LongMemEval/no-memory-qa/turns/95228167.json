@@ -1,0 +1,19 @@
+{
+  "question_id": "95228167",
+  "question": "I'm getting excited about my visit to the music store this weekend. Any tips on what to look for in a new guitar?",
+  "hypothesis": "Focus on finding a guitar that feels comfortable to hold and play, has a tone you enjoy, and stays in tune reliably, rather than getting overwhelmed by excessive features.",
+  "conversation_id": "lme-nomem-3a90bf71e7034a8f9ebb45e7dc080217",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "4af2b40a06344a04b5449275e5332b55",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 52,
+    "total_tokens": 86,
+    "completion_tokens": 34,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.289,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

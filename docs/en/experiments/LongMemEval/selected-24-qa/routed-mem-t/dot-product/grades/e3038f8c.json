@@ -1,0 +1,10 @@
+{
+  "question_id": "e3038f8c",
+  "hypothesis": "I do not have access to your personal inventory or game data, so I cannot determine how many rare items you have.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "d1550f639f964d97ba9198be14a9b4f8"
+}

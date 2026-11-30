@@ -1,0 +1,10 @@
+{
+  "question_id": "fca70973",
+  "hypothesis": "To provide specific recommendations, please let me know your preferred location, budget, and whether you are interested in Disney, Universal, or other types of theme parks.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "e5f0198732d442abba0f7d8f1b3bf5dc"
+}

@@ -1,0 +1,8 @@
+{
+  "question_id": "a3332713",
+  "answer": "The total amount you spent on gifts for your coworker and brother is $200 ($100 for your brother's graduation gift and $100 for your coworker's baby shower gift).",
+  "raw_judgment": "yes",
+  "correct": true,
+  "judge": "MemTensor/MemT-1.0-Nano",
+  "request": "0170ea9e6279447ca946158eb467eadc"
+}

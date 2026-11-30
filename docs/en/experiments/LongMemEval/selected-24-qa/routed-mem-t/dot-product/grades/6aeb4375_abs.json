@@ -1,0 +1,10 @@
+{
+  "question_id": "6aeb4375_abs",
+  "hypothesis": "I do not have access to your personal history or location data, so I cannot determine how many Italian restaurants you have tried.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "a8233fb0d9ce4292adff90d75c726db3"
+}

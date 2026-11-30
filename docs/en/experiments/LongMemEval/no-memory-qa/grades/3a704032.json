@@ -1,0 +1,10 @@
+{
+  "question_id": "3a704032",
+  "hypothesis": "I do not have access to your personal records or purchase history, so I cannot determine how many plants you acquired in the last month.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "cfbafdebbab14e83a2e421953c2f66a1"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "0977f2af",
+  "hypothesis": "You invested in a **Blender** before getting the Air Fryer.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "ef8401f3d7bb4995b89535ce352477c7"
+}

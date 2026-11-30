@@ -1,0 +1,17 @@
+{
+  "question_id": "720133ac",
+  "tensor_case": "720133ac",
+  "tensor_sha256": "5ebb984e6ad1356dfcaff23ccd13897ed7f7a2dcc00ae63f55b8db21d5b77b4d",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "06b5566c8b774f59b374fc54ee6c524a",
+  "request": "memt|06b5566c8b774f59b374fc54ee6c524a|query|5fea48589c9f4adea3823d14c886ab5e",
+  "prompt_sha256": "68ffb06a97923f8cba6fb24cffff6a258b947034f9a5fab98aa3289b1f02cd24",
+  "input_ids_sha256": "8065b001e57e583c685526821b6e9e3460921202d4f377ab4d6e371bd89275f9",
+  "input_tokens": 84,
+  "answer": "I do not have access to any previous chat history or memory of Lola's vet visit and flea medication costs, so I cannot calculate the total.",
+  "finish_reason": "eos"
+}

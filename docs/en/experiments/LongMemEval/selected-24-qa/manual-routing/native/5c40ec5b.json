@@ -1,0 +1,13 @@
+{
+  "native_session": "3dee235a09e648a4a34bd19a6b9d71e1",
+  "request_id": "memt|3dee235a09e648a4a34bd19a6b9d71e1|query|f311cecbede2440682cd9b27a2f46e5f",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "a053e20a6d088c0af003f658e2d0c7708370cc2a30d284bcdb041f3c67ada93a",
+  "memory_updated": false,
+  "input_tokens": 38,
+  "output_tokens": 9,
+  "answer": "You have met up with Alex twice.",
+  "finish_reason": "eos",
+  "prompt_sha256": "3d13f98f3eecec8eab408d73b70f7e073411acbb1dc78107772087028d8a215d"
+}

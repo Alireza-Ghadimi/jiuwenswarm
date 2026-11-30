@@ -1,0 +1,10 @@
+{
+  "question_id": "2311e44b",
+  "hypothesis": "It is impossible to determine how many pages you have left to read in *The Nightingale* without knowing your current page number and the specific edition of the book you are reading.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "a51c116b9a61430490a053879ef08315"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "cc6d1ec1",
+  "question": "How long had I been bird watching when I attended the bird watching workshop?",
+  "hypothesis": "The provided text does not contain information about how long you had been bird watching before attending the workshop.",
+  "conversation_id": "lme-nomem-7306aad0ff724a51b4f9fdf09066b272",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "aa9198e7df4e4d119b38cd70def942f8",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 62,
+    "completion_tokens": 21,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.831,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

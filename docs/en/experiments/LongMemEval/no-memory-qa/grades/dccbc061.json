@@ -1,0 +1,10 @@
+{
+  "question_id": "dccbc061",
+  "hypothesis": "I do not have access to your past conversations or personal history, so I cannot know your previous stance on spirituality.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "959270c989ec4c9c9e2acf53ef9743b1"
+}

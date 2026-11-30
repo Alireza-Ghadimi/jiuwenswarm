@@ -1,0 +1,17 @@
+{
+  "question_id": "bc8a6e93_abs",
+  "question": "What did I bake for my uncle's birthday party?",
+  "hypothesis": "You baked a big, fancy cake with a lot of layers and decorations.",
+  "conversation_id": "lme-nomem-d84d2750f0f94ab8a94692aa3077c864",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "memt|6d076367d6d444b4bb84bc90882c2ccd|query|bd9f0a232f904c9badea3f102a162862",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "completion_tokens": 16,
+    "total_tokens": 53
+  },
+  "seconds": 1.612,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

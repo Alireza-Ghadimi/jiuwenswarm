@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_93f6379c",
+  "hypothesis": "I do not have access to your personal history or membership records, so I cannot determine which group you joined first.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "8e9a8588edb14dca9db38af064ca8ce6"
+}

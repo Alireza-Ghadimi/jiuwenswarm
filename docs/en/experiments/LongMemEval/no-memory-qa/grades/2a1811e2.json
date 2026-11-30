@@ -1,0 +1,10 @@
+{
+  "question_id": "2a1811e2",
+  "hypothesis": "The provided text does not contain information regarding the dates of Holi or the Sunday mass at St. Mary's Church, so it is impossible to determine the number of days that passed between them.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "b0ea7b8c6297466d8e1c5c1e77c547a0"
+}

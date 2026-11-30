@@ -1,0 +1,32 @@
+{
+  "trajectory_id": "00332982",
+  "states": 6,
+  "history_turns": 7,
+  "history_characters": 100075,
+  "write_turn_seconds": [
+    4.043,
+    6.409,
+    6.556,
+    5.506,
+    16.721,
+    6.208,
+    8.928
+  ],
+  "frozen_tensor": "/home/alirezaghadimi/.cache/mem-jiuwen/state/tui-lme-write-bb7e02f8f8fc4fa6.safetensors",
+  "sha256": "767148d3fda9c2873c3ac8dddeca9785943a9c3eb168b9bc6a064d186148cbae",
+  "question": "What is the exact title of the company protocol named in the recorded task goal? Give only its title. If the history does not specify the title, answer UNKNOWN.",
+  "role": "Unscored, text-only TUI integration diagnostic",
+  "empty": {
+    "answer": "UNKNOWN",
+    "turn_seconds": 3.977,
+    "restored": false,
+    "transcript": "empty.txt"
+  },
+  "memt": {
+    "answer": "Work Assignment: Assign Incidents to Relevant Agents",
+    "turn_seconds": 4.624,
+    "restored": true,
+    "transcript": "memt.txt"
+  },
+  "frozen_tensor_unchanged": true
+}

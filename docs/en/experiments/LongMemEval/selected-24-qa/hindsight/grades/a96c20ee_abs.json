@@ -1,0 +1,10 @@
+{
+  "question_id": "a96c20ee_abs",
+  "hypothesis": "The provided memory does not contain information about a poster presentation for an undergraduate course research project; it only records a thesis research poster presentation at a conference in Summer 2023 and a conference attendance at Harvard University in May 2023.",
+  "raw_judgment": "yes",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "completion_id": "abe92503a6a3435382bcb7316b955932"
+}

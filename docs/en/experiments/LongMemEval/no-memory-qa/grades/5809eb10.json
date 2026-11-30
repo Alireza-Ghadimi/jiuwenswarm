@@ -1,0 +1,10 @@
+{
+  "question_id": "5809eb10",
+  "hypothesis": "The construction of the house in the *Bajimaya v Reward Homes Pty Ltd* case began in 2014.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "c65d38f5c28e4e4693171c510a53b61a"
+}

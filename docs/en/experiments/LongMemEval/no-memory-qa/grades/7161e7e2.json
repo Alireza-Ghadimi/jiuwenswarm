@@ -1,0 +1,10 @@
+{
+  "question_id": "7161e7e2",
+  "hypothesis": "I do not have access to your previous chat history or specific internal documents like a shift rotation sheet, so I cannot tell you what Admon's schedule was on a Sunday.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "3dc806c6d8e248a89fe58825d5ce8a8e"
+}

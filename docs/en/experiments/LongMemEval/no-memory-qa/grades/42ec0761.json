@@ -1,0 +1,10 @@
+{
+  "question_id": "42ec0761",
+  "hypothesis": "I cannot determine if you have a spare screwdriver because I do not have access to your physical surroundings or personal belongings.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "70d7f54771334a9f985acbd6fe4eea61"
+}

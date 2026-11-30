@@ -1,0 +1,10 @@
+{
+  "question_id": "0862e8bf_abs",
+  "hypothesis": "I do not have access to your personal information, so I do not know the name of your hamster.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "accf21611e3546d3b7aa4c2ab0f2f22f"
+}

@@ -1,0 +1,10 @@
+{
+  "question_id": "b01defab",
+  "hypothesis": "I do not have access to your personal reading history, so I cannot determine whether you have finished reading 'The Nightingale' by Kristin Hannah.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "756a62db10be4574ac9452f7a6e7cb45"
+}

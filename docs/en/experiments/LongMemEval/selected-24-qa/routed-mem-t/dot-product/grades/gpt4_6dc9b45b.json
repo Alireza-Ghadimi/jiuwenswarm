@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_6dc9b45b",
+  "hypothesis": "The provided conversation history does not contain any information about you attending the Seattle International Film Festival, so it is impossible to determine when that occurred.",
+  "raw_judgment": "no",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "completion_id": "f5a434f69bc44683b37bac4b8e7f32f4"
+}

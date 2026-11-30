@@ -1,0 +1,10 @@
+{
+  "question_id": "7527f7e2",
+  "hypothesis": "I do not have access to your personal financial records or purchase history, so I cannot determine how much you spent on a designer handbag.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "1d9cd8fc14a549079934365446d23bc9"
+}

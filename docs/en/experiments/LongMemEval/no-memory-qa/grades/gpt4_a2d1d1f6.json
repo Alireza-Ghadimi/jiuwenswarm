@@ -1,0 +1,10 @@
+{
+  "question_id": "gpt4_a2d1d1f6",
+  "hypothesis": "I do not have access to your personal history or past activities, so I cannot determine when you harvested your herbs.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "2c1dfc2263c84447abb52f143a457a90"
+}

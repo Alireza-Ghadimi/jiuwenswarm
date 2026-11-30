@@ -1,0 +1,13 @@
+{
+  "native_session": "22774ec5834e4ae7897ca8d2462103e2",
+  "request_id": "memt|22774ec5834e4ae7897ca8d2462103e2|query|7ab52057774b4ab69396cc680bb8a9b6",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "a4ac0f1c0f913b9108028c2ea6db19daed3d966e47f81fbf0f93f6378b351580",
+  "memory_updated": false,
+  "input_tokens": 44,
+  "output_tokens": 18,
+  "answer": "You can redeem your accumulated points for two free night's stays at any Hilton property.",
+  "finish_reason": "eos",
+  "prompt_sha256": "051a9b18c351a253f7b1a62cd947e9cee59232e5d12de143b281315bdb38fbd6"
+}

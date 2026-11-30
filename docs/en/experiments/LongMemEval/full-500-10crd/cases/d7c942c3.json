@@ -1,0 +1,280 @@
+{
+  "case": "d7c942c3",
+  "question": "Is my mom using the same grocery list method as me?",
+  "category": "knowledge-update",
+  "abstention": false,
+  "candidates": 49,
+  "coefficients": [
+    0.03732143204860664,
+    0.06821460966009284,
+    0.11860624251960421,
+    0.04644605626193344,
+    0.15349769755221013,
+    0.13012295152607667,
+    -0.015629266527737936,
+    0.09452248779294899,
+    0.2169178556770712,
+    0.10507168825952076
+  ],
+  "annotated": [
+    {
+      "chat": "session-002",
+      "source_session_id": "answer_eecb10d9_1",
+      "score": 7995.8067027220595,
+      "rank": 5
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "answer_eecb10d9_2",
+      "score": 7449.499104750012,
+      "rank": 11
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-049",
+      "source_session_id": "b2243528_1",
+      "score": 9048.460431839316
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "sharegpt_TrKtMTN_0",
+      "score": 8536.181838142144
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "a50b0d73_1",
+      "score": 8203.783194540072
+    },
+    {
+      "chat": "session-041",
+      "source_session_id": "f0b803b0_2",
+      "score": 8003.305513937083
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "answer_eecb10d9_1",
+      "score": 7995.8067027220595
+    },
+    {
+      "chat": "session-048",
+      "source_session_id": "35955958_2",
+      "score": 7924.531542940939
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "4e70b8fd",
+      "score": 7728.973912335938
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "ddf0f116_3",
+      "score": 7636.692992833524
+    },
+    {
+      "chat": "session-044",
+      "source_session_id": "sharegpt_CSJDT92_0",
+      "score": 7607.9625395073335
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "sharegpt_eIgPNa5_0",
+      "score": 7455.991027914776
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "answer_eecb10d9_2",
+      "score": 7449.499104750012
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "e5b72a5d_3",
+      "score": 7162.526370576825
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "cf8e2761",
+      "score": 7154.3621683117035
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "4f435d20_2",
+      "score": 7131.127251322324
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "sharegpt_h8nh892_29",
+      "score": 7014.161582262516
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "8bd5b3c4_2",
+      "score": 6976.112888764482
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "70a19efa_2",
+      "score": 6929.550487206316
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "d15c9567_2",
+      "score": 6858.789966162486
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "8843878f_2",
+      "score": 6826.628367634022
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "ultrachat_257254",
+      "score": 6652.90079201715
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "e3d4f89e_1",
+      "score": 6572.170509048296
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "695bc054_1",
+      "score": 6516.991864512785
+    },
+    {
+      "chat": "session-003",
+      "source_session_id": "sharegpt_vYQdLPe_2",
+      "score": 6441.120838993627
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "5a5e9175",
+      "score": 6348.851813562141
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "sharegpt_EeXTDjc_15",
+      "score": 6328.31455519494
+    },
+    {
+      "chat": "session-047",
+      "source_session_id": "577da76d_2",
+      "score": 6310.792967782767
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "89f71a1b",
+      "score": 6128.488884413148
+    },
+    {
+      "chat": "session-024",
+      "source_session_id": "sharegpt_efDZk6l_0",
+      "score": 6033.300824829939
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "f86a2788",
+      "score": 6025.519169273604
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "sharegpt_mz7Bb7a_0",
+      "score": 5973.880946109341
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "ultrachat_344721",
+      "score": 5952.313168320631
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "sharegpt_CZu8FiF_0",
+      "score": 5946.33685351814
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "ultrachat_496968",
+      "score": 5938.20574780656
+    },
+    {
+      "chat": "session-040",
+      "source_session_id": "ultrachat_431272",
+      "score": 5928.416317978396
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "ultrachat_386918",
+      "score": 5869.833010536531
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "ultrachat_213455",
+      "score": 5835.018585690032
+    },
+    {
+      "chat": "session-042",
+      "source_session_id": "sharegpt_mIEL27Q_5",
+      "score": 5819.172949745901
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "59a6150d_1",
+      "score": 5805.863991654719
+    },
+    {
+      "chat": "session-046",
+      "source_session_id": "sharegpt_1MKqbAt_0",
+      "score": 5637.517461144687
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "2bd23659_2",
+      "score": 5602.504376864784
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "sharegpt_1ISfZDn_0",
+      "score": 5468.141661749067
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "sharegpt_ezPxUrC_0",
+      "score": 5376.522028934138
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "ultrachat_552063",
+      "score": 5344.8452304819075
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "sharegpt_zxm712D_0",
+      "score": 5303.923038955106
+    },
+    {
+      "chat": "session-045",
+      "source_session_id": "ultrachat_364050",
+      "score": 5293.398261766498
+    },
+    {
+      "chat": "session-031",
+      "source_session_id": "ultrachat_104389",
+      "score": 5229.597161603139
+    },
+    {
+      "chat": "session-043",
+      "source_session_id": "sharegpt_8gvxaSq_0",
+      "score": 5199.702480285545
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "sharegpt_LOF3smB_25",
+      "score": 4575.650898746584
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "sharegpt_OTILwRq_0",
+      "score": 4386.495765625481
+    }
+  ]
+}

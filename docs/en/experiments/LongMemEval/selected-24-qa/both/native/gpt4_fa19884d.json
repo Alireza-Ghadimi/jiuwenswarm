@@ -1,0 +1,13 @@
+{
+  "native_session": "67554a971b794371b552acd471688690",
+  "request_id": "memt|67554a971b794371b552acd471688690|query|6c2c351c1bdd4a0ba7fd7a3c7beb656c",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "7534d26c45c206a44eb537dfe21ec0927e44f1d5cf26d882cf87ea4626f1325e",
+  "memory_updated": false,
+  "input_tokens": 4789,
+  "output_tokens": 30,
+  "answer": "Based on the conversation history, you started listening to **Jinsang** last Friday (March 17, 2023).",
+  "finish_reason": "eos",
+  "prompt_sha256": "bf5c33b3d11c3711addc31f6c7727f4b27fc3479fca9a2154ade70d846a14cca"
+}

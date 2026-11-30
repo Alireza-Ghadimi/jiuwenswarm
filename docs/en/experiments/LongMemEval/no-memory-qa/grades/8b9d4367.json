@@ -1,0 +1,10 @@
+{
+  "question_id": "8b9d4367",
+  "hypothesis": "The company you are referring to is the **Rugmark** (now known as **GoodWeave**) affiliated network, but specifically, the largest private sector employer in the Chaudhary community and the broader Indian rug industry is **Ravi Kumar** or more accurately, the **Chaudhary Group** itself, though no single private company in Chaudhary employs exactly 40,000 people; the figure likely refers to the total workforce of the **Indian carpet industry** in the Bhadohi/Chaudhary region, which is dominated by thousands of small and medium enterprises rather than one single corporation.\n\n*(Note: There is no single private company in Chaudhary that employs over 40,000 people; the 40,000+ figure typically refers to the total employment in the regional carpet industry or is a confusion with a different large-scale entity.)*",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "d726ad43860f4783938df184d4c972e7"
+}

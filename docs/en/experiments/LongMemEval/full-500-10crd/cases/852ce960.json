@@ -1,0 +1,230 @@
+{
+  "case": "852ce960",
+  "question": "What was the amount I was pre-approved for when I got my mortgage from Wells Fargo?",
+  "category": "knowledge-update",
+  "abstention": false,
+  "candidates": 39,
+  "coefficients": [
+    0.03404888912905924,
+    0.06307699337894167,
+    0.10383692655930506,
+    0.039663539343143824,
+    0.10741606937558187,
+    0.19499452298632625,
+    0.06764985529721503,
+    0.11289578072996623,
+    0.1863597548201329,
+    0.12752404726803301
+  ],
+  "annotated": [
+    {
+      "chat": "session-003",
+      "source_session_id": "answer_3a6f1e82_1",
+      "score": 20716.141002009703,
+      "rank": 1
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "answer_3a6f1e82_2",
+      "score": 20176.841906185186,
+      "rank": 2
+    }
+  ],
+  "ranking": [
+    {
+      "chat": "session-003",
+      "source_session_id": "answer_3a6f1e82_1",
+      "score": 20716.141002009703
+    },
+    {
+      "chat": "session-037",
+      "source_session_id": "answer_3a6f1e82_2",
+      "score": 20176.841906185186
+    },
+    {
+      "chat": "session-005",
+      "source_session_id": "0840765f_2",
+      "score": 18520.506034416223
+    },
+    {
+      "chat": "session-017",
+      "source_session_id": "a76e7e3c_1",
+      "score": 18174.333499902103
+    },
+    {
+      "chat": "session-023",
+      "source_session_id": "bdfcb4d3",
+      "score": 17926.234043309447
+    },
+    {
+      "chat": "session-014",
+      "source_session_id": "c578da1f_1",
+      "score": 17895.462540262743
+    },
+    {
+      "chat": "session-029",
+      "source_session_id": "bfe8bb0e",
+      "score": 17680.69393186333
+    },
+    {
+      "chat": "session-007",
+      "source_session_id": "114c1fb7_4",
+      "score": 17433.98324466483
+    },
+    {
+      "chat": "session-035",
+      "source_session_id": "010a28ab_3",
+      "score": 17362.930736788556
+    },
+    {
+      "chat": "session-031",
+      "source_session_id": "aaf22693",
+      "score": 17218.09393689704
+    },
+    {
+      "chat": "session-027",
+      "source_session_id": "a110c4dc_1",
+      "score": 17157.304011629647
+    },
+    {
+      "chat": "session-032",
+      "source_session_id": "ultrachat_444553",
+      "score": 17125.322087502464
+    },
+    {
+      "chat": "session-006",
+      "source_session_id": "ultrachat_327379",
+      "score": 16914.211264056008
+    },
+    {
+      "chat": "session-001",
+      "source_session_id": "ultrachat_218093",
+      "score": 16611.43814353261
+    },
+    {
+      "chat": "session-009",
+      "source_session_id": "sharegpt_FYhsZ0Q_0",
+      "score": 16519.725315102012
+    },
+    {
+      "chat": "session-002",
+      "source_session_id": "d36d11b9_2",
+      "score": 16393.776749213255
+    },
+    {
+      "chat": "session-012",
+      "source_session_id": "sharegpt_eN4o9Zr_0",
+      "score": 16297.173825927397
+    },
+    {
+      "chat": "session-020",
+      "source_session_id": "cae09ac0_1",
+      "score": 16246.621583727483
+    },
+    {
+      "chat": "session-036",
+      "source_session_id": "e184e4c3_2",
+      "score": 16185.779002375397
+    },
+    {
+      "chat": "session-021",
+      "source_session_id": "1e32d50a",
+      "score": 16180.034878278224
+    },
+    {
+      "chat": "session-028",
+      "source_session_id": "f55fee5b_2",
+      "score": 16018.303878405599
+    },
+    {
+      "chat": "session-011",
+      "source_session_id": "sharegpt_uiECyCD_66",
+      "score": 15622.315242792696
+    },
+    {
+      "chat": "session-015",
+      "source_session_id": "ultrachat_241587",
+      "score": 15486.420126337462
+    },
+    {
+      "chat": "session-010",
+      "source_session_id": "b0fd1357",
+      "score": 15445.084167078609
+    },
+    {
+      "chat": "session-004",
+      "source_session_id": "b89a3ec3",
+      "score": 15316.932018885595
+    },
+    {
+      "chat": "session-030",
+      "source_session_id": "sharegpt_V2j1zkI_1",
+      "score": 15181.732018583703
+    },
+    {
+      "chat": "session-039",
+      "source_session_id": "sharegpt_Hr4ZH5Y_0",
+      "score": 15171.101059176242
+    },
+    {
+      "chat": "session-024",
+      "source_session_id": "sharegpt_hChsWOp_128",
+      "score": 15078.88445869242
+    },
+    {
+      "chat": "session-013",
+      "source_session_id": "e8bfacec_1",
+      "score": 14722.123652246772
+    },
+    {
+      "chat": "session-008",
+      "source_session_id": "ultrachat_390626",
+      "score": 14593.773909633344
+    },
+    {
+      "chat": "session-022",
+      "source_session_id": "ultrachat_174714",
+      "score": 14573.320886498363
+    },
+    {
+      "chat": "session-038",
+      "source_session_id": "ultrachat_224140",
+      "score": 14363.289998503295
+    },
+    {
+      "chat": "session-026",
+      "source_session_id": "sharegpt_Rmlombn_5",
+      "score": 14330.66923139931
+    },
+    {
+      "chat": "session-016",
+      "source_session_id": "ultrachat_513982",
+      "score": 14330.33380571771
+    },
+    {
+      "chat": "session-025",
+      "source_session_id": "ultrachat_211551",
+      "score": 13947.735801439087
+    },
+    {
+      "chat": "session-033",
+      "source_session_id": "ultrachat_260641",
+      "score": 13684.525373842882
+    },
+    {
+      "chat": "session-019",
+      "source_session_id": "sharegpt_4L5LmyO_0",
+      "score": 12673.002020773345
+    },
+    {
+      "chat": "session-034",
+      "source_session_id": "sharegpt_8p1Wa3W_0",
+      "score": 12182.470271519995
+    },
+    {
+      "chat": "session-018",
+      "source_session_id": "ultrachat_475483",
+      "score": 11553.234403788048
+    }
+  ]
+}

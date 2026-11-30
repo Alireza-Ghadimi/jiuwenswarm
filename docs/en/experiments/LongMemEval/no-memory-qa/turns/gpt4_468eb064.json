@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_468eb064",
+  "question": "Who did I meet with during the lunch last Tuesday?",
+  "hypothesis": "I do not have access to your personal schedule or past interactions, so I cannot know who you met with.",
+  "conversation_id": "lme-nomem-efd0dd98401f48e6ae7c2b39b743710d",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "29a8726960944028b0415647975e48a8",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 60,
+    "completion_tokens": 23,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 0.925,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

@@ -1,0 +1,17 @@
+{
+  "question_id": "6a1eabeb",
+  "tensor_case": "6a1eabeb",
+  "tensor_sha256": "5182b15cd519bb8ac91da24d59b670bbdbac21135527bc55ab2f0c40b307e993",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": true,
+  "post_read_enabled": true,
+  "committed_turns": 0,
+  "session": "aa9f51ba34fe41a2a848cf60bf59f361",
+  "request": "memt|aa9f51ba34fe41a2a848cf60bf59f361|query|db948333252e4f4db7379035804c6563",
+  "prompt_sha256": "4d2cdda1b75d410504a502731f2695c945ab45742d9a87549094024b84a6ab84",
+  "input_ids_sha256": "af317f59cc40c94c2d3bf7bbadd24f3130c9a49efb1302b6d579df1363469dba",
+  "input_tokens": 4716,
+  "answer": "Your personal best time in the charity 5K run was 25:50.",
+  "finish_reason": "eos"
+}

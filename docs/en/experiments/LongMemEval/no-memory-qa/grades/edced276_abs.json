@@ -1,0 +1,10 @@
+{
+  "question_id": "edced276_abs",
+  "hypothesis": "I do not have access to your personal travel history, so I cannot determine the total number of days you spent traveling in Hawaii and Seattle.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": true
+  },
+  "raw_judgment": "yes",
+  "completion_id": "0f5d5edfe2214b7d9533c4870e456dd7"
+}

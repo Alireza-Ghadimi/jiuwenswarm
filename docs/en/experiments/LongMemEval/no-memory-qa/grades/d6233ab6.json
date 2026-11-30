@@ -1,0 +1,10 @@
+{
+  "question_id": "d6233ab6",
+  "hypothesis": "Attending your high school reunion can be a rewarding way to reconnect with old friends and reflect on your journey, provided you go with an open mind and realistic expectations.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "1943ddb689614603b85edba57eee6a55"
+}

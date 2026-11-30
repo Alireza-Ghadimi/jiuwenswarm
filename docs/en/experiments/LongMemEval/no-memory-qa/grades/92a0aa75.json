@@ -1,0 +1,10 @@
+{
+  "question_id": "92a0aa75",
+  "hypothesis": "I do not have access to your personal employment history or current job details, so I cannot determine how long you have been in your current role.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "36cd6c35c5cf4a3c94e8018c276d5a9e"
+}

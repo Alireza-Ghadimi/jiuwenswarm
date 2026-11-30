@@ -1,0 +1,19 @@
+{
+  "question_id": "dfde3500",
+  "question": "What day of the week did I meet with my previous language exchange tutor Juan?",
+  "hypothesis": "I do not have access to your personal schedule or past interactions, so I cannot know when you met with your tutor Juan.",
+  "conversation_id": "lme-nomem-d4a8e6f5e1b5432db37d9badff4ec2e9",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "aad578056b2b44e58b96e9e4bce697f0",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 42,
+    "total_tokens": 68,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.006,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

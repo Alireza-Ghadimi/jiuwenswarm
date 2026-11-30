@@ -1,0 +1,17 @@
+{
+  "question_id": "0db4c65d",
+  "tensor_case": "0db4c65d",
+  "tensor_sha256": "339745231b0b17a718b5a91e389f9b44babdf0e0b4d95da8b93bd5713e22eb9a",
+  "arm": "none",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "e8996d83e8754b489583fe1363e4dbba",
+  "request": "memt|e8996d83e8754b489583fe1363e4dbba|query|945baa5dbdf64164bda2907d566c3b25",
+  "prompt_sha256": "9ebe387043eaca11033aebcec3fc2f99a82642d337e2dfba053e920a57c83058",
+  "input_ids_sha256": "e68b164e617754b43bf4342962d1acaa8a82e4652300c2d14fa0436ba67abb94",
+  "input_tokens": 117,
+  "answer": "I cannot answer this question because there is no chat history stored in my memory regarding your reading of 'The Seven Husbands of Evelyn Hugo' or your attendance at a book reading event.",
+  "finish_reason": "eos"
+}

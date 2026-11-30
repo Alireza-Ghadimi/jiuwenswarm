@@ -1,0 +1,13 @@
+{
+  "native_session": "0a55470082e04fbaa16e37dd35dd050e",
+  "request_id": "memt|0a55470082e04fbaa16e37dd35dd050e|query|885970b62ee1438a91f5b344a7305d69",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "2713e48e1be6205a8be2a83e634e84e5545548c74b457c7867c8f52343c315cb",
+  "memory_updated": false,
+  "input_tokens": 42,
+  "output_tokens": 16,
+  "answer": "You spent 4 days on your solo camping trip to Yosemite National Park.",
+  "finish_reason": "eos",
+  "prompt_sha256": "bf6bf6b53edf622fc9eb23a2e8fac8990abe2a8e082c85c95d0b0dd1e02cd09f"
+}

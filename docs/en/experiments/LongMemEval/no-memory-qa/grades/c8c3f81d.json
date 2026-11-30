@@ -1,0 +1,10 @@
+{
+  "question_id": "c8c3f81d",
+  "hypothesis": "I do not have access to your personal preferences or purchase history, so I cannot know which brand of running shoes you favor.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "0eefb19890f54059ba0b5976fb794514"
+}

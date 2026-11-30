@@ -1,0 +1,10 @@
+{
+  "question_id": "6b168ec8",
+  "hypothesis": "I do not have access to your personal information, so I cannot know how many bikes you own.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "50e6571f7f4f46ca8678e3af8ce8391d"
+}

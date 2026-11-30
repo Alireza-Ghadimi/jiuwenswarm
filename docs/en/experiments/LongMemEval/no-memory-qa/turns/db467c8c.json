@@ -1,0 +1,19 @@
+{
+  "question_id": "db467c8c",
+  "question": "How long have my parents been staying with me in the US?",
+  "hypothesis": "I do not have access to your personal information or travel history, so I cannot determine how long your parents have been staying with you.",
+  "conversation_id": "lme-nomem-224e57fe5a46435c8a8bfb7154a9d1ee",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "bc7154a731574d2184940c1fca33a4a4",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 39,
+    "total_tokens": 67,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.067,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

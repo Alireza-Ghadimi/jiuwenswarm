@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_7ddcf75f",
+  "question": "How many days ago did I go on a whitewater rafting trip in the Oregon mountains?",
+  "hypothesis": "I do not have access to your personal history or past activities, so I cannot determine when you went on a whitewater rafting trip.",
+  "conversation_id": "lme-nomem-3b34ef7516014f1291f925ac5da9a626",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "132f6738d18a4442ad766bb48b4b7cd4",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 45,
+    "total_tokens": 74,
+    "completion_tokens": 29,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.133,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

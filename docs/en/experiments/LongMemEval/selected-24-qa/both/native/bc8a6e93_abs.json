@@ -1,0 +1,13 @@
+{
+  "native_session": "1e7844c5ee6f407a8beab53ba06295aa",
+  "request_id": "memt|1e7844c5ee6f407a8beab53ba06295aa|query|5721c8faa148446c92e0988f06b3bd7a",
+  "restored": true,
+  "read_enabled": true,
+  "tensor_sha256": "c59cb20ae5542aa71fa5080eed2dcedacb63c7a1dd72663580623e8d883637b9",
+  "memory_updated": false,
+  "input_tokens": 4689,
+  "output_tokens": 20,
+  "answer": "You baked a lemon blueberry cake for your niece's birthday party, not your uncle's.",
+  "finish_reason": "eos",
+  "prompt_sha256": "70bc75f33bd35445cf818454b83c02d25a95bb6b748945f0a035910c46d9aeae"
+}

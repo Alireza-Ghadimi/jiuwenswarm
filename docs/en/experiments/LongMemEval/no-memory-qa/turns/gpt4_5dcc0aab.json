@@ -1,0 +1,19 @@
+{
+  "question_id": "gpt4_5dcc0aab",
+  "question": "Which pair of shoes did I clean last month?",
+  "hypothesis": "I do not have access to your personal history or memory of past activities, so I cannot know which pair of shoes you cleaned last month.",
+  "conversation_id": "lme-nomem-2e96d70a973a49a2a82f9e593bef41e8",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "0a7fa02068384195b84f2f121d5f84e2",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 65,
+    "completion_tokens": 29,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.134,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}

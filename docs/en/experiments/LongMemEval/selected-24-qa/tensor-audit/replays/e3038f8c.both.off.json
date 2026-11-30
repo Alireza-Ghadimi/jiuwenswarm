@@ -1,0 +1,18 @@
+{
+  "question_id": "e3038f8c",
+  "tensor_case": "e3038f8c",
+  "tensor_sha256": "19f2b0d7c3f6306c0250de59b09fce30bd404a5ec74b1f490882a68c8bcd00cb",
+  "arm": "both",
+  "loaded": true,
+  "read_enabled": false,
+  "post_read_enabled": false,
+  "committed_turns": 0,
+  "session": "26a23ac36f0c42d4bf2601846e8a8e1d",
+  "request": "memt|26a23ac36f0c42d4bf2601846e8a8e1d|query|7392638f375f4faf9b06486398a7f6b0",
+  "prompt_sha256": "5857e4e538c58024b59a09dda87bcbb455d83df36ce10c508e642740fc2d91a3",
+  "input_ids_sha256": "c8f783c2cd82cef46cef555855aab8f16050dfbcbf57d814d27461c7f41b23b4",
+  "input_tokens": 4662,
+  "answer": "You have a total of 99 rare items, comprising 57 rare vinyl records, 25 rare coins, 12 rare figurines, and 5 rare books.",
+  "finish_reason": "eos",
+  "matches_benchmark_text": true
+}

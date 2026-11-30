@@ -1,0 +1,10 @@
+{
+  "question_id": "26bdc477",
+  "hypothesis": "I do not have access to your personal travel history or camera usage logs, so I cannot determine how many trips you have taken your Canon EOS 80D on.",
+  "autoeval_label": {
+    "model": "MemTensor/MemT-1.0-Nano",
+    "label": false
+  },
+  "raw_judgment": "no",
+  "completion_id": "c56eeb0d24cb4257a580bc1e94cf58f3"
+}

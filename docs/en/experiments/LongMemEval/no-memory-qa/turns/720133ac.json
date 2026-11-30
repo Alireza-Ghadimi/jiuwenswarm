@@ -1,0 +1,19 @@
+{
+  "question_id": "720133ac",
+  "question": "What is the total cost of Lola's vet visit and flea medication?",
+  "hypothesis": "The provided text does not contain information about the cost of Lola's vet visit or flea medication, so the total cost cannot be determined.",
+  "conversation_id": "lme-nomem-480307ebcba3455ba22ee690c2fc8fa1",
+  "model": "MemTensor/MemT-1.0-Nano",
+  "completion_id": "216c6e9653dd45e89f33dc958aeb3683",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 40,
+    "total_tokens": 68,
+    "completion_tokens": 28,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0
+  },
+  "seconds": 1.04,
+  "verified_user_messages": 1,
+  "verified_tools": 0
+}
