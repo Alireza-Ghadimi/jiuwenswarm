@@ -14,6 +14,12 @@ unit=memt-gb10.service
 log_file="$MEMT_RUNTIME_DIR/memt-gb10.log"
 startup_started=$SECONDS
 
+start_hindsight=false
+if [[ "${1:-}" == "--hindsight" ]]; then
+  start_hindsight=true
+  shift
+fi
+
 if [[ "${1:-}" == "--help" || "${1:-}" == "-h" ]]; then
   exec "$root/start-jiuwenswarm-tui.sh" "$@"
 fi
@@ -137,5 +143,9 @@ fi
 curl --max-time 10 -fsS "$api/memt/identity" >/dev/null
 startup_status "MemT is ready. Configuring JiuwenSwarm"
 "$root/configure-local-memt.sh" 30000
+if [[ "$start_hindsight" == true ]]; then
+  startup_status "Checking the local Hindsight memory service"
+  "$root/start-hindsight-gb10.sh"
+fi
 startup_status "Native MemT chat enabled. Use /memt list to see memories, /memt use <name> to switch, or /memt off for agent tools."
 "$root/start-jiuwenswarm-tui.sh" "$@"

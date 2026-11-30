@@ -49,6 +49,7 @@ export interface CommandContext {
     options?: { logAsUser?: boolean },
     skills?: string[],
   ) => string | null;
+  configureHindsight: (action: "status" | "use" | "mirror" | "off" | "recall" | "reflect" | "retry", value?: string) => Promise<void>;
   configureMemT: (action: "status" | "list" | "on" | "off" | "use", name?: string) => Promise<void>;
   sessionId: string;
   preferredLanguage: PreferredLanguage;

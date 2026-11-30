@@ -2755,6 +2755,9 @@ class JiuwenSwarmCodeAdapter(JiuWenSwarmDeepAdapter):
                     mode,
                 )
 
+        # Native MemT bypasses the agent. Regular GB10 TUI chat enters this code adapter.
+        await self._handle_external_memory_rail_by_config(only_provider="hindsight")
+
         # Refresh declared plugin tool exposure after a mode switch.
         runtime_manager = getattr(self, "_plugin_runtime_manager", None)
         if runtime_manager is not None:

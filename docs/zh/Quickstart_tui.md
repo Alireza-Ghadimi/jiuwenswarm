@@ -218,3 +218,11 @@ JiuwenSwarm提供两种安装方式：`pip安装`或`源码安装`。
 
 - [返回文档首页](../README.md)
 - [返回项目首页](../../README_CN.md)
+
+### 同时使用 Hindsight 和 MemT
+
+在 GB10 首次运行 `./start-hindsight-gb10.sh --install`，再用 `./run-memt-gb10-tui.sh --hindsight --session my-chat` 打开 TUI。Hindsight 使用独立的 PostgreSQL、CPU 嵌入模型和重排序模型，事实提取与反思使用本机的 MemT 模型服务。
+
+输入 `/hindsight mirror my-bank` 后，后续成功保存的 MemT 对话轮次也会写入该 Hindsight 记忆库。界面分别报告两个系统的保存结果。`/hindsight use my-bank` 选择记忆库并关闭镜像。输入 `/hindsight recall 问题` 查询事实，或用 `/hindsight reflect 问题` 根据库中的事实生成回答。这两个查询都不会更新记忆库或张量。`/hindsight status` 查看状态，`/hindsight retry` 在当前 TUI 重试未确认的写入，`/hindsight off` 取消选择。新会话需要重新选择记忆库。要从张量回答，使用 `/memt use 名称` 并正常发送消息。
+
+普通智能体模式（`/memt off`）使用服务端配置。将 `memory.engine` 设为 `both` 或 `external`，`memory.external.provider` 设为 `hindsight`，在 `memory.external.hindsight` 中指定 `bank_id` 和 `prefetch_method`（`recall` 或 `reflect`）。智能体可自动保留对话并在回答前检索，也可以调用 retain、recall、reflect 工具。

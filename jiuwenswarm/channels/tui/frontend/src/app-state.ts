@@ -74,6 +74,7 @@ import {
 } from "./core/tui-trusted-dirs-store.js";
 import { loadTuiConfig } from "./core/tui-config-store.js";
 import { runStatusLineCommand } from "./core/statusline-runner.js";
+import { callHindsight, type HindsightTurn } from "./core/hindsight.js";
 import { getMemTStatus, memtChat } from "./core/memt.js";
 import { generateCreateToken } from "./core/session-state.js";
 import {
@@ -132,6 +133,7 @@ interface VisibleUserRequest {
 }
 
 export interface AppSnapshot {
+  hindsightMirrorBank: string | null;
   memtEnabled: boolean;
   memtMemory: string;
   memtStartedAt: number | null;
@@ -337,6 +339,9 @@ export class CliPiAppState {
   private readonly bootPersistSession: boolean = false;
   /** 幂等守卫：boot session creation 只在首次 connection.ack 触发一次（重连/重发不重试）。 */
   private bootSessionHandled = false;
+  private hindsightBank: string | null = null;
+  private hindsightMirror = false;
+  private hindsightPending = new Map<string, HindsightTurn>();
   private memtEnabled = Boolean(process.env.JIUWENSWARM_TUI_MEMT_HELPER);
   private memtStartedAt: number | null = null;
   private memtSelectedMemory: string | null = null;
@@ -515,7 +520,11 @@ export class CliPiAppState {
     getConnectionStatus: () => this.connectionStatus,
     getSessionId: () => this.sessionId,
     setSessionId: (sessionId) => {
-      if (this.sessionId !== sessionId) this.memtSelectedMemory = null;
+      if (this.sessionId !== sessionId) {
+        this.memtSelectedMemory = null;
+        this.hindsightBank = null;
+        this.hindsightMirror = false;
+      }
       this.sessionId = sessionId;
       this.lastVisibleUserRequest = null;
     },
@@ -1128,6 +1137,7 @@ export class CliPiAppState {
       (isTeamMode(this.mode) && isTeamWorking(this.teamMemberEvents, this.teamMessageEvents));
     return {
       connectionStatus: this.connectionStatus,
+      hindsightMirrorBank: this.hindsightMirror ? this.hindsightBank : null,
       memtEnabled: this.memtEnabled,
       memtMemory: this.memtSelectedMemory ?? this.sessionId,
       memtStartedAt: this.memtStartedAt,
@@ -1252,6 +1262,7 @@ export class CliPiAppState {
       request: this.request,
       askQuestions: this.askQuestions,
       sendMessage: this.sendMessage,
+      configureHindsight: this.configureHindsight,
       configureMemT: this.configureMemT,
       sessionId: snapshot.sessionId,
       preferredLanguage: snapshot.preferredLanguage,
@@ -1925,7 +1936,11 @@ export class CliPiAppState {
   };
 
   readonly updateSession = (newId: string): void => {
-    if (this.sessionId !== newId) this.memtSelectedMemory = null;
+    if (this.sessionId !== newId) {
+      this.memtSelectedMemory = null;
+      this.hindsightBank = null;
+      this.hindsightMirror = false;
+    }
     this.sessionId = newId;
     this.lastVisibleUserRequest = null;
     this.usageByModel.clear();
@@ -2305,6 +2320,62 @@ export class CliPiAppState {
     this.addItem(addInfo(id, `MemT memory ${mode}. Session ${id}. Selected memory: ${active}. ${state}: ${status.path}`));
   };
 
+  private async retainHindsight(turn: HindsightTurn): Promise<void> {
+    this.hindsightPending.set(turn.turn, turn);
+    try {
+      const receipt = await callHindsight({ action: "retain", ...turn });
+      this.hindsightPending.delete(turn.turn);
+      if (this.sessionId === turn.session) this.addItem(addInfo(turn.session, receipt));
+    } catch (error) {
+      if (this.sessionId === turn.session) this.addItem(addError(turn.session,
+        `Hindsight write unconfirmed for ${turn.bank}. Use /hindsight retry in this session. ${error instanceof Error ? error.message : error}`));
+    }
+  }
+
+  private readonly configureHindsight: CommandContext["configureHindsight"] = async (action, value) => {
+    if (this.bootSessionCreation) await this.bootSessionCreation;
+    if (!this.bootSessionReady) throw new Error("Waiting for a registered TUI session.");
+    const id = this.sessionId;
+    const bank = this.hindsightBank;
+    if (action === "status") {
+      const pending = [...this.hindsightPending.values()].filter(turn => turn.session === id).length;
+      this.addItem(addInfo(id, `Hindsight bank: ${bank ?? "(none)"}. Mirror: ${this.hindsightMirror && this.memtEnabled ? "on" : "off"}. Pending writes: ${pending}.`));
+      return;
+    }
+    if (this.memtStartedAt !== null) throw new Error("Wait for the current memory operation to finish.");
+    if (action === "use" || action === "mirror" || action === "off") {
+      this.hindsightBank = value ?? null;
+      this.hindsightMirror = action === "mirror";
+      if (this.hindsightMirror) this.memtEnabled = true;
+      this.addItem(addInfo(id, action === "off" ? "Hindsight bank deselected." :
+        `Hindsight bank ${value} selected. Mirroring ${this.hindsightMirror ? "on" : "off"}.`));
+      return;
+    }
+    const started = Date.now();
+    this.memtStartedAt = started;
+    this.emitChange();
+    try {
+      if (action === "retry") {
+        for (const turn of [...this.hindsightPending.values()]) {
+          if (turn.session === id) await this.retainHindsight(turn);
+        }
+      } else {
+        if (!bank) throw new Error("Select a bank with /hindsight use <bank>.");
+        const turn = generateCreateToken();
+        this.addItem({ kind: "user", sessionId: id, id: `hs-query-${turn}`, content: value!, at: new Date().toISOString() });
+        const answer = await callHindsight({ action, session: id, bank, text: value! });
+        if (this.sessionId === id) {
+          this.addItem({ kind: "assistant", sessionId: id, id: `hs-result-${turn}`, content: answer, at: new Date().toISOString() });
+          this.addItem(addInfo(id, `Hindsight ${action} from bank ${bank}.`));
+        }
+      }
+    } finally {
+      if (this.sessionId === id) this.addWorkedForEntry(started);
+      this.memtStartedAt = null;
+      this.emitChange();
+    }
+  };
+
   private addWorkedForEntry(startedAt: number): void {
     const elapsed = formatElapsed(Date.now() - startedAt);
     this.addItem(addInfo(this.sessionId, `Worked for ${elapsed}`, undefined, { view: "dim" }));
@@ -2322,7 +2393,11 @@ export class CliPiAppState {
       id = this.sessionId;
       const turn = generateCreateToken();
       this.addItem({ kind: "user", sessionId: id, id: `user-${turn}`, content: prompt, at: new Date().toISOString() });
+      const mirrorBank = this.hindsightMirror ? this.hindsightBank : null;
       const reply = await memtChat(id, this.memtSelectedMemory, prompt);
+      if (reply.saved && mirrorBank) {
+        await this.retainHindsight({ bank: mirrorBank, session: id, text: prompt, answer: reply.answer, turn });
+      }
       if (this.sessionId !== id) return;
       this.addItem({ kind: "assistant", sessionId: id, id: `memt-${turn}`, content: reply.answer, at: new Date().toISOString() });
       this.addWorkedForEntry(startedAt);

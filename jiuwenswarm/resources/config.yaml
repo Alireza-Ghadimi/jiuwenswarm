@@ -257,7 +257,12 @@ memory:
   # - 失败降级：provider 构建失败或网络异常不阻塞主流程
   external:
     # 选哪家 provider。空字符串 = 禁用外接（等价于 engine=builtin）
-    provider: ${MEMORY_EXTERNAL_PROVIDER:-}   # '' | openjiuwen | mem0 | openviking | lakebase | jiuwenmemory | <plugin-name>
+    provider: ${MEMORY_EXTERNAL_PROVIDER:-}   # '' | openjiuwen | mem0 | openviking | lakebase | jiuwenmemory | hindsight | <plugin-name>
+    hindsight:
+      base_url: ${HINDSIGHT_URL:-http://127.0.0.1:8890}
+      bank_id: ${HINDSIGHT_BANK_ID:-}
+      prefetch_method: recall  # recall (H2) or reflect (H3)
+      memory_mode: hybrid     # context, tools or hybrid
     # 数据隔离标识（所有 provider 共用）
     user_id: ${MEMORY_USER_ID:-__default__}
     scope_id: ${MEMORY_SCOPE_ID:-__default__}

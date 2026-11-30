@@ -27,6 +27,7 @@ import { createKeybindingsCommand } from "./builtins/keybindings.js";
 import { createInitCommand } from "./builtins/init.js";
 import { createModelCommand } from "./builtins/model.js";
 import { createMcpCommand } from "./builtins/mcp.js";
+import { createHindsightCommand } from "./builtins/hindsight.js";
 import { createMemTCommand } from "./builtins/memt.js";
 import { createMemoryCommand } from "./builtins/memory.js";
 import { createPluginCommand } from "./builtins/plugin.js";
@@ -136,7 +137,7 @@ export function createBuiltinCommands(options: BuiltinCommandsOptions = {}): Sla
     createSecurityReviewCommand(),
     // /switch 仅在一体机场景（托管模式）激活；否则不注册，命令完全不可见。
     ...(options.switchEnabled ? [createSwitchCommand()] : []),
-    ...(options.memtEnabled ? [createMemTCommand()] : []),
+    ...(options.memtEnabled ? [createMemTCommand(), createHindsightCommand()] : []),
     createMemoryCommand(),
     createPluginCommand(),
     createReloadPluginsCommand(),

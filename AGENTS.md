@@ -117,3 +117,15 @@ python .agents/skills/jw-design/scripts/sync_documents.py --document <本次新�
 
 执行 Python 前按本仓要求初始化环境；仅刷新索引时省略 --document。工具维护根总索引及 D/F/B/S 分类索引，F 平铺后通过作者、模块、文件和关联 D 定位，不手工改索引。
 这项同步是写作收尾，不安装 watcher/Git hook，不授权提交；检视阶段保持候选只读。转测资料继续由 jw-testing 独立管理，不进入正式索引。
+
+## Local LongMemEval memory artifacts on the GB10
+
+The 24 IDs in `~/Mem-Jiuwen/test-id.md` select full histories from LongMemEval Small (cleaned). The durable artifact index is `~/Documents/LongMemEval/selected-small-24/README.md`, with completion recorded in `PROGRESS.md` alongside it. The index maps each test to its distinct OpenJiuwen tensor handle and Hindsight bank. Per-test folders contain `history.md`, the frozen `memt.safetensors` and `memt.json` verification receipt, and the extracted `hindsight.md` and `hindsight.json` verification receipt as each store finishes. The writable TUI copy is `~/.cache/mem-jiuwen/state/tui-<handle>.safetensors`; the local Hindsight service is `http://127.0.0.1:8890`. Use a disposable tensor copy for evaluation. The original input revision and session hashes are in the archive’s `manifest.json`.
+
+The complete 500-case catalog is `~/Documents/LongMemEval/full-small-500/README.md`. The original 24 stay in their selected archive. The remaining 476 have case folders under `full-small-500/` and start after both memory stores pass verification for all 24. The live summary for both stages is `~/Documents/LongMemEval/STATUS.md`. The one-session smoke artifacts are in `~/Documents/LongMemEval/selected-small-24/smoke/42ec0761/`. Its verified report is published at `~/Documents/LongMemEval/SMOKE-REPORT.md`.
+
+The GB10 user service `lme-small-queue.service` owns both stages across logouts and reboots. The timer `lme-small-email.timer` emails progress every two hours at odd UTC hours, minute 50. The queue sends the verified smoke report and the final 500-case report separately. The final report ends the recurring emails. Report bodies and Gmail message receipts are saved under `~/Documents/LongMemEval/reports/`. Inspect the next send with `systemctl --user list-timers lme-small-email.timer`.
+
+## Resuming the GB10 conversation after reboot
+
+The user paused the local LongMemEval queue and its two-hour email timer on November 23, 2026. They are disabled for reboot. The conversation handoff is `~/Documents/LongMemEval/Handoff.md`; read it when returning to this work. It contains the Codex resume command, exact artifact locations, the unfinished cases, and the procedure for restarting the benchmark after an explicit request. The live status is `~/Documents/LongMemEval/STATUS.md`. The archive’s `pause-checkpoint.json` keeps the per-bank recovery details.

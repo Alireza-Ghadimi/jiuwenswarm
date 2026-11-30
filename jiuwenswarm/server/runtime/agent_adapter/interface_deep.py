@@ -23259,7 +23259,7 @@ class JiuWenSwarmDeepAdapter:
             else:
                 self._external_memory_session_finalized = True
 
-    async def _handle_external_memory_rail_by_config(self):
+    async def _handle_external_memory_rail_by_config(self, only_provider: str | None = None):
         """Register / unregister ExternalMemoryRail based on config.
 
         External memory is mode-independent — configured once and active in
@@ -23269,11 +23269,13 @@ class JiuWenSwarmDeepAdapter:
         config hot-reload (preserves prefetch cache + circuit breaker state).
         """
         from jiuwenswarm.agents.harness.common.memory.external_memory_config import (
+            get_external_memory_config,
             is_external_memory_enabled,
         )
 
         config = get_config()
-        if is_external_memory_enabled(config) and not getattr(
+        allowed = not only_provider or get_external_memory_config(config)["provider"] == only_provider
+        if allowed and is_external_memory_enabled(config) and not getattr(
             self, "_eternal_conversation_enabled", False
         ):
             if self._external_memory_rail_registered:

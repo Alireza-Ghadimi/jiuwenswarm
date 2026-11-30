@@ -68,6 +68,7 @@ def get_external_memory_config(
         "scope_id": ext.get("scope_id") or _DEFAULT_SCOPE,
         "allowed_plugins": ext.get("allowed_plugins") or [],
         "openjiuwen": ext.get("openjiuwen") or {},
+        "hindsight": ext.get("hindsight") or {},
         "mem0": ext.get("mem0") or {},
         "openviking": ext.get("openviking") or {},
         "lakebase": ext.get("lakebase") or {},

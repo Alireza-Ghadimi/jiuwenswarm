@@ -256,3 +256,19 @@ Use `/memt status` to see the active session, selected memory and snapshot path 
 (or `$MEMT_RUNTIME_DIR/state/`). MemT saves completed text turns. Generation or storage errors appear in the TUI.
 Use `/memt off` for JiuwenSwarm agent tools and attachments, and `/memt on` to return to memory chat.
 Agent turns and chats from before this integration have separate histories.
+
+### Hindsight alongside a MemT tensor
+
+On the GB10, install the optional local service once with `./start-hindsight-gb10.sh --install`. Open the TUI with `./run-memt-gb10-tui.sh --hindsight --session my-chat`. Hindsight uses its own PostgreSQL database, CPU embeddings and reranker. Fact extraction and reflection use the local MemT model’s OpenAI-compatible endpoint. Both services stay up when a TUI closes.
+
+| Command | Effect |
+|---|---|
+| `/hindsight mirror my-bank` | Use native MemT chat and also retain each subsequently saved user/assistant turn in the named Hindsight bank. Wait for both save receipts. |
+| `/hindsight use my-bank` | Select a Hindsight bank for queries and turn mirroring off. Ordinary messages still follow the current chat mode. |
+| `/hindsight recall <question>` | Retrieve matching facts from the selected bank. |
+| `/hindsight reflect <question>` | Ask Hindsight to answer from the selected bank. Both query commands leave the bank and tensor unchanged. |
+| `/hindsight status`, `/hindsight retry`, `/hindsight off` | Inspect the current bank and pending writes, retry failed Hindsight writes while the TUI is open, or deselect the bank. |
+
+To compare memories, use a fresh chat and select the same bank. For a tensor answer use `/memt use <saved-name>` and send the question as plain text. Ordinary tensor answers update their selected snapshot. For a Hindsight answer use `/hindsight reflect <question>`. Bank and mirror selections apply to the current TUI session. Earlier conversations are excluded from mirroring.
+
+In regular agent mode (`/memt off`), the external-memory provider uses the bank in OpenJiuwen’s server config. Set `memory.engine` to `both` (built-in + external) or `external`, `memory.external.provider` to `hindsight`, and `memory.external.hindsight.bank_id` to the intended bank. `prefetch_method: recall` injects facts before the model answers. `reflect` injects a synthesized answer. Agent mode can also use the retain, recall and reflect tools. The GB10’s local Hindsight API listens at `127.0.0.1:8890`. Use `systemctl --user status hindsight-gb10` to check it. [Original H2/H3 provider](https://github.com/raymondlin336/JWSwarm-Hindsight/tree/46c62e8354c0cd829f54d8326f8e738680ad3361)

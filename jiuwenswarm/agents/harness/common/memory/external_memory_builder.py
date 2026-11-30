@@ -52,6 +52,11 @@ def build_external_memory_rail(
             provider = _build_mem0_provider(ext_cfg)
         elif provider_name == "openviking":
             provider = _build_openviking_provider(ext_cfg)
+        elif provider_name == "hindsight":
+            provider = build_hindsight_provider(ext_cfg.get("hindsight") or {})
+            if not provider.is_available():
+                logger.warning("[ExternalMemoryBuilder] Hindsight requires a URL and bank ID")
+                return None
         elif provider_name == "lakebase":
             provider = _build_lakebase_provider(ext_cfg)
         elif provider_name == "jiuwenmemory":
@@ -75,6 +80,9 @@ def build_external_memory_rail(
             scope_id=ext_cfg.get("scope_id", "__default__"),
             session_id=session_id,
         )
+        if provider_name == "hindsight":
+            # The local CPU reranker can exceed the default five-second prefetch.
+            rail.PREFETCH_TIMEOUT = 60.0
         logger.info(
             "[ExternalMemoryBuilder] ExternalMemoryRail built (provider=%s)",
             provider_name,
@@ -83,6 +91,26 @@ def build_external_memory_rail(
     except Exception as exc:
         logger.warning("[ExternalMemoryBuilder] rail construction failed: %s", exc)
         return None
+
+
+def build_hindsight_provider(settings: dict[str, Any]):
+    """Build the H2/H3 provider from the external memory config."""
+    from .hindsight_memory_provider import HindsightMemoryProvider
+
+    return HindsightMemoryProvider(
+        base_url=settings.get("base_url") or os.getenv("HINDSIGHT_URL", "http://127.0.0.1:8890"),
+        bank_id=settings.get("bank_id") or os.getenv("HINDSIGHT_BANK_ID", ""),
+        budget=settings.get("budget", "mid"),
+        recall_types=settings.get("recall_types"),
+        recall_max_tokens=int(settings.get("recall_max_tokens", 4096)),
+        recall_max_chunk_tokens=int(settings.get("recall_max_chunk_tokens", 0)),
+        memory_mode=settings.get("memory_mode", "hybrid"),
+        tools=settings.get("tools"),
+        prefetch_method=settings.get("prefetch_method", "recall"),
+        auto_retain=settings.get("auto_retain", True),
+        auto_recall=settings.get("auto_recall", True),
+        retain_async=settings.get("retain_async", True),
+    )
 
 
 def _build_openjiuwen_provider(ext_cfg: Dict[str, Any], full_config: Optional[Dict[str, Any]] = None):
