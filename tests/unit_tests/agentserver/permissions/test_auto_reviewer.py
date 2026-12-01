@@ -778,11 +778,14 @@ async def test_isolated_model_client_uses_latest_configured_display_language(
     await client.assess(request)
     current_language[0] = "en"
     await client.assess(request)
+    current_language[0] = ""
+    await client.assess(request)
 
     first_messages, _ = model.calls[0]
     second_messages, _ = model.calls[1]
     assert "Simplified Chinese" in first_messages[0]["content"]
     assert "English" in second_messages[0]["content"]
+    assert "English" in model.calls[2][0][0]["content"]
     for system_message in (first_messages[0]["content"], second_messages[0]["content"]):
         assert "reason_code" in system_message
         assert "stable ASCII machine values" in system_message

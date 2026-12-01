@@ -214,6 +214,7 @@ async def test_response_prompt_rail_splits_input_and_output_rules():
     assert "# 输入说明" in prompt
     assert "# 输出规则" in prompt
     assert "## 输出语言" in prompt
+    assert "默认使用英语" in prompt
     assert "## 模型名称回答" in prompt
     assert "# 消息说明" not in prompt
     assert builder.has_section("input")

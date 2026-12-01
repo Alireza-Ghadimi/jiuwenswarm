@@ -223,7 +223,7 @@ def _output_prompt(
 ## 输出语言
 
 - 优先使用用户明确指定的回复语言。
-- 用户未指定时，默认使用简体中文。
+- 用户未指定回复语言时，默认使用英语。
 - 技术术语、代码标识符、路径和工具名称保持原本的语言。
 
 ## 模型名称回答
@@ -307,7 +307,7 @@ def _output_prompt(
 ## Output Language
 
 - Prefer the response language explicitly requested by the user.
-- If the user does not specify one, default to Simplified Chinese.
+- If the user does not specify a response language, use English.
 - Keep technical terms, code identifiers, paths, and tool names in their original language.
 
 ## Model Name Answers

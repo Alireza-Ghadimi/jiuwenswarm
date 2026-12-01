@@ -19,15 +19,11 @@ _CALL_GOAL_KEYS = ("call_goal", "callGoal")
 _CALL_GOAL_SCHEMA: dict[str, Any] = {
     "type": "string",
     "description": (
-        "一句简短说明，讲清这次工具调用要达成的目标（仅界面展示）。"
-        "必须使用当前对话所用的语言，不要固定用中文。"
-        "Write it in the same language as the conversation with the user; "
-        "do not default to Chinese. "
-        "中文对话写「调研 openJiuwen 官网信息」「创建三子棋对战团队」「通知 player-x 落子」，"
-        "英文对话写 \"Research the openJiuwen website\" \"Create a tic-tac-toe team\"。"
-        "不要只写工具名或裸 URL；不影响工具实际执行。"
-        "与工具自带的 display_name（成员/团队展示名）以及 send_message.summary 都不是同一个字段，"
-        "调用 spawn_member / spawn_teammate / send_message / build_team 时也必须填写。"
+        "Describe the purpose of this tool call in one short sentence for display. "
+        "Use English unless the user explicitly requests another language. "
+        "For example, 'Research the openJiuwen website'. Give the goal beyond the tool name or URL. "
+        "This field is distinct from display_name and send_message.summary. Include it for "
+        "spawn_member, spawn_teammate, send_message, and build_team as well."
     ),
 }
 

@@ -83,6 +83,7 @@ def _build_btw_prompt(
         "- If you don't know the answer, say so - do not offer to look it up or "
         "investigate\n"
         "\n"
+        "Answer in English unless the user explicitly requests another language.\n"
         "Simply answer the question with the information you have.\n"
         "</system-reminder>\n"
     )
@@ -90,7 +91,6 @@ def _build_btw_prompt(
     if language and language.lower().startswith("zh"):
         return (
             f"{system_reminder}"
-            f"请用中文回答这个侧问题。\n"
             f"问题：{question}\n"
         )
     return (

@@ -274,11 +274,12 @@ class IsolatedModelReviewerClient:
     def _display_language(self) -> str:
         getter = self._display_language_getter
         if getter is None:
-            return "zh"
+            return "en"
         try:
-            return "en" if str(getter() or "").strip().lower() == "en" else "zh"
+            locale = str(getter() or "").strip().lower().replace("_", "-")
+            return "zh" if locale.split("-")[0] in {"zh", "cn"} else "en"
         except Exception:
-            return "zh"
+            return "en"
 
 
 @dataclass(frozen=True)

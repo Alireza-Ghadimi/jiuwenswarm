@@ -56,9 +56,13 @@ generated: true
 | [jiuwenswarm/server/supervisor](#module-jiuwenswarm-server-supervisor) |
 | [jiuwenswarm/server/worker](#module-jiuwenswarm-server-worker) |
 | [scripts](#module-scripts) |
+| [scripts/experiments/webarena_parallel_chains](#module-scripts-experiments-webarena_parallel_chains) |
+| [scripts/experiments/webarena_shopping_queue](#module-scripts-experiments-webarena_shopping_queue) |
+| [scripts/experiments/webarena_shopping_rsi](#module-scripts-experiments-webarena_shopping_rsi) |
 | [tests](#module-tests) |
 | [tests/fixtures/ttse_plugin](#module-tests-fixtures-ttse_plugin) |
 | [tests/unit_tests/agentserver](#module-tests-unit_tests-agentserver) |
+| [tests/unit_tests/experiments](#module-tests-unit_tests-experiments) |
 | [tests/unit_tests/gateway](#module-tests-unit_tests-gateway) |
 | [tests/unit_tests/personal_context](#module-tests-unit_tests-personal_context) |
 | [tests/unit_tests/server](#module-tests-unit_tests-server) |
@@ -475,6 +479,30 @@ generated: true
 | [B_20261031_1006_ttse-runtime-fixture](bugfix/tests/unit_tests/agentserver/B_20261031_1006_ttse-runtime-fixture.md) | B | TTSE runtime UT 使用版本化夹具修复整批 setup error | xinyang_bali | 无独立 D：修复用户报告的 CI 测试数据缺失，保持现有 plugin_runtime v1 与生产默认打包路径，无独立 D。 |
 | [S_02_web-retrieval](specs/jiuwenswarm/server/runtime/agent_adapter/S_02_web-retrieval.md) | S | SDK Web 检索接入与免费来源配置 | ShowHsiang | — |
 
+<a id="module-scripts-experiments-webarena_parallel_chains"></a>
+
+## scripts/experiments/webarena_parallel_chains
+
+| ID / 文档 | 类型 | 标题 | 作者 | 关联 D |
+|---|---|---|---|---|
+| [F_20261201_0650_webarena_shopping_retry](features/F_20261201_0650_webarena_shopping_retry.md) | F | WebArena Shopping same-task retry adaptation | Alireza Ghadimi | 无独立 D：The reviewed input for this task was the server implementation handoff under docs/en/experiments/WebArenaShopping-RSI. |
+
+<a id="module-scripts-experiments-webarena_shopping_queue"></a>
+
+## scripts/experiments/webarena_shopping_queue
+
+| ID / 文档 | 类型 | 标题 | 作者 | 关联 D |
+|---|---|---|---|---|
+| [F_20261201_0650_webarena_shopping_retry](features/F_20261201_0650_webarena_shopping_retry.md) | F | WebArena Shopping same-task retry adaptation | Alireza Ghadimi | 无独立 D：The reviewed input for this task was the server implementation handoff under docs/en/experiments/WebArenaShopping-RSI. |
+
+<a id="module-scripts-experiments-webarena_shopping_rsi"></a>
+
+## scripts/experiments/webarena_shopping_rsi
+
+| ID / 文档 | 类型 | 标题 | 作者 | 关联 D |
+|---|---|---|---|---|
+| [F_20261201_0650_webarena_shopping_retry](features/F_20261201_0650_webarena_shopping_retry.md) | F | WebArena Shopping same-task retry adaptation | Alireza Ghadimi | 无独立 D：The reviewed input for this task was the server implementation handoff under docs/en/experiments/WebArenaShopping-RSI. |
+
 <a id="module-tests"></a>
 
 ## tests
@@ -500,6 +528,14 @@ generated: true
 | [B_20261031_1006_ttse-runtime-fixture](bugfix/tests/unit_tests/agentserver/B_20261031_1006_ttse-runtime-fixture.md) | B | TTSE runtime UT 使用版本化夹具修复整批 setup error | xinyang_bali | 无独立 D：修复用户报告的 CI 测试数据缺失，保持现有 plugin_runtime v1 与生产默认打包路径，无独立 D。 |
 | [B_20261031_1048_ttse-core-dependent-ut](bugfix/tests/unit_tests/agentserver/B_20261031_1048_ttse-core-dependent-ut.md) | B | 暂时移除依赖未合入 core 工厂能力的插件 UT | xinyang_bali | 无独立 D：用户明确要求暂时删除依赖 core 的相关 UT，不调整依赖或运行实现，无独立 D。 |
 | [B_20261116_1701_my-plugin-installed-only](bugfix/jiuwenswarm/server/runtime/B_20261116_1701_my-plugin-installed-only.md) | B | 未安装插件草稿混入我的扩展并显示安装按钮 | lizhiyuan | 无独立 D：用户在本次对话明确确认插件列表归属及按钮策略，属于现有市场行为的小范围修复，无独立设计文档。 |
+
+<a id="module-tests-unit_tests-experiments"></a>
+
+## tests/unit_tests/experiments
+
+| ID / 文档 | 类型 | 标题 | 作者 | 关联 D |
+|---|---|---|---|---|
+| [F_20261201_0650_webarena_shopping_retry](features/F_20261201_0650_webarena_shopping_retry.md) | F | WebArena Shopping same-task retry adaptation | Alireza Ghadimi | 无独立 D：The reviewed input for this task was the server implementation handoff under docs/en/experiments/WebArenaShopping-RSI. |
 
 <a id="module-tests-unit_tests-gateway"></a>
 

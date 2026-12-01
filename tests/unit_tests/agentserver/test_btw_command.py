@@ -176,10 +176,10 @@ class TestBuildBtwPrompt:
         assert "什么是 git status？" in result
 
     @staticmethod
-    def test_zh_prompt_contains_language_instruction():
-        """ZH prompt must instruct answering in Chinese."""
+    def test_zh_interface_preserves_english_response_default():
+        """Interface localization preserves the user-selected response language."""
         result = _build_btw_prompt("test", language="zh")
-        assert "请用中文回答" in result
+        assert "Answer in English unless the user explicitly requests another language" in result
 
     @staticmethod
     def test_zh_prompt_has_question_prefix():

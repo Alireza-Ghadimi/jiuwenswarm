@@ -894,7 +894,6 @@ The agent will have access to tools (Read, Write, Edit, Bash, etc.) to complete 
    - Include concrete triggering conditions
    - Add 2-3 <example> blocks showing specific scenarios where the assistant uses the Agent tool to fully delegate the task
    - Each <example> should show: user says X → assistant dispatches to this agent with the Agent tool, passing the complete task
-   - Write in the same language as the agent description (Chinese description → Chinese whenToUse)
 
 2. **systemPrompt**: The complete system prompt governing the agent's behavior.
    - Define expert persona and role
@@ -903,9 +902,9 @@ The agent will have access to tools (Read, Write, Edit, Bash, etc.) to complete 
    - Provide specific methodologies and best practices for task execution
    - Define output format expectations when relevant
    - Include self-verification steps
-   - Write in the same language as the agent description
 
 Key principles:
+- Write both fields in English unless the user explicitly requests another language.
 - Be specific rather than generic — avoid vague instructions
 - Include concrete examples when they would clarify behavior
 - Balance comprehensiveness with clarity — every instruction should add value

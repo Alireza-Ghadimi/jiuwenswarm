@@ -29,11 +29,10 @@ class TestCallGoalSchemaLanguage:
         assert "一句简短中文" not in description
 
     @staticmethod
-    def test_description_ties_the_goal_to_the_conversation_language():
-        """描述必须把 call_goal 的语言绑定到当前对话。"""
+    def test_description_defaults_to_english():
+        """Tool instructions preserve explicit response-language preferences."""
         description = _injected_description()
-        assert "当前对话所用的语言" in description
-        assert "same language as the conversation" in description
+        assert "Use English unless the user explicitly requests another language" in description
 
     @staticmethod
     def test_description_shows_a_non_chinese_example():

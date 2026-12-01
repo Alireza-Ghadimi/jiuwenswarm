@@ -42,7 +42,7 @@ Complete the following four analysis and confirmation items, then generate the d
 
 ## User-Facing Prompt Language
 
-All user-facing prompts must be in the user's locale language. If user locale is Chinese, use Chinese; otherwise use English. When both are necessary, provide English (as primary) with Chinese translations as alternatives.
+Write user-facing prompts in English unless the user explicitly requests another language.
 
 ## Error Handling
 
