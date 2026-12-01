@@ -83,7 +83,7 @@ class Model:
             event["seconds"] = time.monotonic() - start
             append(log, event)
 
-    def encode(self, payload: str, folder: Path, label: str) -> None:
+    def encode(self, payload: str, folder: Path, label: str, *, raw_experience: bool = False) -> None:
         from safetensors import safe_open
 
         name = f"shopping-{label}-{uuid.uuid4().hex}.safetensors"
@@ -108,7 +108,7 @@ class Model:
             if receipt != {"publication": "published", "path": name}:
                 raise ValueError("Unconfirmed snapshot publication")
         path = self.state_dir / name
-        archived = folder / "lesson.safetensors"
+        archived = folder / ("experience.safetensors" if raw_experience else "lesson.safetensors")
         shutil.copyfile(path, archived)
         archived.chmod(0o400)
         with safe_open(str(archived), framework="numpy") as tensors:

@@ -144,3 +144,22 @@ For a Shopping task using WebArena's unachievable-reason fuzzy rule, run the com
 python -m scripts.experiments.webarena_parallel_chains.gpt_fuzzy \
     "$RSI_DIR/parallel-chains-24-274" "$RSI_DIR/deps/reasoning-bank/third_party/webarena/test.raw.json" --task 24
 ~~~
+
+## Stronger extractor and a raw-experience memory archive
+
+Task 189 asks for the total cost of the latest pending order. Of the 89 processed tasks in the overnight cohort, 63 had four numeric scores in completed cases. Task 189 scored 0 on both the source and empty retry, and 1 with each representation. It uses a local string evaluator. This outcome-informed selection identifies a case with demonstrated headroom. One historical chain does not estimate typical performance.
+
+The extractor uses the existing successful/failed source prompts, observable evidence, frozen MemT judgment, lesson validation and single format repair. Only its model call goes to GPT-6.2 Sol via the existing ChatGPT Codex login. The CLI controls GPT sampling and generation length. Its receipt logs the requested native settings separately from actual usage. The actor and judge remain local MemT sessions. The primary comparison is the mean within-repeat difference between tensor and text retry scores.
+
+Every chain writes the following two artifacts using independent native writer and restore-verifier sessions.
+
+- `raw_experience/experience.safetensors` encodes the exact UTF-8 contents of the source's `trajectory.jsonl`, including observations, actions and browser errors. Its encoding receipt identifies the source document and the archived tensor by SHA-256.
+- `encoding/lesson.safetensors` encodes the canonical `extractor/lessons.txt`. Only this archive initializes the tensor retry. The text retry receives the same bytes in its system prompt. The no-lesson and text sessions start with empty native state.
+
+On the provisioned GB10, run from the repository root. This entry point locks the dedicated storefront, reuses the verified replica disks, runs the three retries concurrently, verifies the receipts and restores the original storefront. The final argument is the number of fresh chains. Use a separate run ID for each protocol or repeat-count change.
+
+~~~bash
+bash scripts/experiments/webarena_parallel_chains/run-gb10.sh gpt189-study 189 10
+~~~
+
+The experiment directory contains per-chain results, `summary.json` with paired differences, and `verification.json` with tensor identities and request overlap. Local tensors and browser traces stay in the private experiment directory.

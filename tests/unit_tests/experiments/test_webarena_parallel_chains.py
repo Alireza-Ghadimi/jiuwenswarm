@@ -53,3 +53,20 @@ def test_concurrent_generation_is_measured_from_request_intervals():
         return {"time":f"2026-12-01T10:00:{second:02}+00:00","seconds":seconds,"rid":"test"}
     assert intervals_overlap([[call(0,6)],[call(1,3)],[call(2,8)]])==(3,2.0)
     assert intervals_overlap([[call(0,2)],[call(2,2)],[call(4,1)]])==(1,0)
+
+
+def test_single_selected_task_report_uses_paired_denominator(tmp_path):
+    from scripts.experiments.webarena_parallel_chains.__main__ import report
+    from scripts.experiments.webarena_shopping_rsi.artifacts import read, write
+
+    write(tmp_path / "manifest.json", {"tasks": [189], "chains_per_task": 2, "extractor_model": "gpt-6.2-sol"})
+    for repeat, role, reward in [(1, "text_lessons", 0), (1, "tensor_lessons", 1), (2, "text_lessons", 1)]:
+        folder = tmp_path / "task-189" / f"chain-{repeat:02}" / role
+        write(folder / "complete.json", {})
+        write(folder / "official_evaluation.json", {"status": "evaluated", "reward": reward})
+        (folder / "requests.jsonl").touch()
+    report(tmp_path)
+    data = read(tmp_path / "summary.json")
+    assert len(data["chains"]) == 2
+    assert data["table"]["189"]["delta"]["tensor_lessons - text_lessons"] == {"n": 1, "mean": 1}
+    assert "| 189 | 1 | +1.00 |" in (tmp_path / "REPORT.md").read_text()

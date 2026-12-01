@@ -10,6 +10,10 @@ modules:
   - tests/unit_tests/experiments
   - scripts/experiments/webarena_shopping_queue
 files:
+  - scripts/experiments/webarena_parallel_chains/extractor_model.py
+  - scripts/experiments/webarena_parallel_chains/run-gb10.sh
+  - scripts/experiments/webarena_parallel_chains/verify.py
+  - tests/unit_tests/experiments/test_webarena_extractor_model.py
   - scripts/experiments/webarena_parallel_chains/gpt_fuzzy.py
   - tests/unit_tests/experiments/test_webarena_gpt_fuzzy.py
   - scripts/experiments/webarena_parallel_chains/__main__.py
@@ -53,3 +57,7 @@ The bounded task 24 and 274 study runs a fresh source for each repeat and releas
 All 20 chains finished on December 1. The final audit verified 80 browser episodes, 160 distinct native sessions and three overlapping retry requests in every chain. Task 274 scored 8/10 for the source, 10/10 without lessons, 9/10 with text and 8/10 with tensor lessons. Source and no-lesson retry agreed on eight pairs. All 40 task 24 episodes reached the unavailable official fuzzy-scoring path. Inspection of the saved answers found that 9 sources, 9 no-lesson retries, 8 text retries and 8 tensor retries said no reviewer had mentioned an unfair price. The remaining six transcripts ended with the default greeting. Those counts describe responses separately from official rewards. The original storefront was restored to its verified baseline. The detailed table and per-chain verification are in ~/Documents/WebArenaShopping-RSI/parallel-chains-24-274/RESULTS.md.
 
 The post-run GPT fuzzy scorer reconstructed the actual BrowserGym evaluator inputs for task 24. A ChatGPT-authenticated GPT-6.2 Sol call graded 35 distinct answers against the pinned unachievable-reason reference in one treatment-blinded batch. Six no-answer episodes shared the BrowserGym fallback input. Source and no-lesson retry scored 9/10 each, with agreement in eight pairs. Text and tensor retries each scored 8/10. The scorer records its prompt, verdicts and per-episode mapping alongside the original experiment. The experiment suite passed 32 tests.
+
+The stronger-extractor variant routes the existing lesson role through ChatGPT-authenticated GPT-6.2 Sol, retaining the MemT actor, proxy judge, upstream prompts, canonical serializer and format repair. Each new source also writes a separate verified native tensor from its full UTF-8 trajectory. Fresh writer and verifier sessions and document checksums distinguish the raw archive from the lesson tensor. Only the lesson tensor initializes the tensor retry. Task 189 was chosen after screening the 63 completed cases with four numeric scores in the overnight cohort. The archived task 189 scores were 0, 0, 1 and 1 in source, no-lesson, text and tensor order. Its local evaluator checks the latest pending order total. This is an outcome-selected pilot.
+
+The end-to-end GPT pilot under ~/Documents/WebArenaShopping-RSI/gpt189-validation scored 1 for the source, 0 for the no-lesson retry and 1 for both lesson retries. The archived raw document comprised 18,565 MemT document tokens. The extracted lesson bundle comprised 266. Both restored successfully in separate verifier sessions, and the three retries overlapped for 5.67 seconds of native requests. The first launch hit the local unified-memory guard before the server returned any actor output. The validation run used lower replica memory limits and waited for native inference readiness. All 36 targeted tests passed.

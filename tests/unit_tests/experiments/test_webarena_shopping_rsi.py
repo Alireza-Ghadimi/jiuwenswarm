@@ -158,7 +158,8 @@ def test_tensor_reader_rejects_missing_or_mismatched_snapshot(tmp_path,missing):
             pytest.fail("Fallback tensor reader")
 
 
-def test_encode_one_document_in_fresh_sessions(tmp_path):
+@pytest.mark.parametrize("raw_experience", [False, True])
+def test_encode_one_document_in_fresh_sessions(tmp_path, raw_experience):
     import numpy
     from safetensors.numpy import save_file
 
@@ -194,12 +195,12 @@ def test_encode_one_document_in_fresh_sessions(tmp_path):
         events.append(("close",instance.id))
     model.session = session
     model.status = lambda s: {"has_memory":s.loaded,"memory_read":True,"uncommitted_turns":0}
-    model.encode("all three fields", tmp_path, "fixture")
+    model.encode("all three fields", tmp_path, "fixture", raw_experience=raw_experience)
     receipt = read(tmp_path/"encoding_receipt.json")
     assert [e[0] for e in events] == ["create","ingest","save","close","create","load","close"]
     assert events[1][2] == "all three fields"
     assert receipt["writer"] != receipt["verifier"]
-    assert receipt["sha256"] == digest(tmp_path/"lesson.safetensors")
+    assert receipt["sha256"] == digest(tmp_path / ("experience.safetensors" if raw_experience else "lesson.safetensors"))
 
 
 def test_structured_prompt_roles_keep_source_and_official_scores_out_of_retries():

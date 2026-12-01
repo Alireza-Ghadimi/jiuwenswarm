@@ -16,6 +16,7 @@ from ..webarena_shopping_rsi.artifacts import ARMS, SOURCE, canonical, digest, i
 from ..webarena_shopping_rsi.native import Model
 from ..webarena_shopping_rsi.repeatability import BrowserControl
 from ..webarena_shopping_rsi.reset import Store
+from .extractor_model import ChatGPTExtractorModel
 from .proxy import storefront_proxy
 
 
@@ -72,6 +73,8 @@ class SynchronizedBrowser(BrowserControl):
 
 def task_run(root: Path, tid: int, repeat: int, role: str, lane: int, group: Path | None):
     manifest=read(root/"manifest.json")
+    if tid not in manifest["tasks"] or not 1 <= repeat <= manifest["chains_per_task"]:
+        raise ValueError("Task or repeat outside the run manifest")
     full=read(root.parent/"full-01/manifest.json")
     args=SimpleNamespace(**full["settings"])
     rb=Path(args.reasoning_bank)
@@ -108,6 +111,17 @@ def task_run(root: Path, tid: int, repeat: int, role: str, lane: int, group: Pat
             stage(source,si,True,lambda out:episode(out,SOURCE))
         src=verify(source,identity(si))
         ji=dict(shared,source=identity(src))
+        if manifest.get("save_raw_experience"):
+            def archive_raw(out):
+                trajectory = source / "trajectory.jsonl"
+                payload = trajectory.read_bytes().decode("utf-8")
+                model.encode(payload, out, f"raw-{tid}-{repeat}", raw_experience=True)
+                receipt = read(out / "encoding_receipt.json")
+                if receipt["payload_sha256"] != digest(trajectory) or not receipt["tensors"]:
+                    raise ValueError("Raw experience snapshot does not match the source trajectory")
+            if role == SOURCE:
+                stage(case / "raw_experience", ji, True, archive_raw)
+
         judge=case/"judge"
         extractor=case/"extractor"
         writer=case/"encoding"
@@ -119,7 +133,11 @@ def task_run(root: Path, tid: int, repeat: int, role: str, lane: int, group: Pat
             return
         ei=dict(ji,judge=identity(verify(judge,identity(ji))))
         if role==SOURCE:
-            stage(extractor,ei,True,lambda out:lessons.extract(model,out,judge,task,args.source_seed,decode_lessons))
+            def extract(out):
+                name = manifest.get("extractor_model")
+                provider = ChatGPTExtractorModel(name) if name else model
+                lessons.extract(provider, out, judge, task, args.source_seed, decode_lessons)
+            stage(extractor, ei, True, extract)
         wi=dict(shared,lessons=identity(verify(extractor,identity(ei))))
         payload=(extractor/"lessons.txt").read_bytes().decode()
         if canonical(read(extractor/"lessons.json")["items"])!=payload:
@@ -138,8 +156,8 @@ def task_run(root: Path, tid: int, repeat: int, role: str, lane: int, group: Pat
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("root",type=Path)
-    p.add_argument("task",type=int,choices=(24,274))
-    p.add_argument("repeat",type=int,choices=range(1,11))
+    p.add_argument("task",type=int)
+    p.add_argument("repeat",type=int)
     p.add_argument("role",choices=(SOURCE,*ARMS))
     p.add_argument("lane",type=int,choices=range(3))
     p.add_argument("--group",type=Path)

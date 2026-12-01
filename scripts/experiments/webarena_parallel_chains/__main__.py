@@ -7,12 +7,11 @@ import sys
 import time
 import uuid
 from datetime import datetime
-from itertools import combinations
 from pathlib import Path
 from statistics import mean
 
-from ..webarena_shopping_rsi.artifacts import ARMS, SOURCE, digest, now, read, records, verify, write
-from . import worker
+from ..webarena_shopping_rsi.artifacts import ARMS, SOURCE, digest, now, read, records, write
+from . import extractor_model, worker
 
 TASKS=(24,274)
 ROLES=(SOURCE,*ARMS)
@@ -39,9 +38,10 @@ def intervals_overlap(series):
 
 
 def report(root):
+    manifest = read(root / "manifest.json")
     results=[]
-    for tid in TASKS:
-        for repeat in range(1,11):
+    for tid in manifest["tasks"]:
+        for repeat in range(1, manifest["chains_per_task"] + 1):
             case=root/f"task-{tid}"/f"chain-{repeat:02}"
             row={"task":tid,"chain":repeat,"scores":{}}
             calls=[]
@@ -71,7 +71,7 @@ def report(root):
             diff=[r["scores"][a]-r["scores"][b] for r in rows if a in r["scores"] and b in r["scores"]]
             out["delta"][a+" - "+b]={"n":len(diff),"mean":mean(diff) if diff else None}
         return out
-    for t in TASKS:
+    for t in manifest["tasks"]:
         table[str(t)]=fields([r for r in results if r["task"]==t])
     table["combined"]=fields(results)
     write(root/"summary.json",{"at":now(),"chains":results,"table":table})
@@ -82,6 +82,13 @@ def report(root):
         cells=[f"{data[k]['average']:.2f} ({data[k]['n']})" if data[k]["n"] else "—" for k in ROLES]
         a=data["agreement"]
         lines.append("|"+"|".join([key,*cells,f"{a['agree']}/{a['n']}"])+"|")
+    if manifest.get("extractor_model"):
+        lines.extend(["", "Primary paired comparison, tensor minus text.", "",
+                      "| Task | Scored pairs | Mean difference |", "|---|---:|---:|"])
+        for task in manifest["tasks"]:
+            pair = table[str(task)]["delta"]["tensor_lessons - text_lessons"]
+            effect = f"{pair['mean']:+.2f}" if pair["n"] else "—"
+            lines.append(f"| {task} | {pair['n']} | {effect} |")
     lines.extend(["","|Task|Chain|Source|No lessons|Text lessons|Tensor lessons|Peak simultaneous requests|",
                   "|---|---:|---:|---:|---:|---:|---:|"])
     for row in results:
@@ -99,26 +106,35 @@ def launch(root,case,task,repeat,role,lane,group=None):
         return subprocess.Popen(cmd,stdout=stream,stderr=subprocess.STDOUT)
 
 
-def main(root):
+def main(root, tasks=TASKS, chains=10, gpt_model=None):
     isolation=read(root/"isolation.json")
     if isolation["canary_visible"]!=[True,False,False] or not isolation["restored_after"]:
         raise ValueError("Unverified storefront isolation")
     full=read(root.parent/"full-01/manifest.json")
     paths=[Path(worker.__file__),Path(__file__).with_name("proxy.py"),
            Path(worker.harness.__file__),Path(worker.lessons.__file__)]
-    manifest={"tasks":list(TASKS),"chains_per_task":10,"retries":list(ARMS),"source_seed":41,"retry_seed":42,
+    catalog = read(Path(full["settings"]["reasoning_bank"]) / "third_party/webarena/test.raw.json")
+    eligible = {t["task_id"] for t in catalog if t["sites"] == ["shopping"]}
+    if not tasks or len(set(tasks)) != len(tasks) or not set(tasks) <= eligible or chains < 1:
+        raise ValueError("Expected distinct Shopping tasks and a positive repeat count")
+    if gpt_model:
+        paths.extend([Path(extractor_model.__file__), Path(sys.modules[worker.Model.__module__].__file__)])
+    manifest={"tasks":list(tasks),"chains_per_task":chains,"retries":list(ARMS),"source_seed":41,"retry_seed":42,
               "temperature":full["settings"]["temperature"],"steps":full["settings"]["steps"],
               "actor_tokens":full["settings"]["actor_tokens"],"original_manifest":digest(root.parent/"full-01/manifest.json"),
               "isolation":digest(root/"isolation.json"),"protocol_code":{p.name:digest(p) for p in paths},
               "parallelism":3,"first_query_barrier":True,"ordering":"alternate tasks; rotate treatments across replicas",
               "normalization":"identical initial model tokens with only the text lesson payload removed"}
+    if gpt_model:
+        manifest.update(extractor_model=gpt_model, save_raw_experience=True,
+                        raw_payload="exact UTF-8 source trajectory.jsonl", primary_pair="tensor_lessons - text_lessons")
     if (root/"manifest.json").is_file() and read(root/"manifest.json")!=manifest:
         raise ValueError("Frozen run configuration changed")
     write(root/"manifest.json",manifest)
     with (root/"controller.lock").open("a") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-        for repeat in range(1,11):
-            for t in TASKS:
+        for repeat in range(1, manifest["chains_per_task"] + 1):
+            for t in manifest["tasks"]:
                 case=root/f"task-{t}"/f"chain-{repeat:02}"
                 case.mkdir(parents=True,exist_ok=True)
                 if (case/"chain.json").exists():
@@ -146,6 +162,9 @@ def main(root):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("root",type=Path)
+    p.add_argument("--tasks", nargs="+", type=int, default=TASKS)
+    p.add_argument("--chains", type=int, default=10)
+    p.add_argument("--extractor-model", help="ChatGPT Codex model for extraction; also archive the raw source tensor")
     args=p.parse_args()
     os.umask(0o077)
-    main(args.root.resolve())
+    main(args.root.resolve(), args.tasks, args.chains, args.extractor_model)
