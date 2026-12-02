@@ -7,7 +7,7 @@ from pathlib import Path
 from scripts.experiments.webarena_shopping_rsi.artifacts import now, read, write
 
 
-def deliver(root: Path, key: str, title: str, body: str, recipient: str) -> None:
+def deliver(root: Path, key: str, title: str, body: str, recipient: str, mime_type: str = "text/plain") -> None:
     folder = root / "mail"
     receipt = folder / f"{key}.json"
     if receipt.is_file():
@@ -15,7 +15,8 @@ def deliver(root: Path, key: str, title: str, body: str, recipient: str) -> None
     folder.mkdir(exist_ok=True)
     tag = "WA" + hashlib.sha256(f"{root.resolve()}:{key}".encode()).hexdigest()[:18]
     subject = f"WebArena Shopping | {title} [{tag}]"
-    body_file = folder / f"{key}.txt"
+    suffix = "html" if mime_type == "text/html" else "txt"
+    body_file = folder / f"{key}.{suffix}"
     if not body_file.exists():
         body_file.write_text(body, encoding="utf-8")
     transport = Path.home() / "Documents/LongMemEval/gmail_job.py"
@@ -31,7 +32,7 @@ def deliver(root: Path, key: str, title: str, body: str, recipient: str) -> None
         if not ids:
             result = gmail.call("gmail.send_email", {
                 "to": recipient, "subject": subject,
-                "payload": {"mime_type": "text/plain", "body": {"content": body_file.read_text()}},
+                "payload": {"mime_type": mime_type, "body": {"content": body_file.read_text()}},
                 "response_fields": ["id", "thread_id"]})
             data = result.get("structuredContent") or {}
             msg = data.get("id") or data.get("message", {}).get("id")
@@ -41,10 +42,10 @@ def deliver(root: Path, key: str, title: str, body: str, recipient: str) -> None
         write(receipt, {"message_id": ids[0], "subject": subject, "to": recipient, "sent": now()})
 
 
-def enqueue(root: Path, key: str, title: str, body: str, recipient: str) -> None:
+def enqueue(root: Path, key: str, title: str, body: str, recipient: str, mime_type: str = "text/plain") -> None:
     path = root / "outbox" / (key + ".json")
     if not path.exists():
-        write(path, dict(key=key, title=title, body=body, recipient=recipient))
+        write(path, dict(key=key, title=title, body=body, recipient=recipient, mime_type=mime_type))
 
 
 def flush(root: Path) -> None:

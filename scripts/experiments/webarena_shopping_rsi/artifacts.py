@@ -92,7 +92,7 @@ def select_tasks(catalog: list, explicit: list[int] | None) -> tuple[list, list]
 
 
 def system_text(base: str, arm: str, payload: str | None) -> str:
-    if arm not in (*ARMS, SOURCE):
+    if arm not in (*ARMS, SOURCE, "experience_tensor"):
         raise ValueError("Unknown arm")
     system = base + "\nApply relevant available guidance."
     if arm == "text_lessons":

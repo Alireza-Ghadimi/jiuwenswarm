@@ -1,0 +1,14 @@
+[Unit]
+Description=WebArena Shopping ten-chain benchmark
+StartLimitIntervalSec=0
+[Service]
+WorkingDirectory=%h/Documents/WebArenaShopping-RSI/implementation
+ExecStart=/bin/bash %h/Documents/WebArenaShopping-RSI/implementation/scripts/experiments/webarena_full_chains/lifecycle.sh %h/Documents/WebArenaShopping-RSI/full-chains-01
+SuccessExitStatus=143
+Restart=on-failure
+RestartSec=90
+TimeoutStopSec=180
+MemoryHigh=7500M
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+[Install]
+WantedBy=default.target

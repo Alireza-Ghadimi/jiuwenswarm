@@ -69,9 +69,9 @@ def bounded_evidence(model, source: Path, intent: str) -> dict:
     raise ValueError("Observable evidence exceeds budget")
 
 
-def judge(model, folder: Path, source: Path, task: dict, seed: int) -> None:
+def judge(model, folder: Path, source: Path, task: dict, seed: int, *, evidence_model=None) -> None:
     from autoeval.prompts import build_text_eval_prompt
-    data = bounded_evidence(model, source, task["intent"])
+    data = bounded_evidence(model if evidence_model is None else evidence_model, source, task["intent"])
     write(folder / "observable.json", data)
     history = list(data["history"])
     last = max(i for i, row in enumerate(history) if "tree" in row)
@@ -93,6 +93,10 @@ def extract(model, folder: Path, judged: Path, task: dict, seed: int, decoder=js
         'fields "title", "description", and "content".')
     inputs = {"observable_trajectory": read(judged / "observable.json"), "proxy_judgment": pred}
     items = structured(model, folder, system, json.dumps(inputs, ensure_ascii=False), "extractor", seed, decoder)
+    freeze_items(folder, task, items)
+
+
+def freeze_items(folder: Path, task: dict, items: list) -> None:
     payload = canonical(items)
     (folder / "lessons.txt").write_bytes(payload.encode("utf-8"))
     words = set(re.findall(r"\b[\w-]{5,}\b", task["intent"].casefold()))

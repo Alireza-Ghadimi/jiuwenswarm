@@ -8,13 +8,14 @@ import logging
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 from types import SimpleNamespace
 
 from .artifacts import PIN, append, digest, identity, system_text, write
 
 
-def runtime(rb: Path, overlay: Path, url: str):
+def runtime(rb: Path, overlay: Path, url: str, *, record_dom_evidence: bool = False):
     if subprocess.check_output(["git", "-C", rb, "rev-parse", "HEAD"], text=True).strip() != PIN:
         raise ValueError("Unexpected ReasoningBank revision")
     subprocess.run(["git", "-C", rb, "diff", "--quiet", "HEAD", "--", "WebArena", "third_party/webarena"], check=True)
@@ -24,6 +25,13 @@ def runtime(rb: Path, overlay: Path, url: str):
     (overlay / "webarena/__init__.py").touch()
     agent = overlay / "agents/legacy/agent.py"
     replace(agent, "from .utils.chat_api import ChatModelArgs", "ChatModelArgs = object")
+    if record_dom_evidence:
+        evaluator = overlay / "webarena/evaluation_harness/evaluators.py"
+        source = evaluator.read_text()
+        if source.count("selected_element[:500]") != 2:
+            raise ValueError("Unexpected pinned DOM logging format")
+        evaluator.write_text(source.replace("selected_element[:500]", 'snippet(selected_element, target["required_contents"])')
+                             + "\nfrom scripts.experiments.webarena_full_chains.scoring import snippet\n")
     helper = overlay / "webarena/evaluation_harness/helper_functions.py"
     replace(helper, "client = genai.Client(http_options=HttpOptions(api_version=\"v1\"))",
             "from scripts.experiments.webarena_shopping_rsi.harness import offline_evaluator as client")
@@ -87,7 +95,7 @@ def final_response(obs: dict) -> str:
 
 
 def episode(harness, model, session, folder: Path, task: dict, arm: str, lessons: str | None,
-            seed: int, args, expected_start: dict | None = None, control=None) -> None:
+            seed: int, args, expected_start: dict | None = None, control=None, started_clock: float | None = None) -> None:
     dp = harness.dp
     flags = dp.Flags(use_html=False, use_ax_tree=True, use_screenshot=False, use_thinking=False,
                      use_error_logs=True, use_past_error_logs=True, use_action_history=True, use_history=True,
@@ -182,7 +190,8 @@ def episode(harness, model, session, folder: Path, task: dict, arm: str, lessons
         # Re-evaluate here for a parser/step limit, while the final page and DB still exist.
         env.task.validate(env.page, env.chat.messages)
         write(folder / "official_evaluation.json", env.task.official)
-        write(folder / "result.json", {"termination": reason, "response": final_response(obs),
+        timing = {"completion_seconds": time.monotonic()-started_clock} if started_clock is not None else {}
+        write(folder / "result.json", {**timing, "termination": reason, "response": final_response(obs),
                                        "steps": steps, "browser_actions": actions, "parser_errors": errors,
                                        "parser_repairs": repairs, "session": session.id})
     finally:

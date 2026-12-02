@@ -1,0 +1,18 @@
+[Unit]
+Description=WebArena Shopping local progress reports
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+RestrictAddressFamilies=AF_UNIX
+UMask=0077
+WorkingDirectory=%h/Documents/WebArenaShopping-RSI/implementation
+Environment=PYTHONPATH=.
+Environment=PYTHONUNBUFFERED=1
+ExecStart=%h/Documents/WebArenaShopping-RSI/deps/venv/bin/python -u -m scripts.experiments.webarena_full_chains.watcher %h/Documents/WebArenaShopping-RSI/full-chains-01
+Restart=on-failure
+RestartSec=30
+TimeoutStopSec=30
+
+[Install]
+WantedBy=default.target

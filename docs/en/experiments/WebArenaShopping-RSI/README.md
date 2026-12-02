@@ -85,69 +85,22 @@ python -m pytest -q --confcutdir=tests/unit_tests/experiments -o addopts= tests/
 - Per-run manifest.json freezes task/config hashes, software identities, budgets, order and checkpoint download metadata. Source and retry directories contain separate official evaluation, exact requests, raw trajectory, reset receipt, browser-start checks and live memory audit. lessons holds distinct judge and extractor stages. snapshots holds the archived immutable tensor and export receipt. Failed stages retain their inputs and error. summary.csv and REPORT.md use complete official retry pairs and list missing observations. Local serving time and tokens measure costs; no paid evaluator runs.
 - The native-probe stage uses a fixed illustrative lesson and real MemT sessions. Its results are independent of Shopping outcomes. The smoke sample measures plumbing and does not support a generalization or statistical superiority claim.
 
-## Full cohort on the GB10
+## Cohort and browser controls
 
-The full-cohort controller is in `scripts/experiments/webarena_shopping_queue/`. The GB10 user service `webarena-shopping-queue.service` starts it across logouts and reboots. It waits for a verified three-task smoke run. For each smoke case it checks seven stage receipts, all four browser evaluations, the website baseline, native session isolation, exact lesson bytes and tensor identity. Every condition must have produced a browser action in the smoke sample. Missing fuzzy scores are recorded separately.
+The Shopping queue verifies the smoke-stage receipts, source and retry evaluations, lesson identities, native memory isolation and database reset before running the catalog. It freezes lessons per task and resumes stages by their input and output hashes. The parallel study runner can use independently provisioned storefront replicas. Both require a new run directory and baseline when provisioning from scratch.
 
-The full cohort counts the three verified smoke cases once and references their original artifacts. It runs the remaining 184 Shopping tasks in ascending ID order. The retry conditions rotate across the combined cohort. Every new task collects its own source and freezes its lessons. The five-step budget, token limits, model and score providers match the smoke run. On this emulated host, two smoke source starts timed out before inference while loading the homepage. The recovery worker allows seven minutes for initial page navigation. After setup the browser navigation timeout returns to 90 seconds. Individual BrowserGym actions keep their upstream limits, including a 500 ms locator-click timeout. The same setup allowance applies to every arm of each recovered or new task.
-
-On this deployment, the private directory `~/Documents/WebArenaShopping-RSI/full-01/software/` contains the frozen Python modules used by the service. The signed-in Gmail transport is the existing local `~/Documents/LongMemEval/gmail_job.py`. An outbox freezes each message body. Each send checks Gmail's Sent folder for its unique tag and saves a delivery receipt. Email thresholds are 47, 94 and 141 processed tasks. Counts distinguish completed tasks, blocked tasks and missing scores. The final email includes all three paired comparisons. The service monitors the current task independently of the shell that launched it.
-
-~~~bash
-systemctl --user status webarena-shopping-queue.service webarena-shopping-rsi.service
-journalctl --user -u webarena-shopping-queue.service -n 30
-cat ~/Documents/WebArenaShopping-RSI/full-01/STATUS.md
-ls ~/Documents/WebArenaShopping-RSI/full-01/mail
-~~~
-
-The worker reuses completed stages after verifying input and output hashes. A recoverable interrupted browser start or trajectory is moved under `interrupted/` before another attempt from the original baseline. There are at most two such retries per stage. Proxy formatting failures and ambiguous writer transactions are retained for inspection. A blocked retry allows the other retries to proceed. The controller records the reason and debug evidence for each blocked case and sends the requested notification. Global service outages trigger health checks and retries. After a process interruption, start the existing service with `systemctl --user start webarena-shopping-queue.service`. Each run's `summary.csv`, `summary.json`, and `REPORT.md` contain measured results.
-
-## Ten-repeat no-lesson diagnostic
-
-The repeatability runner exercises the selected Shopping task ten times. It inherits the cohort actor temperature (0.7 on the GB10) unless an override is passed. The first diagnostic on task 26 explicitly used 0.0 to test greedy decoding. Default-temperature series use separate directories. Each trial uses a fresh authenticated browser, the verified Magento snapshot, an empty read-only MemT session, requested seed 42, and the original five-step and 256-token budgets.
-
-At the start of each trial the browser refreshes the storefront's customer and cart sections using Magento's own read endpoint. Browser observations wait for those sections, completed page load, and idle Magento AJAX. On a product page it also checks that the product information exists and that a visible review section with a review link has loaded its content. It then requires three successive matching URL and accessibility-tree observations, sampled at least 500 ms apart. Visible elements are assigned labels using their tree ancestry, role, name and sibling occurrence. Before executing an action, only arguments designating an element are translated back to the live BrowserGym IDs. Each trial saves the mapping and the actual commands. The first model-visible token sequence is frozen and checked before the first inference in subsequent trials. A failed check is recorded as an incomplete repeat. The repetitions still report differences that arise later in a trajectory.
-
-With the cohort queue stopped and the dedicated Magento and MemT services available, the command below runs the diagnostic. A new directory under the experiment root selects a new series. Completed trial receipts are verified when resuming the same series.
-
-~~~bash
-cd ~/Mem-Jiuwen
-source ~/Documents/WebArenaShopping-RSI/deps/venv/bin/activate
-export PYTHONPATH=.
-python -m scripts.experiments.webarena_shopping_rsi.repeatability \
-    "$HOME/Documents/WebArenaShopping-RSI/repeat-26-default" --task 26
-python -m scripts.experiments.webarena_shopping_rsi.repeatability \
-    "$HOME/Documents/WebArenaShopping-RSI/repeat-274-default" --task 274
-~~~
-
-The output directory contains the per-repeat trajectories, readiness checks, ID mappings, exact token inputs and outputs, official scores, and native-memory audits. REPORT.md and summary.json give the score distribution and the first point at which any observation, input, output or action sequence diverged.
-
-## Parallel retry study for tasks 24 and 274
-
-The parallel controller runs one fresh source attempt for each task and repeat. It freezes that source's judgment, lessons and tensor before launching three browser processes against three independently writable copies of the verified QEMU snapshot. Each browser uses its own MemT session. The actor temperature is 0.7. The source requests seed 41 and the three retries request seed 42. Physical replica assignments rotate each repeat. Chromium sees the same storefront origin in every condition. A local proxy identifies the replica that served each browser's authenticated first page. A barrier synchronizes the first inference requests after all three browsers have verified their normalized starting tokens.
-
-The GB10 study directory is `~/Documents/WebArenaShopping-RSI/parallel-chains-24-274/`. Its `isolation.json` records a one-replica database mutation, independence of the other two replicas and rollback. `guests/disk-hashes.txt` records checksums taken with the original guest stopped. Each replica has its own writable disk, QMP socket and baseline receipt. The original storefront port stays unbound during the study to detect unintended direct connections. Keep the machine's model memory guard enabled.
-
-With all three verified replicas running, start or resume the controller from the repository root using the experiment virtual environment. The controller resumes completed stages by their input and output checksums. Verify any interrupted stage before resuming it.
-
-~~~bash
-python -m scripts.experiments.webarena_parallel_chains "$RSI_DIR/parallel-chains-24-274"
-~~~
-
-`REPORT.md` lists the official scores per chain and condition. `summary.json` includes paired score differences, source and no-lesson agreement, and overlap between the retries' native inference requests. Overlap measures wall-clock time with requests in flight. Failed or unavailable evaluations have no numeric reward. Files under `task-*/chain-*/` identify the actor and contain the reset, routing, scoring, native-memory and lesson-byte receipts.
+The observation controls wait for Magento customer data and the accessibility tree to settle. They map stable action identifiers back to the current browser page.
 
 ## GPT fuzzy scoring of saved answers
 
-For a Shopping task using WebArena's unachievable-reason fuzzy rule, run the command below with a ChatGPT-authenticated Codex CLI. It reads completed episode receipts and reconstructs the answer passed to the official evaluator. BrowserGym supplies `whatever` when the final chat message is from the user. The scorer sends the task, reference reason and distinct normalized answers in a single blinded batch. It caches validated judgments and writes a separate score table under the experiment run. Task 274 keeps its deterministic URL score.
+For a Shopping task using WebArena's unachievable-reason fuzzy rule, run the command below with a ChatGPT-authenticated Codex CLI. It reads completed episode receipts and reconstructs the answer passed to the official evaluator. BrowserGym supplies `whatever` when the final chat message is from the user. The scorer sends the task, reference reason and distinct normalized answers in a single blinded batch. It caches validated judgments and writes a separate score table under the experiment run.
 
 ~~~bash
 python -m scripts.experiments.webarena_parallel_chains.gpt_fuzzy \
-    "$RSI_DIR/parallel-chains-24-274" "$RSI_DIR/deps/reasoning-bank/third_party/webarena/test.raw.json" --task 24
+    "$RUN_DIR" "$RSI_DIR/deps/reasoning-bank/third_party/webarena/test.raw.json" --task 24
 ~~~
 
 ## Stronger extractor and a raw-experience memory archive
-
-Task 189 asks for the total cost of the latest pending order. Of the 89 processed tasks in the overnight cohort, 63 had four numeric scores in completed cases. Task 189 scored 0 on both the source and empty retry, and 1 with each representation. It uses a local string evaluator. This outcome-informed selection identifies a case with demonstrated headroom. One historical chain does not estimate typical performance.
 
 The extractor uses the existing successful/failed source prompts, observable evidence, frozen MemT judgment, lesson validation and single format repair. Only its model call goes to GPT-6.2 Sol via the existing ChatGPT Codex login. The CLI controls GPT sampling and generation length. Its receipt logs the requested native settings separately from actual usage. The actor and judge remain local MemT sessions. The primary comparison is the mean within-repeat difference between tensor and text retry scores.
 
@@ -156,10 +109,28 @@ Every chain writes the following two artifacts using independent native writer a
 - `raw_experience/experience.safetensors` encodes the exact UTF-8 contents of the source's `trajectory.jsonl`, including observations, actions and browser errors. Its encoding receipt identifies the source document and the archived tensor by SHA-256.
 - `encoding/lesson.safetensors` encodes the canonical `extractor/lessons.txt`. Only this archive initializes the tensor retry. The text retry receives the same bytes in its system prompt. The no-lesson and text sessions start with empty native state.
 
-On the provisioned GB10, run from the repository root. This entry point locks the dedicated storefront, reuses the verified replica disks, runs the three retries concurrently, verifies the receipts and restores the original storefront. The final argument is the number of fresh chains. Use a separate run ID for each protocol or repeat-count change.
-
-~~~bash
-bash scripts/experiments/webarena_parallel_chains/run-gb10.sh gpt189-study 189 10
-~~~
-
 The experiment directory contains per-chain results, `summary.json` with paired differences, and `verification.json` with tensor identities and request overlap. Local tensors and browser traces stay in the private experiment directory.
+
+## Full Shopping benchmark with ten independent chains
+
+The full controller uses all 187 single-site Shopping tasks in the pinned catalog. Each task has ten independent chains, each with one fresh source and four sequential retries. The ten chains can overlap. Each chain owns one writable Magento replica and restores its database snapshot before every actor episode. BrowserGym and the official evaluator see the canonical storefront origin through that replica's private proxy. The Ubuntu arm64 nbdkit memory plugin stores temporary guest RAM with its zstd allocator. nbdfuse exposes it to QEMU. Idle replicas pause outside browser work. The capacity test mutates an authenticated account on one replica, checks all ten accounts, restores the original account, then measures ten outstanding native requests from distinct authenticated browser workers. The receipt measures request overlap at the client.
+
+| Episode | Text in the prompt | Initial native memory |
+|---|---|---|
+| Source | Common task prompt | Empty |
+| No-lesson retry | Common task prompt | Empty |
+| Text retry | Common task prompt plus frozen lesson bytes | Empty |
+| Lesson tensor retry | Common task prompt | MemT encoding of the same lesson bytes |
+| Experience tensor retry | Common task prompt | MemT encoding of the exact source trajectory |
+
+For production browser setup, the worker submits Magento's customer login form with its server-issued form key and the benchmark account. It imports the resulting session cookies into a fresh Chromium context, then verifies the authenticated customer and private replica from the browser. Two cold starts at a time hold permits through the first verified model input. All ten chains can act concurrently after initialization. The worker rotates the four retry positions across tasks and repeats. The source always runs first. The actor retains the pilot settings of temperature 0.7, source seed 41, retry seed 42, five decision rounds and a 256-token cap per request. Each chain has its own extractor input and two tensor archives. The existing extraction agent calls GPT-6.2-sol through the ChatGPT login. New source judgments use GPT-6.2-sol through the same ChatGPT login and see only the source evidence. The existing MemT tokenizer prepares the bounded evidence locally. The judge, extractor and two outcome graders each use independent GPT sessions with provider-managed sampling. Verified judgments and lessons created with the earlier MemT judge keep their recorded provenance. The local report groups complete chains by source judge.
+
+Each episode directory has six metrics in `metrics.json`. The official reward is nullable when the pinned evaluator requires the unavailable Gemini provider. The two independent, treatment-blind GPT-6.2-sol sessions grade task completion from the submitted answer or final storefront evidence. The partial score averages rubric components, each in quarter-point increments. The fuzzy score is a binary judgment of the whole task. Actor rounds exclude formatting repairs. Generated-token totals include those repairs. The wall clock starts when the episode acquires its reset slot and stops after official evaluation. It excludes queueing for that slot, extraction, encoding and GPT scoring. Each grader saves its evidence, verdict and usage.
+
+In a provisioned run directory, the watcher refreshes `STATUS.md` and `watcher-summary.json` locally. It writes `WATCHER-FINAL.md` after reconciling all 1,870 complete chains. WebArena email delivery is disabled.
+
+The full controller records each authenticated, settled browser's normalized first-input hash, its token count and its agreement with the task reference in `first_input.json`. Hash differences are accepted. Authentication, task identity, storefront baseline, source URL/title/customer and per-replica routing still have to pass. The official evaluator retains its original matching rules.
+
+The scheduler uses ten fixed slots per catalog task. A complete slot requires the source, four retries, both verified encodings, a source judgment, a frozen extraction and all five sets of metrics and GPT receipts. Valid zero scores count. An official provider-dependent result can be explicitly unavailable, which is excluded from hard-score means. Completed slots are kept. Incomplete slots return with bounded backoff while other eligible tasks proceed. The private run directory retains previous chain markers under `task-*/chain-*/blocker-history/`, incomplete stage evidence under `interrupted/` and the latest retry state in `task-*/retry-state.json`. Native writes can resume after their publication is reconciled.
+
+The compressed-memory guest launcher uses the arm64 builds of `nbdkit`, `libnbd-bin`, and `libnbd0` extracted under `$RSI_DIR/deps/volatile-ram/root`. The host supplies `fusermount3` and `/dev/fuse`. Guest RAM disappears at shutdown. The site's verified database snapshot stays in the replica's qcow2 volume. This deployment runs as systemd user services.

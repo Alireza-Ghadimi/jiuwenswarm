@@ -83,14 +83,17 @@ class Model:
             event["seconds"] = time.monotonic() - start
             append(log, event)
 
-    def encode(self, payload: str, folder: Path, label: str, *, raw_experience: bool = False) -> None:
-        from safetensors import safe_open
-
+    def encode(self, payload: str, folder: Path, label: str, *, raw_experience: bool = False, track_writer: bool = False) -> None:
         name = f"shopping-{label}-{uuid.uuid4().hex}.safetensors"
         start = time.monotonic()
         with self.session() as writer:
             if writer.messages or self.status(writer)["has_memory"]:
                 raise ValueError("Lesson writer must start empty")
+            if track_writer:
+                write(folder / "publication_intent.json", {
+                    "session": writer.id, "snapshot": name, "epoch": self.client.capabilities()["epoch"],
+                    "document_sha256": hashlib.sha256(payload.encode()).hexdigest(), "at": now(),
+                })
             try:
                 writer.ingest(payload)
                 if writer.messages or self.status(writer)["uncommitted_turns"]:
@@ -107,6 +110,12 @@ class Model:
                 raise
             if receipt != {"publication": "published", "path": name}:
                 raise ValueError("Unconfirmed snapshot publication")
+        self.verify_publication(payload, folder, raw_experience, name, writer.id, time.monotonic()-start)
+
+    def verify_publication(self, payload, folder, raw_experience, name, writer_id, elapsed):
+        """Independently load and archive an existing private writer snapshot."""
+        from safetensors import safe_open
+        start = time.monotonic()
         path = self.state_dir / name
         archived = folder / ("experience.safetensors" if raw_experience else "lesson.safetensors")
         shutil.copyfile(path, archived)
@@ -123,11 +132,11 @@ class Model:
         if digest(archived) != sha:
             raise ValueError("Archived snapshot differs from native snapshot")
         write(folder / "encoding_receipt.json", {
-            "native": receipt, "sha256": sha, "payload_sha256": hashlib.sha256(payload.encode()).hexdigest(),
+            "native": {"publication": "published", "path": name}, "sha256": sha, "payload_sha256": hashlib.sha256(payload.encode()).hexdigest(),
             "checkpoint_identity": self.identity, "document_tokens": len(self.fmt.document(payload)),
             "chunk_tokens": self.caps["chunk_tokens"], "encoding": self.fmt.encoding, "tensors": shapes,
-            "bytes": path.stat().st_size, "seconds": time.monotonic()-start,
-            "writer": writer.id, "verifier": verifier.id, "restored": state["has_memory"],
+            "bytes": path.stat().st_size, "seconds": elapsed+time.monotonic()-start,
+            "writer": writer_id, "verifier": verifier.id, "restored": state["has_memory"],
         })
 
     @contextmanager

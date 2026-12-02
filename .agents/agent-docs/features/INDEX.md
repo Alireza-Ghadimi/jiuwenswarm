@@ -37,6 +37,7 @@ generated: true
 | [jiuwenswarm/server/runtime](#module-jiuwenswarm-server-runtime) |
 | [jiuwenswarm/server/runtime/agent_adapter](#module-jiuwenswarm-server-runtime-agent_adapter) |
 | [scripts](#module-scripts) |
+| [scripts/experiments/webarena_full_chains](#module-scripts-experiments-webarena_full_chains) |
 | [scripts/experiments/webarena_parallel_chains](#module-scripts-experiments-webarena_parallel_chains) |
 | [scripts/experiments/webarena_shopping_queue](#module-scripts-experiments-webarena_shopping_queue) |
 | [scripts/experiments/webarena_shopping_rsi](#module-scripts-experiments-webarena_shopping_rsi) |
@@ -242,6 +243,14 @@ generated: true
 |---|---|---|---|---|
 | [F_20261103_1124_sdk-web-retrieval](F_20261103_1124_sdk-web-retrieval.md) | F | 接入 SDK Web 质量控制与检索预算 | ShowHsiang | 无独立 D：用户在对话中确认实际搜索案例分析后的调整策略，无独立设计文档。 |
 | [F_20261111_1528_unified-observability-config](F_20261111_1528_unified-observability-config.md) | F | Team 与单 Agent 可观测性配置统一为 observability 段 | alan_cheng | 无独立 D：用户在会话中确认的配置收敛改动，无独立设计编号。 |
+
+<a id="module-scripts-experiments-webarena_full_chains"></a>
+
+## scripts/experiments/webarena_full_chains
+
+| ID / 文档 | 类型 | 标题 | 作者 | 关联 D |
+|---|---|---|---|---|
+| [F_20261201_0650_webarena_shopping_retry](F_20261201_0650_webarena_shopping_retry.md) | F | WebArena Shopping same-task retry adaptation | Alireza Ghadimi | 无独立 D：The reviewed input for this task was the server implementation handoff under docs/en/experiments/WebArenaShopping-RSI. |
 
 <a id="module-scripts-experiments-webarena_parallel_chains"></a>
 

@@ -56,6 +56,7 @@ generated: true
 | [jiuwenswarm/server/supervisor](#module-jiuwenswarm-server-supervisor) |
 | [jiuwenswarm/server/worker](#module-jiuwenswarm-server-worker) |
 | [scripts](#module-scripts) |
+| [scripts/experiments/webarena_full_chains](#module-scripts-experiments-webarena_full_chains) |
 | [scripts/experiments/webarena_parallel_chains](#module-scripts-experiments-webarena_parallel_chains) |
 | [scripts/experiments/webarena_shopping_queue](#module-scripts-experiments-webarena_shopping_queue) |
 | [scripts/experiments/webarena_shopping_rsi](#module-scripts-experiments-webarena_shopping_rsi) |
@@ -478,6 +479,14 @@ generated: true
 | [F_20261111_1528_unified-observability-config](features/F_20261111_1528_unified-observability-config.md) | F | Team 与单 Agent 可观测性配置统一为 observability 段 | alan_cheng | 无独立 D：用户在会话中确认的配置收敛改动，无独立设计编号。 |
 | [B_20261031_1006_ttse-runtime-fixture](bugfix/tests/unit_tests/agentserver/B_20261031_1006_ttse-runtime-fixture.md) | B | TTSE runtime UT 使用版本化夹具修复整批 setup error | xinyang_bali | 无独立 D：修复用户报告的 CI 测试数据缺失，保持现有 plugin_runtime v1 与生产默认打包路径，无独立 D。 |
 | [S_02_web-retrieval](specs/jiuwenswarm/server/runtime/agent_adapter/S_02_web-retrieval.md) | S | SDK Web 检索接入与免费来源配置 | ShowHsiang | — |
+
+<a id="module-scripts-experiments-webarena_full_chains"></a>
+
+## scripts/experiments/webarena_full_chains
+
+| ID / 文档 | 类型 | 标题 | 作者 | 关联 D |
+|---|---|---|---|---|
+| [F_20261201_0650_webarena_shopping_retry](features/F_20261201_0650_webarena_shopping_retry.md) | F | WebArena Shopping same-task retry adaptation | Alireza Ghadimi | 无独立 D：The reviewed input for this task was the server implementation handoff under docs/en/experiments/WebArenaShopping-RSI. |
 
 <a id="module-scripts-experiments-webarena_parallel_chains"></a>
 
