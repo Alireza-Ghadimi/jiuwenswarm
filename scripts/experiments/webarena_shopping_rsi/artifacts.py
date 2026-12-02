@@ -43,11 +43,11 @@ def records(path: Path) -> list:
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
 
 
-def verify(folder: Path, key: str | None = None) -> dict:
+def verify(folder: Path, key: str | None = None, *, file_digest=digest) -> dict:
     receipt = read(folder / "complete.json")
     if key is not None and key != receipt["input_hash"]:
         raise ValueError(f"Input identity changed: {folder}")
-    if not receipt["outputs"] or any(digest(folder / name) != sha for name, sha in receipt["outputs"].items()):
+    if not receipt["outputs"] or any(file_digest(folder / name) != sha for name, sha in receipt["outputs"].items()):
         raise ValueError(f"Output hash mismatch: {folder}")
     return receipt
 

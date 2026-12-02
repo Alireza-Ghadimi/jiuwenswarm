@@ -14,7 +14,7 @@ from ..webarena_parallel_chains.worker import SynchronizedBrowser, decode_lesson
 from ..webarena_shopping_rsi import harness, lessons
 from ..webarena_shopping_rsi.__main__ import deadline
 from ..webarena_shopping_rsi.artifacts import SOURCE, canonical, digest, identity, now, read, records, stage, verify, write
-from .completion import ready_to_complete
+from .completion import measurement_hashes, ready_to_complete
 from .recovery import archive_partial, ensure_serving_copy, reconcile_writer, refresh_native, restore_closed_episode, restore_reply
 from .store import LaneStore
 from .login import authenticate
@@ -267,8 +267,14 @@ class Chain:
         complete = not self.errors and ready_to_complete(self.case, self.manifest["roles"])
         if not complete and not self.errors:
             self.errors["validation"] = "Incomplete or inconsistent stage, metric or grading receipt"
-        write(self.case/"chain.json",{"status":"complete" if complete else "blocked","reason":self.errors,
-                                     "at":now(),"scored_episodes":sum((self.case/r/"metrics.json").exists() for r in self.manifest["roles"])})
+        marker = {"status": "complete" if complete else "blocked", "reason": self.errors, "at": now(),
+                  "scored_episodes": sum((self.case/r/"metrics.json").exists() for r in self.manifest["roles"])}
+        if complete:
+            seal = self.case/"measurements.json"
+            if not seal.exists():
+                write(seal, measurement_hashes(self.case, self.manifest["roles"]))
+            marker["measurements_sha256"] = digest(seal)
+        write(self.case/"chain.json", marker)
         if complete:
             for name in ("encoding","raw_experience"):
                 folder = self.case/name

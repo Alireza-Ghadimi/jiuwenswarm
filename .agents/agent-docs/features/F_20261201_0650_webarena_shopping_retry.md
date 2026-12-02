@@ -15,6 +15,9 @@ files:
   - scripts/experiments/webarena_full_chains/capacity.py
   - scripts/experiments/webarena_full_chains/chain.py
   - scripts/experiments/webarena_full_chains/freeze.py
+  - scripts/experiments/webarena_full_chains/completion.py
+  - scripts/experiments/webarena_full_chains/protocol.py
+  - scripts/experiments/webarena_full_chains/recovery.py
   - scripts/experiments/webarena_full_chains/provision.py
   - scripts/experiments/webarena_full_chains/run.py
   - scripts/experiments/webarena_full_chains/login.py
@@ -25,6 +28,8 @@ files:
   - scripts/experiments/webarena_full_chains/lifecycle.sh
   - scripts/experiments/webarena_full_chains/webarena-full-watcher.service
   - scripts/experiments/webarena_full_chains/webarena-full.service
+  - tests/unit_tests/experiments/conftest.py
+  - tests/unit_tests/experiments/test_webarena_full_preparation.py
   - tests/unit_tests/experiments/test_webarena_full_chains.py
   - tests/unit_tests/experiments/test_webarena_full_watcher.py
   - scripts/experiments/webarena_parallel_chains/extractor_model.py
@@ -36,6 +41,8 @@ files:
   - scripts/experiments/webarena_parallel_chains/proxy.py
   - scripts/experiments/webarena_parallel_chains/worker.py
   - tests/unit_tests/experiments/test_webarena_parallel_chains.py
+  - docs/en/experiments/WebArenaShopping-RSI/README.md
+  - scripts/experiments/webarena_shopping_rsi/artifacts.py
   - scripts/experiments/webarena_shopping_rsi/__main__.py
   - scripts/experiments/webarena_shopping_rsi/native.py
   - scripts/experiments/webarena_shopping_rsi/harness.py
@@ -63,3 +70,11 @@ The CLI writes immutable receipts at the source, proxy judgment, extraction, enc
 The cohort controller validates the smoke gate, freezes the catalog and rotates retry order. The bounded parallel runner assigns the retry sessions to separate storefront replicas. The browser observations use stable page identifiers, and each action is translated back to the live page. The ChatGPT-backed extractor uses the same lesson schema and native tensor serialization as the local extractor. A separate native writer and verifier can archive the source trajectory as an experience tensor.
 
 The full controller runs ten independent chains per Shopping task. Within each chain a fresh source is followed by empty, text-lesson, lesson-tensor and experience-tensor retries. New source judgments, lesson extraction and the two independent task-completion graders use GPT-6.2-sol. Starting-input differences are recorded after the browser and account checks. Incomplete slots are retried with bounded backoff, preserving completed stages and frozen lessons. The local watcher reports validated chains by source judge.
+
+## Full-run preparation and completion verification
+
+A fresh run derives its 187 tasks from the pinned catalog and its ten replicas from the verified offline canonical storefront. Preparation checks every cloned disk and publishes the manifest and software release before a controller can start its guests. Preparation, freeze and execution require the source and all four distinct retry roles.
+
+Completion checks the recorded stage inputs, every archived output, and each tensor against its source document. New slots freeze separate checksums for the five sets of metrics and GPT receipts. Controller recovery archives a stale final marker and reopens the affected slots. The local watcher counts validated slots regardless of the presence of a retry-policy sidecar. Its per-task report includes denominators for each of the six metrics and each of the six within-chain score comparisons.
+
+The 74 experiment tests passed with temporary fixtures. They cover an interrupted disk copy and software release, invalid manifests, lost and modified files, reopening a final report, and task means with missing, blocked and zero results. A separate offline CLI check used a temporary real qcow2 snapshot, a fixture reset receipt, and the pinned catalog. Preparation and a second invocation both verified ten separate, byte-identical clones. No benchmark episodes ran.

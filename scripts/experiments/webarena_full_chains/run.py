@@ -19,7 +19,8 @@ from ..webarena_shopping_queue.worker import setup_timeout
 from ..webarena_parallel_chains.extractor_model import ChatGPTExtractorModel
 from .capacity import probe
 from .chain import Chain, lane_integration
-from .completion import is_complete
+from .completion import is_complete, reconcile_finished
+from .protocol import shopping_tasks, validate_manifest
 from .recovery import archive_marker
 from .scoring import MODEL
 
@@ -192,11 +193,16 @@ def run_queue(root, manifest, tasks, model, integration, args, ctx, progress):
 
 def main(root):
     manifest=read(root/"manifest.json")
+    validate_manifest(manifest)
     args=SimpleNamespace(**manifest["settings"])
     catalog=Path(args.reasoning_bank)/"third_party/webarena/test.raw.json"
-    tasks={t["task_id"]:t for t in read(catalog) if t["sites"]==["shopping"]}
+    tasks=shopping_tasks(catalog)
     if list(tasks)!=manifest["tasks"] or len(tasks)!=187 or digest(catalog)!=manifest["catalog_sha256"]:
         raise ValueError("Pinned task catalog changed")
+    if (root/"finished.json").is_file():
+        reconcile_finished(root)
+        if (root/"finished.json").is_file():
+            return
     ChatGPTExtractorModel(MODEL)
     ctx=mp.get_context("fork")
     def progress(phase, **extra):

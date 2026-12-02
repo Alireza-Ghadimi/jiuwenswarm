@@ -7,8 +7,8 @@ The runner uses a separate source attempt, one frozen proxy judgment and up to t
 The installed experiment Python is ~/Documents/WebArenaShopping-RSI/deps/venv/bin/python. It shares the existing MemT client and checkpoint tokenizer. Its BrowserGym and Playwright packages are isolated from the inference service.
 
 ~~~bash
-cd ~/Mem-Jiuwen
 export RSI_DIR="$HOME/Documents/WebArenaShopping-RSI"
+cd "$RSI_DIR/implementation"
 export RSI_MODULE=scripts.experiments.webarena_shopping_rsi
 export PYTHONPATH=.
 source "$RSI_DIR/deps/venv/bin/activate"
@@ -62,6 +62,11 @@ Wait for Magento and its database to serve requests. Inspect the user unit and p
 
 ~~~bash
 python -m "$RSI_MODULE" prepare-reset --run-id setup
+~~~
+
+The full controller uses the verified reset receipt directly. The following optional commands exercise the separate three-task smoke runner.
+
+~~~bash
 python -m "$RSI_MODULE" preflight --run-id smoke-01
 python -m "$RSI_MODULE" smoke --run-id smoke-01 --steps 5 --actor-tokens 256
 python -m "$RSI_MODULE" report --run-id smoke-01
@@ -127,10 +132,51 @@ For production browser setup, the worker submits Magento's customer login form w
 
 Each episode directory has six metrics in `metrics.json`. The official reward is nullable when the pinned evaluator requires the unavailable Gemini provider. The two independent, treatment-blind GPT-6.2-sol sessions grade task completion from the submitted answer or final storefront evidence. The partial score averages rubric components, each in quarter-point increments. The fuzzy score is a binary judgment of the whole task. Actor rounds exclude formatting repairs. Generated-token totals include those repairs. The wall clock starts when the episode acquires its reset slot and stops after official evaluation. It excludes queueing for that slot, extraction, encoding and GPT scoring. Each grader saves its evidence, verdict and usage.
 
-In a provisioned run directory, the watcher refreshes `STATUS.md` and `watcher-summary.json` locally. It writes `WATCHER-FINAL.md` after reconciling all 1,870 complete chains. WebArena email delivery is disabled.
+The watcher writes `STATUS.md`, `TASK-SCORES.md` and `watcher-summary.json` in the private run directory. Each task has per-condition means for all six measurements and within-chain paired differences for hard, partial and fuzzy scores. Each cell gives its own count of available observations or pairs. Blocked and unverified chains appear in diagnostics. Only validated chains advance progress and contribute to the per-task tables. The watcher publishes `WATCHER-FINAL.md` when all 1,870 chains validate. Reports are local only.
 
 The full controller records each authenticated, settled browser's normalized first-input hash, its token count and its agreement with the task reference in `first_input.json`. Hash differences are accepted. Authentication, task identity, storefront baseline, source URL/title/customer and per-replica routing still have to pass. The official evaluator retains its original matching rules.
 
 The scheduler uses ten fixed slots per catalog task. A complete slot requires the source, four retries, both verified encodings, a source judgment, a frozen extraction and all five sets of metrics and GPT receipts. Valid zero scores count. An official provider-dependent result can be explicitly unavailable, which is excluded from hard-score means. Completed slots are kept. Incomplete slots return with bounded backoff while other eligible tasks proceed. The private run directory retains previous chain markers under `task-*/chain-*/blocker-history/`, incomplete stage evidence under `interrupted/` and the latest retry state in `task-*/retry-state.json`. Native writes can resume after their publication is reconciled.
 
+The controller and watcher verify each completed stage against its saved inputs and file hashes, including both tensor archives and the source or lesson document each encodes. New completions also seal all five sets of measurements and GPT receipts. On resume, a stale final marker and locally published final reports are archived. The affected slots reopen and retain their frozen evidence.
+
+### Prepare a fresh full run on the GB10
+
+Use the implementation checkout at `$RSI_DIR/implementation`. First build the canonical storefront and run `prepare-reset` as described under **Storefront and reset**. Confirm its `preflight.json` has an empty `blockers` array. The verified receipt is `$RSI_DIR/deps/storefront/baseline.json`. The existing native MemT service supplies its checkpoint identity. The host needs space for ten independent sparse copies of the offline disk.
+
+~~~bash
+export RSI_DIR="$HOME/Documents/WebArenaShopping-RSI"
+cd "$RSI_DIR/implementation"
+source "$RSI_DIR/deps/venv/bin/activate"
+export PYTHONPATH=.
+export RUN_DIR="$RSI_DIR/full-chains-01"
+systemctl --user stop webarena-shopping-rsi.service
+python -m scripts.experiments.webarena_full_chains.provision "$RUN_DIR"
+~~~
+
+Preparation reads the pinned Shopping catalog, verifies the offline QEMU snapshot, writes the full manifest and checks each clone against the canonical disk. It publishes `launch-ready.json` after all ten clones and the software release are complete. Repeating the preparation command before launch resumes an interrupted copy and verifies completed copies. Once guests have used their writable disks, use the controller to resume the run.
+
 The compressed-memory guest launcher uses the arm64 builds of `nbdkit`, `libnbd-bin`, and `libnbd0` extracted under `$RSI_DIR/deps/volatile-ram/root`. The host supplies `fusermount3` and `/dev/fuse`. Guest RAM disappears at shutdown. The site's verified database snapshot stays in the replica's qcow2 volume. This deployment runs as systemd user services.
+
+
+To install the compressed-memory tools in the private dependency directory on Ubuntu arm64:
+
+~~~bash
+mkdir -p "$RSI_DIR/deps/volatile-ram/"{debs,root}
+(
+    cd "$RSI_DIR/deps/volatile-ram/debs"
+    apt download nbdkit libnbd-bin libnbd0
+    for package in ./*.deb; do dpkg-deb -x "$package" ../root; done
+)
+~~~
+
+### Start a prepared full run
+
+The following commands start live benchmark work. Use them only after authorization to start. The checked-in units use the checkout and run directory above.
+
+~~~bash
+mkdir -p "$HOME/.config/systemd/user"
+install -m 644 scripts/experiments/webarena_full_chains/webarena-full{,-watcher}.service "$HOME/.config/systemd/user/"
+systemctl --user daemon-reload
+systemctl --user start webarena-full.service webarena-full-watcher.service
+~~~

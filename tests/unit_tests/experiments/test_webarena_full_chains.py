@@ -149,21 +149,11 @@ def test_fixed_slots_retry_beyond_two_waves_and_never_resample_completed_slots(t
     assert read(tmp_path/"finished.json")["complete_chains"] == 4
 
 
-def test_completion_accepts_zero_and_explicitly_unavailable_hard_but_requires_both_gpt_receipts(tmp_path):
+def test_completion_accepts_zero_and_explicitly_unavailable_hard_but_requires_both_gpt_receipts(tmp_path, accepted_chain):
     from scripts.experiments.webarena_full_chains.completion import is_complete
-    from scripts.experiments.webarena_shopping_rsi.artifacts import write
-    roles = ["source_no_lessons", "no_lessons", "text_lessons", "tensor_lessons", "experience_tensor"]
-    for stage in roles+["judge", "extractor", "raw_experience", "encoding"]:
-        write(tmp_path/stage/"complete.json", {"input_hash":"sha","outputs":{"started.json":"sha"}})
-    for i, role in enumerate(roles):
-        folder = tmp_path/role
-        hard, status = (0., "evaluated") if i else (None, "unavailable")
-        write(folder/"official_evaluation.json", {"status":status,"reward":hard})
-        write(folder/"metrics.json", {"hard":hard,"hard_status":status,"soft":0.,"fuzzy":0.,"rounds":2,
-                                     "generated_tokens":32,"seconds":1.5})
-        for kind in ("soft", "fuzzy"):
-            write(folder/f"gpt-{kind}.json", {"kind":kind,"score":0,"model":"gpt-6.2-sol","input_sha256":"sha"})
-    write(tmp_path/"chain.json", {"status":"complete"})
+    from scripts.experiments.webarena_full_chains.protocol import ROLES as roles
+
+    accepted_chain(tmp_path, overrides={roles[0]: {"hard": None}})
     assert is_complete(tmp_path, roles)
     (tmp_path/roles[-1]/"gpt-soft.json").unlink()
     assert not is_complete(tmp_path, roles)
@@ -201,3 +191,62 @@ def test_uncertain_writer_is_reconciled_before_a_fresh_publication(tmp_path):
     model.client.recover = lambda session: {"status":"aborted","transaction":"tx"}
     assert not reconcile_writer(model, old, out, document, True, "shopping-full-test")
     assert (out/"retired_writer.json").exists()
+
+
+def test_lost_and_damaged_outputs_reopen_slot_and_invalidate_final(tmp_path, accepted_chain):
+    from scripts.experiments.webarena_full_chains.completion import is_complete, polling_digest, reconcile_finished
+    from scripts.experiments.webarena_full_chains.protocol import RETRIES, ROLES
+    from scripts.experiments.webarena_full_chains.run import pending_slots
+    from scripts.experiments.webarena_shopping_rsi.artifacts import read, write
+    import os
+    case = accepted_chain(tmp_path/"task-0/chain-01")
+    marker = case/"raw_experience/complete.json"
+    tensor = case/"raw_experience/experience.safetensors"
+    # Exercise the periodic watcher's large-file hash cache and same-size replacement.
+    from scripts.experiments.webarena_shopping_rsi.artifacts import digest
+    tensor.write_bytes(b"x" * (1024*1024))
+    receipt = read(marker)
+    encoding = tensor.parent/"encoding_receipt.json"
+    write(encoding, dict(read(encoding), sha256=digest(tensor)))
+    receipt["outputs"][encoding.name] = digest(encoding)
+    receipt["outputs"][tensor.name] = digest(tensor)
+    write(marker, receipt)
+    assert is_complete(case, ROLES, file_digest=polling_digest)
+    stat = tensor.stat()
+    tensor.write_bytes(b"y" * stat.st_size)
+    os.utime(tensor, ns=(stat.st_atime_ns, stat.st_mtime_ns))
+    assert not is_complete(case, ROLES, file_digest=polling_digest)
+    tensor.unlink()
+    assert pending_slots(case.parent, ROLES, 1) == [1]
+    del receipt["outputs"][tensor.name]
+    write(marker, receipt)
+    assert not is_complete(case, ROLES)
+    write(tmp_path/"manifest.json", {"tasks": list(range(187)), "width": 10, "chains_per_task": 10,
+                                     "roles": list(ROLES), "retries": list(RETRIES)})
+    write(tmp_path/"finished.json", {"complete_chains": 1870})
+    reconcile_finished(tmp_path)
+    assert not (tmp_path/"finished.json").exists()
+    assert len(list(tmp_path.glob("interrupted/final/*/finished.json"))) == 1
+    assert (case/"extractor/lessons.txt").read_text() == "lesson fixture"
+
+
+def test_new_chain_seal_detects_changes_to_post_episode_measurements(tmp_path, accepted_chain):
+    from types import SimpleNamespace
+    from scripts.experiments.webarena_full_chains.chain import Chain
+    from scripts.experiments.webarena_full_chains.completion import is_complete
+    from scripts.experiments.webarena_full_chains.protocol import ROLES
+    from scripts.experiments.webarena_full_chains.recovery import archive_marker
+    from scripts.experiments.webarena_shopping_rsi.artifacts import read, write
+    case = accepted_chain(tmp_path)
+    chain = object.__new__(Chain)
+    chain.case, chain.manifest, chain.errors = case, {"roles": ROLES}, {}
+    chain.model = SimpleNamespace(state_dir=tmp_path/"native")
+    chain.score = lambda: None
+    chain.finish()
+    assert is_complete(case, ROLES)
+    metrics = case/"source_no_lessons/metrics.json"
+    write(metrics, dict(read(metrics), rounds=999))
+    assert not is_complete(case, ROLES)
+    archive_marker(case)
+    chain.finish()
+    assert read(case/"chain.json")["status"] == "blocked"

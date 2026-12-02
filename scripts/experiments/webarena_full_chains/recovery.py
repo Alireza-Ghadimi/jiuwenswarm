@@ -8,6 +8,7 @@ from pathlib import Path
 from ..webarena_parallel_chains.worker import decode_lessons
 from ..webarena_shopping_rsi import lessons
 from ..webarena_shopping_rsi.artifacts import canonical, digest, now, read, records, write
+from .protocol import ACTOR_OUTPUTS
 
 
 def archive_partial(root: Path, folder: Path) -> Path:
@@ -30,10 +31,7 @@ def archive_marker(case: Path) -> None:
 
 def restore_closed_episode(old: Path, out: Path) -> bool:
     """Closure is written after official evaluation and successful native context exit."""
-    required = ("closed.json", "memory_audit.json", "official_evaluation.json", "result.json",
-                "requests.jsonl", "trajectory.jsonl", "official_trace.jsonl", "reset_receipt.json",
-                "first_input.json", "route.json", "browser_start.json", "actor.json")
-    if not all((old/name).is_file() for name in required):
+    if not all((old/name).is_file() for name in ACTOR_OUTPUTS):
         return False
     audit = read(old/"memory_audit.json")
     if (not audit.get("unchanged_flags") or audit.get("pending_turns") != 0

@@ -15,6 +15,8 @@ from pathlib import Path
 from statistics import fmean
 
 from ..webarena_shopping_rsi.artifacts import identity, read, write
+from .completion import is_complete, polling_digest
+from .protocol import WIDTH
 
 
 CONDITIONS = {
@@ -121,18 +123,20 @@ def source_start(source: Path) -> float | None:
                 return None
         except FileNotFoundError:
             return None
-    started = optional(source / "started.json").get("time")
-    return datetime.fromisoformat(started).timestamp() if started else None
+    try:
+        started = optional(source / "started.json").get("time")
+        return datetime.fromisoformat(started).timestamp() if started else None
+    except (ValueError, TypeError, AttributeError):
+        return None
 
 
 def snapshot(root: Path) -> dict:
     manifest = optional(root / "manifest.json")
     policy = optional(root / "retry-policy.json")
-    continuous = "required_complete_chains_per_task" in policy
-    if continuous:
-        from .completion import is_complete
+    if "judge_model" in manifest:
+        policy = dict(policy, judge_model=manifest["judge_model"])
     task_ids = manifest.get("tasks", [])
-    repeats = policy["required_complete_chains_per_task"] if continuous else manifest.get("chains_per_task", 10)
+    repeats = manifest.get("chains_per_task", WIDTH)
     tasks = len(task_ids) or 187
     expected = tasks * repeats
     all_scores = []
@@ -144,53 +148,67 @@ def snapshot(root: Path) -> dict:
     invalid_metrics = []
     failed_stages = Counter()
     past_judges = Counter()
-    if continuous:
-        for failure in (root / "interrupted").glob("task-*/chain-*/*/*/failure.json"):
-            task_dir, _, stage = failure.relative_to(root / "interrupted").parts[:3]
-            failed_stages[task_dir.removeprefix("task-")] += 1
-            if stage == "judge":
-                path = failure.parent / "requests.jsonl"
-                try:
-                    stat = path.stat()
-                except FileNotFoundError:
-                    continue
-                past_judges[read_judge_models(path, stat.st_ino, stat.st_size, stat.st_mtime_ns)] += 1
+    for failure in (root / "interrupted").glob("task-*/chain-*/*/*/failure.json"):
+        task_dir, _, stage = failure.relative_to(root / "interrupted").parts[:3]
+        failed_stages[task_dir.removeprefix("task-")] += 1
+        if stage == "judge":
+            path = failure.parent / "requests.jsonl"
+            try:
+                stat = path.stat()
+            except FileNotFoundError:
+                continue
+            past_judges[read_judge_models(path, stat.st_ino, stat.st_size, stat.st_mtime_ns)] += 1
     counts = Counter()
     episodes = Counter()
     blocked = {}
     incomplete = []
     task_counts = {}
+    task_scores = {}
     blocked_signatures = {}
     blocked_aliases = {}
     chain_starts = []
     for task in task_ids:
         task_folder = root / f"task-{task}"
         if not task_folder.is_dir():
+            task_scores[str(task)] = score_tables([])
             continue
+        validated_scores = []
         local = Counter()
-        retry = optional(task_folder / "retry-state.json") if continuous else {}
+        retry = optional(task_folder / "retry-state.json")
         if retry:
             retries[str(task)] = retry
         for index in range(1, repeats + 1):
             folder = task_folder / f"chain-{index:02}"
             if not folder.is_dir():
                 continue
-            chain = optional(folder / "chain.json")
-            status = chain.get("status", "in_progress")
-            if continuous:
-                if status == "complete" and not is_complete(folder, list(CONDITIONS)):
-                    status = "unverified"
-                    incomplete.append(str(folder.relative_to(root)))
-                for receipt in sorted((folder / "blocker-history").glob("*/chain.json")):
+            try:
+                chain = optional(folder / "chain.json")
+                status = chain.get("status", "in_progress")
+            except (ValueError, AttributeError):
+                status = "unverified"
+                incomplete.append(str(folder.relative_to(root)))
+            if status == "complete" and not is_complete(folder, list(CONDITIONS), file_digest=polling_digest):
+                status = "unverified"
+                incomplete.append(str(folder.relative_to(root)))
+            for receipt in sorted((folder / "blocker-history").glob("*/chain.json")):
+                try:
                     past = optional(receipt)
-                    if past.get("status") == "blocked":
-                        history.setdefault(str(task), []).append({
-                            "chain": index, "at": past.get("at", receipt.parent.name), "reason": past.get("reason"),
-                            "receipt": str(receipt.relative_to(root)),
-                        })
-                judge = judge_model(folder)
-                judge_counts.setdefault(judge, Counter())[status] += 1
-                judge_chains[str(folder.relative_to(root))] = {"status": status, "model": judge}
+                    if not isinstance(past, dict):
+                        raise ValueError("Invalid archived marker")
+                except ValueError:
+                    history.setdefault(str(task), []).append({
+                        "chain": index, "at": receipt.parent.name, "reason": "Unreadable archived chain marker",
+                        "receipt": str(receipt.relative_to(root)),
+                    })
+                    continue
+                if past.get("status") == "blocked":
+                    history.setdefault(str(task), []).append({
+                        "chain": index, "at": past.get("at", receipt.parent.name), "reason": past.get("reason"),
+                        "receipt": str(receipt.relative_to(root)),
+                    })
+            judge = judge_model(folder)
+            judge_counts.setdefault(judge, Counter())[status] += 1
+            judge_chains[str(folder.relative_to(root))] = {"status": status, "model": judge}
             if status not in ("complete", "blocked"):
                 counts["open_chains"] += 1
             if status in ("complete", "blocked"):
@@ -220,8 +238,6 @@ def snapshot(root: Path) -> dict:
                 except FileNotFoundError:
                     continue
                 except ValueError:
-                    if not continuous:
-                        raise
                     invalid_metrics.append(str(path.relative_to(root)))
                     if (folder / role / "complete.json").is_file():
                         counts["actor_episodes"] += 1
@@ -233,20 +249,18 @@ def snapshot(root: Path) -> dict:
                     value = metrics.get(field)
                     if value is not None:
                         if not isinstance(value, (int, float)) or not math.isfinite(value):
-                            if not continuous:
-                                raise ValueError(f"Invalid {field} in {path}")
                             invalid_metrics.append(f"{path.relative_to(root)} · {field}")
                             metrics[field] = None
-            if not continuous and status == "complete" and len(scores) != len(CONDITIONS):
-                incomplete.append(str(folder.relative_to(root)))
             all_scores.append(scores)
-            if continuous and status == "complete":
+            if status == "complete":
+                validated_scores.append(scores)
                 cohorts.setdefault(judge, []).append(scores)
         if local["complete"] + local["blocked"] == repeats:
             counts["tasks_blocked" if local["blocked"] else "tasks_complete"] += 1
         task_counts[str(task)] = dict(local)
+        task_scores[str(task)] = score_tables(validated_scores)
     return {"tasks": tasks, "repeats": repeats, "expected": expected, "planned_start": manifest.get("start"),
-            "continuous_retry": continuous, "retry_policy": policy, "retry_states": retries, "history": history,
+            "continuous_retry": True, "retry_policy": policy, "retry_states": retries, "history": history,
             "archived_stage_failures": dict(failed_stages), "archived_judge_attempts": dict(past_judges),
             "judge_chain_counts": {judge: dict(count) for judge, count in judge_counts.items()},
             "judge_chains": judge_chains,
@@ -257,7 +271,7 @@ def snapshot(root: Path) -> dict:
             "provisioned": sum(1 for _ in (root / "guests").glob("*/baseline.json")),
             "earliest_chain": min(chain_starts, default=None), "blocked_signatures": blocked_signatures,
             "blocked_aliases": blocked_aliases, "counts": dict(counts), "episodes": dict(episodes),
-            "task_counts": task_counts, "blocked": blocked, "incomplete": incomplete,
+            "task_scores": task_scores, "task_counts": task_counts, "blocked": blocked, "incomplete": incomplete,
             **score_tables(all_scores),
             "progress": optional(root / "progress.json"), "capacity": optional(root / "capacity.json"),
             "blocker": optional(root / "blocker.json"), "recovery": optional(root / "recovery.json"),
@@ -265,9 +279,7 @@ def snapshot(root: Path) -> dict:
 
 
 def terminal(summary: dict) -> int:
-    if summary["continuous_retry"]:
-        return summary["counts"].get("complete", 0)
-    return sum(summary["counts"].get(k, 0) for k in ("complete", "blocked"))
+    return summary["counts"].get("complete", 0)
 
 
 def verified_final(summary: dict) -> bool:
@@ -275,7 +287,7 @@ def verified_final(summary: dict) -> bool:
 
 
 def number(cell: dict, digits: int) -> str:
-    return f"{cell['mean']:.{digits}f} ({cell['n']})" if cell["n"] else "—"
+    return f"{cell['mean']:.{digits}f} ({cell['n']})" if cell["n"] else "— (0)"
 
 
 def describe(value) -> str:
@@ -298,6 +310,20 @@ def score_rows(tables: dict) -> list[str]:
         cells = [number(tables["pairs"][f"{a} - {b}"][f], 3) for f in SCORES]
         lines.append("| " + " | ".join([f"{CONDITIONS[a]} minus {CONDITIONS[b]}", *cells]) + " |")
     return lines
+
+
+def task_report(summary: dict) -> str:
+    lines = ["# WebArena Shopping scores by task", "",
+             "Means use validated chains only. Each parenthesized count is the number of available "
+             "observations or matched pairs. Unavailable scores have a denominator of zero."]
+    for task, tables in summary["task_scores"].items():
+        count = summary["task_counts"].get(task, {}).get("complete", 0)
+        lines.extend(["", f"## Task {task} ({count}/{summary['repeats']} validated chains)", ""])
+        if count:
+            lines.extend(score_rows(tables))
+        else:
+            lines.append("Awaiting a validated chain.")
+    return "\n".join(lines) + "\n"
 
 
 def retry_rows(summary: dict, timestamp: float) -> list[str]:
@@ -350,8 +376,9 @@ def render(root: Path, summary: dict, run_start: float | None, timestamp: float)
     episodes = sum(summary["episodes"].values())
     progress = summary["progress"]
     phase = "Finished" if verified_final(summary) else progress.get("phase", "Implementation and capacity setup")
-    continuous = summary["continuous_retry"]
-    finished_chains = counts.get("complete", 0) - (0 if continuous else len(summary["incomplete"]))
+    if not verified_final(summary) and phase.lower() == "finished":
+        phase = "Awaiting completion verification"
+    finished_chains = counts.get("complete", 0)
     paused = summary.get("outage") or summary["blocker"].get("continuing") is False
     if complete == expected:
         eta = "0 min" if verified_final(summary) else "Awaiting final verification"
@@ -366,14 +393,13 @@ def render(root: Path, summary: dict, run_start: float | None, timestamp: float)
     else:
         eta = "Awaiting measured chain throughput"
     detail = " ".join(f"{key}={describe(progress[key])}" for key in ("task", "chain", "detail") if key in progress)
-    task_blocks = (f"| Tasks currently blocked | {len(summary['blocked'])} |" if continuous else
-                   f"| Terminal tasks with blocked chains | {counts.get('tasks_blocked', 0)} |")
+    task_blocks = f"| Tasks currently blocked | {len(summary['blocked'])} |"
     lines = ["# WebArena Shopping full benchmark", "", f"{utc(timestamp)} · {phase} {detail}".rstrip(), "",
              "Each independent chain collects one source and four sequential retries. Scores measure task completion.", "",
              "| Measure | Count |", "|---|---:|",
              f"| Tasks with all {summary['repeats']} chains complete | {counts.get('tasks_complete', 0)}/{summary['tasks']} |",
              task_blocks,
-             f"| {'Validated complete chains' if continuous else 'Terminal chains'} | {complete}/{expected} ({pct:.1f}%) |",
+             f"| Validated complete chains | {complete}/{expected} ({pct:.1f}%) |",
              f"| Complete chains | {counts.get('complete', 0)} |", f"| Blocked chains | {counts.get('blocked', 0)} |",
              f"| Chains in progress | {counts.get('open_chains', 0)} |",
              f"| Actor episodes complete | {counts.get('actor_episodes', 0)}/{expected * len(CONDITIONS)} |",
@@ -381,11 +407,11 @@ def render(root: Path, summary: dict, run_start: float | None, timestamp: float)
              f"| Isolated storefront replicas provisioned | {summary['provisioned']}/{summary['repeats']} |",
              f"| Estimated time remaining | {eta} |",
              f"| Free storage on the run volume | {summary['free_gib']:.0f} GiB |"]
-    if continuous:
-        lines.append(f"| Archived blocker incidents | {sum(map(len, summary['history'].values()))} |")
-        lines.append(f"| Archived failed stage attempts | {sum(summary['archived_stage_failures'].values())} |")
+    lines.append(f"| Archived blocker incidents | {sum(map(len, summary['history'].values()))} |")
+    lines.append(f"| Archived failed stage attempts | {sum(summary['archived_stage_failures'].values())} |")
     lines.extend(["", "Means use available observations. Parentheses give the denominator for each metric.", ""])
-    lines.extend(retry_rows(summary, timestamp) if continuous else score_rows(summary))
+    lines.extend(retry_rows(summary, timestamp))
+    lines.extend(["", "[Per-task averages and paired differences](TASK-SCORES.md)"])
     lines.extend(["", "Missing score counts below are among episodes with metrics. The last column includes pending and blocked episodes.",
                   "", "| Condition | Missing hard | Missing partial | Missing fuzzy | No episode metrics yet |",
                   "|---|---:|---:|---:|---:|"])
@@ -410,7 +436,7 @@ def render(root: Path, summary: dict, run_start: float | None, timestamp: float)
                       f"Recovery record · {describe(recovery.get('attempts', 'See recovery.json'))}.",
                       f"Other work continuing when recorded · {describe(recovery.get('continuing'))}."])
     if blocker:
-        heading = "Last recorded controller blocker" if continuous or outage else "Current blocker"
+        heading = "Last recorded controller blocker"
         lines.extend(["", heading, "", str(blocker.get("reason", "See blocker.json")),
                       f"Recovery record · {describe(blocker.get('attempts', 'See blocker.json'))}.",
                       f"Other work continuing when recorded · {describe(blocker.get('continuing', 'See blocker.json'))}."])
@@ -438,12 +464,9 @@ def next_update(state: dict, summary: dict, timestamp: float):
     state_after = {}
     done = terminal(summary)
     percent = int(done * 10 // summary["expected"]) * 10
-    continuous = summary["continuous_retry"]
-    milestone = "validated_milestone" if continuous else "milestone"
+    milestone = "validated_milestone"
     if verified_final(summary):
-        if continuous:
-            return "validated-final", "Full run complete", {"validated_final_recorded": True, milestone: 100}
-        return "final", "Full run complete", {"final_recorded": True, milestone: 100}
+        return "validated-final", "Full run complete", {"validated_final_recorded": True, milestone: 100}
     capacity = summary["capacity"]
     if capacity:
         key = identity({k: capacity.get(k) for k in ("status", "passed", "width", "reason")})
@@ -475,14 +498,14 @@ def next_update(state: dict, summary: dict, timestamp: float):
         reasons.append("Blocked task " + ", ".join(task_ids))
         tokens.append("tasks-" + identity(novel)[:12])
         state_after["reported_blocks"] = sorted(set(state.get("reported_blocks", [])) | set(novel))
-    verification = "unvalidated_final" if continuous else "inconsistent_final"
+    verification = "unvalidated_final"
     if summary["finished"] and not verified_final(summary) and not state.get(verification):
         reasons.append("Final verification pending")
-        tokens.append("validated-verify" if continuous else "verify")
+        tokens.append("validated-verify")
         state_after[verification] = True
     if percent > state.get(milestone, 0) and percent < 100:
-        reasons.append(f"{percent}% of chains {'complete' if continuous else 'processed'}")
-        tokens.append(f"validated-p{percent:02}" if continuous else f"p{percent:02}")
+        reasons.append(f"{percent}% of chains complete")
+        tokens.append(f"validated-p{percent:02}")
         state_after[milestone] = percent
     last_update = state.get("last_local_update", state.get("last_sent", state["started"]))
     if not tokens and timestamp - last_update >= INTERVAL:
@@ -506,7 +529,7 @@ def check_runner(state: dict, summary: dict, runner: dict, timestamp: float) -> 
         state["runner_seen_active"] = True
         state.pop("down_since", None)
         return
-    finished = verified_final(summary) if summary["continuous_retry"] else summary["finished"]
+    finished = verified_final(summary)
     if (finished or summary["blocker"].get("continuing") is False or not state.get("runner_seen_active")
             or runner.get("ActiveState") not in {"inactive", "failed", "activating", "deactivating"}):
         return
@@ -525,8 +548,7 @@ def tick(root: Path, timestamp: float, runner: dict | None = None) -> bool:
     state_path = root / "watcher-state.json"
     state = optional(state_path)
     summary = snapshot(root)
-    continuous = summary["continuous_retry"]
-    final_key = "validated_final_recorded" if continuous else "final_recorded"
+    final_key = "validated_final_recorded"
     if state.get("delivery") != "local-only":
         for old in (root / "outbox").glob("*.json"):
             if not (root / "mail" / old.name).is_file():
@@ -536,8 +558,15 @@ def tick(root: Path, timestamp: float, runner: dict | None = None) -> bool:
         if "pending" in state:
             state["disabled_pending"] = state.pop("pending")
         state["delivery"] = "local-only"
-    if state.get(final_key) and verified_final(summary):
-        return True
+    if not verified_final(summary):
+        state.pop(final_key, None)
+        if (root/"WATCHER-FINAL.md").exists():
+            archived = root/"interrupted"/"final-reports"/str(time.time_ns())
+            archived.mkdir(parents=True)
+            (root/"WATCHER-FINAL.md").rename(archived/"WATCHER-FINAL.md")
+            prior_final = root/"updates/validated-final.md"
+            if prior_final.is_file():
+                prior_final.rename(archived/prior_final.name)
     if runner is not None:
         check_runner(state, summary, runner, timestamp)
     if "started" not in state:
@@ -551,6 +580,7 @@ def tick(root: Path, timestamp: float, runner: dict | None = None) -> bool:
     if prior:
         state["reported_blocks"] = sorted(prior | {summary["blocked_aliases"].get(key, key) for key in prior})
     body = render(root, summary, state.get("run_started"), timestamp)
+    atomic_text(root / "TASK-SCORES.md", task_report(summary))
     atomic_text(root / "STATUS.md", body)
     write(root / "watcher-summary.json", summary)
     if verified_final(summary):
@@ -562,7 +592,8 @@ def tick(root: Path, timestamp: float, runner: dict | None = None) -> bool:
         log.mkdir(exist_ok=True)
         path = log / f"{key}.md"
         if not path.exists():
-            atomic_text(path, f"{title}\n\n{body}")
+            update_body = body.replace("](TASK-SCORES.md)", "](../TASK-SCORES.md)")
+            atomic_text(path, f"{title}\n\n{update_body}")
         state.update(changes)
         state["last_local_update"] = timestamp
     write(state_path, state)

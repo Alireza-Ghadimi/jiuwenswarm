@@ -1,17 +1,25 @@
 """Freeze a verified experiment implementation and release its waiting controller."""
 import argparse
+import fcntl
 import os
 import shutil
 import subprocess
+import time
 from pathlib import Path
 
 from ..webarena_shopping_rsi.artifacts import digest, now, read, write
+from .protocol import validate_manifest
 
 
 def freeze(root: Path, repository: Path) -> None:
     manifest = read(root / "manifest.json")
-    if (len(set(manifest["tasks"])), manifest["chains_per_task"], manifest["width"]) != (187, 10, 10):
-        raise ValueError("Expected the full Shopping protocol")
+    validate_manifest(manifest)
+    with (root / ".release.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        _release(root, repository)
+
+
+def _release(root: Path, repository: Path) -> None:
     ready = root / "launch-ready.json"
     if ready.exists():
         receipt = read(ready)
@@ -21,13 +29,21 @@ def freeze(root: Path, repository: Path) -> None:
         return
     software = root / "software"
     candidate = root / "software.partial"
-    if software.exists() or candidate.exists():
-        raise FileExistsError("Retain the partial release and reconcile its contents before retrying")
+    if candidate.exists():
+        archived = root / "interrupted" / "release" / str(time.time_ns())
+        archived.mkdir(parents=True)
+        candidate.rename(archived / candidate.name)
     target = candidate / "scripts/experiments"
     shutil.copytree(repository / "scripts/experiments", target, ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
     hashes = {str(p.relative_to(candidate)): digest(p) for p in sorted(candidate.rglob("*")) if p.is_file()}
+    if software.exists():
+        published = {str(p.relative_to(software)): digest(p) for p in software.rglob("*") if p.is_file()}
+        if published != hashes:
+            raise ValueError("Unreleased software differs from the current checkout")
+        shutil.rmtree(candidate)
+    else:
+        os.rename(candidate, software)
     revision = subprocess.check_output(["git", "-C", repository, "rev-parse", "HEAD"], text=True).strip()
-    os.rename(candidate, software)
     write(ready, {"at": now(), "revision": revision, "manifest_sha256": digest(root / "manifest.json"), "files": hashes})
 
 
