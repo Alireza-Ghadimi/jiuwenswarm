@@ -1,7 +1,7 @@
 """The fixed experimental design used at preparation, release and execution."""
 from pathlib import Path
 
-from ..webarena_shopping_rsi.artifacts import ARMS, SOURCE, read
+from ..webarena_shopping_rsi.artifacts import ARMS, SOURCE, digest, read
 
 RETRIES = (*ARMS, "experience_tensor")
 ROLES = (SOURCE, *RETRIES)
@@ -31,3 +31,17 @@ def validate_manifest(manifest: dict) -> None:
 
 def shopping_tasks(catalog: Path) -> dict:
     return {task["task_id"]: task for task in read(catalog) if task["sites"] == ["shopping"]}
+
+
+def schedule_limits(root: Path, manifest: dict) -> tuple[int, int]:
+    """A schedule amendment changes slot selection without changing stage identity."""
+    amendment = root / "schedule-amendment.json"
+    if amendment.exists():
+        plan = read(amendment)
+        if (plan["chains_per_task"], plan["max_active_chains"]) != (3, 6):
+            raise ValueError("Unsupported schedule amendment")
+        if plan["manifest_sha256"] != digest(root/"manifest.json"):
+            raise ValueError("Schedule amendment belongs to another manifest")
+        return 3, 6
+    slots = manifest.get("chains_per_task", WIDTH)
+    return slots, manifest.get("width", slots)

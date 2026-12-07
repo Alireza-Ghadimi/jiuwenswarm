@@ -180,3 +180,9 @@ install -m 644 scripts/experiments/webarena_full_chains/webarena-full{,-watcher}
 systemctl --user daemon-reload
 systemctl --user start webarena-full.service webarena-full-watcher.service
 ~~~
+
+### Reduced schedule for the forward run
+
+The forward run switched to three fixed chain slots per task, with up to six active chains across two tasks. Each slot keeps its original source, treatment order and four sequential retries. The primary analysis uses slots 1–3 of each task (561 chains, 2,805 episodes). Earlier attempts in slots 4–10 remain available separately.
+
+The run's private `schedule-amendment.json` records the effective time, number of validated primary slots at the transition, original manifest hash, and amended software release hash. The controller verifies both releases on launch. Chain inputs retain the original manifest identity so completed stages and frozen lessons can resume. The local watcher estimates remaining time from new completions after the transition.

@@ -20,7 +20,7 @@ from ..webarena_parallel_chains.extractor_model import ChatGPTExtractorModel
 from .capacity import probe
 from .chain import Chain, lane_integration
 from .completion import is_complete, reconcile_finished
-from .protocol import shopping_tasks, validate_manifest
+from .protocol import schedule_limits, shopping_tasks, validate_manifest
 from .recovery import archive_marker
 from .scoring import MODEL
 
@@ -61,8 +61,8 @@ def block(root, reason, attempts):
     write(root/"capacity-blocked.json",{"at":now(),"reason":reason})
 
 
-def run_chain(root, manifest, model, integration, args, task, repeat, reset_slots, gpt_slots):
-    chain=Chain(root,manifest,model,integration,args,task,repeat,reset_slots,gpt_slots)
+def run_chain(root, manifest, model, integration, args, task, repeat, reset_slots, gpt_slots, lane=None):
+    chain=Chain(root,manifest,model,integration,args,task,repeat,reset_slots,gpt_slots,lane)
     with (chain.guest/"experiment.lock").open("a") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         try:
@@ -119,7 +119,7 @@ def pending_slots(case, roles, width):
 
 
 def run_queue(root, manifest, tasks, model, integration, args, ctx, progress):
-    width = manifest["chains_per_task"]
+    width, concurrency = schedule_limits(root, manifest)
     roles = manifest["roles"]
     states = {}
     schedule = root/"scheduler.json"
@@ -134,57 +134,72 @@ def run_queue(root, manifest, tasks, model, integration, args, ctx, progress):
         states[tid] = state
     prefer = read(schedule)["prefer_retry"] if schedule.exists() else True
     while states:
-        tid = next_task(states, prefer, time.time())
-        if tid is None:
+        candidates = states.copy()
+        batch = []
+        for _ in range(concurrency // width):
+            tid = next_task(candidates, prefer, time.time())
+            if tid is None:
+                break
+            batch.append(tid)
+            prefer = not candidates.pop(tid)["started"]
+        if not batch:
             due = min(s["next_retry_at"] for s in states.values())
             progress("waiting for deferred chain retries", next_retry_at=due)
             time.sleep(max(1, min(60, due-time.time())))
             continue
-        state = states[tid]
-        prefer = not state["started"]
         write(schedule, {"prefer_retry": prefer})
-        case = root/f"task-{tid}"
-        case.mkdir(exist_ok=True)
-        pending = pending_slots(case, roles, width)
-        if not pending:
-            del states[tid]
-            continue
-        progress("recovering deferred chains" if state["started"] else "running ten chains with sequential retries",
-                 task=tid, pending_slots=pending)
-        state.update(attempts=state["attempts"]+1, last_attempt_at=now(), started=True,
-                     complete_chains=width-len(pending), next_retry_at=None)
-        write(case/"retry-state.json", state)
         reset_slots, gpt_slots = ctx.Semaphore(2), ctx.Semaphore(3)
         jobs = []
-        for slot in pending:
-            folder = case/f"chain-{slot:02}"
-            folder.mkdir(exist_ok=True)
-            archive_marker(folder)
-            jobs.append((run_chain, folder/"worker.log",
-                         (root, manifest, model, integration, args, tasks[tid], slot, reset_slots, gpt_slots)))
-        exits = wave(ctx, jobs, 8*3600)
-        incomplete = pending_slots(case, roles, width)
-        errors = []
-        for slot, code in zip(pending, exits):
-            if slot not in incomplete:
+        assignments = {}
+        for group, tid in enumerate(batch):
+            case = root/f"task-{tid}"
+            case.mkdir(exist_ok=True)
+            pending = pending_slots(case, roles, width)
+            if not pending:
+                del states[tid]
                 continue
-            folder = case/f"chain-{slot:02}"
-            marker = folder/"chain.json"
-            if not marker.exists() or read(marker).get("status") != "blocked":
+            state = states[tid]
+            state.update(attempts=state["attempts"]+1, last_attempt_at=now(), started=True,
+                         complete_chains=width-len(pending), next_retry_at=None)
+            write(case/"retry-state.json", state)
+            assignments[tid] = pending
+            for slot in pending:
+                folder = case/f"chain-{slot:02}"
+                folder.mkdir(exist_ok=True)
                 archive_marker(folder)
-                reason = "Worker exceeded the wave deadline" if code is None else f"Worker exit {code}, missing valid completion"
-                write(marker, {"at": now(), "status": "blocked", "reason": reason, "log": str(folder/"worker.log")})
-            errors.append(dict(read(marker), chain=slot))
-        state.update(complete_chains=width-len(incomplete), next_retry_at=None)
-        if incomplete:
-            stalled = (state.get("stalled_waves", 0)+1) if len(incomplete) == len(pending) else 0
-            state.update(stalled_waves=stalled, next_retry_at=time.time()+min(1800, 60*2**min(stalled, 5)))
-            write(case/"blockers.json", errors)
-            write(root/"blocker.json", {"at": now(), "reason": f"{len(incomplete)} chain(s) blocked on task {tid}",
-                                        "attempts": str(case/"blockers.json"), "continuing": True})
-        else:
-            del states[tid]
-        write(case/"retry-state.json", state)
+                lane = group*width + slot-1
+                jobs.append((run_chain, folder/"worker.log",
+                             (root, manifest, model, integration, args, tasks[tid], slot, reset_slots, gpt_slots, lane)))
+        if not jobs:
+            continue
+        progress("running chains with sequential retries", tasks=list(assignments), slots=assignments,
+                 active_chains=len(jobs), max_active_chains=concurrency)
+        exits = iter(wave(ctx, jobs, 8*3600))
+        for tid, pending in assignments.items():
+            state = states[tid]
+            case = root/f"task-{tid}"
+            incomplete = pending_slots(case, roles, width)
+            errors = []
+            for slot, code in zip(pending, exits):
+                if slot not in incomplete:
+                    continue
+                folder = case/f"chain-{slot:02}"
+                marker = folder/"chain.json"
+                if not marker.exists() or read(marker).get("status") != "blocked":
+                    archive_marker(folder)
+                    reason = "Worker exceeded the wave deadline" if code is None else f"Worker exit {code}, missing valid completion"
+                    write(marker, {"at": now(), "status": "blocked", "reason": reason, "log": str(folder/"worker.log")})
+                errors.append(dict(read(marker), chain=slot))
+            state.update(complete_chains=width-len(incomplete), next_retry_at=None)
+            if incomplete:
+                stalled = (state.get("stalled_waves", 0)+1) if len(incomplete) == len(pending) else 0
+                state.update(stalled_waves=stalled, next_retry_at=time.time()+min(1800, 60*2**min(stalled, 5)))
+                write(case/"blockers.json", errors)
+                write(root/"blocker.json", {"at": now(), "reason": f"{len(incomplete)} chain(s) blocked on task {tid}",
+                                            "attempts": str(case/"blockers.json"), "continuing": True})
+            else:
+                del states[tid]
+            write(case/"retry-state.json", state)
     if any(pending_slots(root/f"task-{tid}", roles, width) for tid in tasks):
         raise RuntimeError("Final chain reconciliation failed")
     write(root/"finished.json", {"at": now(), "complete_chains": len(tasks)*width, "terminal_chains": len(tasks)*width})
@@ -214,6 +229,10 @@ def main(root):
         if model.identity!=manifest["checkpoint_identity"]:
             raise ValueError("Checkpoint identity changed")
         progress("validating ten isolated browsers and MemT sessions")
+        if (root/"schedule-amendment.json").exists() and not (root/"capacity.json").is_file():
+            raise ValueError("Amended run requires its verified capacity receipt")
+        if (root/"schedule-amendment.json").exists() and read(root/"capacity.json").get("status") != "passed":
+            raise ValueError("Original capacity check did not pass")
         if not preflight(root,manifest,model,ctx): return
         run_queue(root, manifest, tasks, model, integration, args, ctx, progress)
 

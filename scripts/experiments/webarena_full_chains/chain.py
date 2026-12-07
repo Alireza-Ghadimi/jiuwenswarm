@@ -71,10 +71,10 @@ class Browser(SynchronizedBrowser):
 
 
 class Chain:
-    def __init__(self, root, manifest, model, integration, args, task, repeat, reset_slots, gpt_slots):
+    def __init__(self, root, manifest, model, integration, args, task, repeat, reset_slots, gpt_slots, lane=None):
         self.root, self.manifest, self.model, self.integration = root, manifest, model, integration
         self.args, self.task, self.repeat = args, task, repeat
-        self.lane = repeat - 1
+        self.lane = repeat - 1 if lane is None else lane
         self.port = 17910 + self.lane
         self.guest = root / "guests" / str(self.lane)
         self.store = LaneStore(f"http://127.0.0.1:{self.port}", self.guest/"qmp", self.guest/"baseline.json")
@@ -229,7 +229,7 @@ class Chain:
                     raise ValueError("Frozen lesson text differs")
                 lesson = self.archive("encoding",extractor/"lessons.txt",False)
         roles = self.manifest["retries"]
-        k = (self.manifest["tasks"].index(self.task["task_id"])+self.lane) % len(roles)
+        k = (self.manifest["tasks"].index(self.task["task_id"])+self.repeat-1) % len(roles)
         order = roles[k:]+roles[:k]
         write(self.case/"order.json",order)
         for role in order:

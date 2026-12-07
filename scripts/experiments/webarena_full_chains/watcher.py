@@ -16,7 +16,7 @@ from statistics import fmean
 
 from ..webarena_shopping_rsi.artifacts import identity, read, write
 from .completion import is_complete, polling_digest
-from .protocol import WIDTH
+from .protocol import schedule_limits
 
 
 CONDITIONS = {
@@ -132,11 +132,12 @@ def source_start(source: Path) -> float | None:
 
 def snapshot(root: Path) -> dict:
     manifest = optional(root / "manifest.json")
+    amendment = optional(root / "schedule-amendment.json")
     policy = optional(root / "retry-policy.json")
     if "judge_model" in manifest:
         policy = dict(policy, judge_model=manifest["judge_model"])
     task_ids = manifest.get("tasks", [])
-    repeats = manifest.get("chains_per_task", WIDTH)
+    repeats, concurrency = schedule_limits(root, manifest)
     tasks = len(task_ids) or 187
     expected = tasks * repeats
     all_scores = []
@@ -259,7 +260,7 @@ def snapshot(root: Path) -> dict:
             counts["tasks_blocked" if local["blocked"] else "tasks_complete"] += 1
         task_counts[str(task)] = dict(local)
         task_scores[str(task)] = score_tables(validated_scores)
-    return {"tasks": tasks, "repeats": repeats, "expected": expected, "planned_start": manifest.get("start"),
+    return {"tasks": tasks, "repeats": repeats, "expected": expected, "concurrency": concurrency, "amendment": amendment, "planned_start": manifest.get("start"),
             "continuous_retry": True, "retry_policy": policy, "retry_states": retries, "history": history,
             "archived_stage_failures": dict(failed_stages), "archived_judge_attempts": dict(past_judges),
             "judge_chain_counts": {judge: dict(count) for judge, count in judge_counts.items()},
@@ -379,11 +380,15 @@ def render(root: Path, summary: dict, run_start: float | None, timestamp: float)
     if not verified_final(summary) and phase.lower() == "finished":
         phase = "Awaiting completion verification"
     finished_chains = counts.get("complete", 0)
+    if summary.get("amendment"):
+        change = summary["amendment"]
+        run_start = change["effective_at"]
+        finished_chains = max(0, complete - change["already_complete"])
     paused = summary.get("outage") or summary["blocker"].get("continuing") is False
     if complete == expected:
         eta = "0 min" if verified_final(summary) else "Awaiting final verification"
     elif not finished_chains:
-        eta = "Awaiting a completed full chain"
+        eta = "Awaiting a completion under the revised schedule" if summary.get("amendment") else "Awaiting a completed full chain"
         if paused:
             eta += " · Pending blocker resolution"
     elif paused:
@@ -392,7 +397,7 @@ def render(root: Path, summary: dict, run_start: float | None, timestamp: float)
         eta = estimates(max(0, timestamp - run_start) / finished_chains * (expected - complete))
     else:
         eta = "Awaiting measured chain throughput"
-    detail = " ".join(f"{key}={describe(progress[key])}" for key in ("task", "chain", "detail") if key in progress)
+    detail = " ".join(f"{key}={describe(progress[key])}" for key in ("task", "tasks", "chain", "detail") if key in progress)
     task_blocks = f"| Tasks currently blocked | {len(summary['blocked'])} |"
     lines = ["# WebArena Shopping full benchmark", "", f"{utc(timestamp)} · {phase} {detail}".rstrip(), "",
              "Each independent chain collects one source and four sequential retries. Scores measure task completion.", "",
@@ -404,7 +409,8 @@ def render(root: Path, summary: dict, run_start: float | None, timestamp: float)
              f"| Chains in progress | {counts.get('open_chains', 0)} |",
              f"| Actor episodes complete | {counts.get('actor_episodes', 0)}/{expected * len(CONDITIONS)} |",
              f"| Episodes with metrics | {episodes}/{expected * len(CONDITIONS)} |",
-             f"| Isolated storefront replicas provisioned | {summary['provisioned']}/{summary['repeats']} |",
+             f"| Storefront replicas provisioned | {summary['provisioned']} |",
+             f"| Maximum concurrent chains | {summary['concurrency']} |",
              f"| Estimated time remaining | {eta} |",
              f"| Free storage on the run volume | {summary['free_gib']:.0f} GiB |"]
     lines.append(f"| Archived blocker incidents | {sum(map(len, summary['history'].values()))} |")

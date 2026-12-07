@@ -70,7 +70,7 @@ def test_chain_routes_two_distinct_frozen_memories_to_their_paired_retries(tmp_p
     items = [{"title":"Browse","description":"Find details","content":"Read the review."}]
     payload = canonical(items)
     chain = object.__new__(Chain)
-    chain.case, chain.lane, chain.task = tmp_path, 1, {"task_id":21}
+    chain.case, chain.repeat, chain.lane, chain.task = tmp_path, 2, 4, {"task_id":21}
     chain.manifest = {"baseline_id":"baseline","tasks":[21],"retries":roles}
     chain.store = SimpleNamespace(check=lambda: {"baseline_id":"baseline"})
     chain.errors = {}
@@ -250,3 +250,29 @@ def test_new_chain_seal_detects_changes_to_post_episode_measurements(tmp_path, a
     archive_marker(case)
     chain.finish()
     assert read(case/"chain.json")["status"] == "blocked"
+
+
+def test_three_slot_amendment_dispatches_six_unique_lanes_across_tasks(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+    from scripts.experiments.webarena_full_chains import run
+    from scripts.experiments.webarena_shopping_rsi.artifacts import digest, read, write
+
+    manifest = {"roles": [], "chains_per_task": 10, "width": 10}
+    write(tmp_path/"manifest.json", manifest)
+    write(tmp_path/"schedule-amendment.json", {"chains_per_task": 3, "max_active_chains": 6,
+          "manifest_sha256": digest(tmp_path/"manifest.json")})
+    completed = set()
+    monkeypatch.setattr(run, "is_complete", lambda folder, roles: folder in completed)
+    visits = []
+    def wave(ctx, jobs, timeout):
+        assignments = [(job[-1][5], job[-1][6], job[-1][-1]) for job in jobs]
+        visits.append(assignments)
+        completed.update(job[1].parent for job in jobs)
+        return [0]*len(jobs)
+    monkeypatch.setattr(run, "wave", wave)
+    tasks = {tid: tid for tid in (21, 22, 23)}
+    run.run_queue(tmp_path, manifest, tasks, None, None, None,
+                  SimpleNamespace(Semaphore=lambda n: None), lambda *args, **kwargs: None)
+    assert visits[0] == [(21, 1, 0), (21, 2, 1), (21, 3, 2), (22, 1, 3), (22, 2, 4), (22, 3, 5)]
+    assert visits[1] == [(23, 1, 0), (23, 2, 1), (23, 3, 2)]
+    assert read(tmp_path/"finished.json")["complete_chains"] == 9

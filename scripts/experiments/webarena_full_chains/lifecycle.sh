@@ -12,8 +12,24 @@ flock -n 9
 if [[ -f "$r/capacity-blocked.json" ]]; then exit 0; fi
 test -f "$r/launch-ready.json"
 "$python" -m scripts.experiments.webarena_full_chains.freeze "$r"
+software="$r/software"
+lanes=10
+if [[ -f "$r/schedule-amendment.json" ]]; then
+    cmp "$r/manifest.json" "$r/schedule-3x6/manifest.json"
+    "$python" -m scripts.experiments.webarena_full_chains.freeze "$r/schedule-3x6"
+    "$python" - "$r" <<'VERIFY'
+import sys
+from pathlib import Path
+from scripts.experiments.webarena_shopping_rsi.artifacts import digest, read
+root = Path(sys.argv[1])
+if read(root/"schedule-amendment.json")["release_sha256"] != digest(root/"schedule-3x6/launch-ready.json"):
+    raise ValueError("Amended scheduler release changed")
+VERIFY
+    software="$r/schedule-3x6/software"
+    lanes=6
+fi
 if [[ -f "$r/finished.json" ]]; then
-    (cd "$r/software" && PYTHONPATH=. "$python" -m scripts.experiments.webarena_full_chains.completion "$r")
+    (cd "$software" && PYTHONPATH=. "$python" -m scripts.experiments.webarena_full_chains.completion "$r")
     if [[ -f "$r/finished.json" ]]; then exit 0; fi
 fi
 for i in {0..9}; do test -f "$r/guests/$i/baseline.json"; done
@@ -43,7 +59,7 @@ PY
 trap cleanup EXIT
 trap 'exit 143' TERM INT
 if systemctl --user is-active --quiet webarena-shopping-rsi; then systemctl --user stop webarena-shopping-rsi; fi
-for i in {0..9}; do
+for ((i=0; i<lanes; i++)); do
     lane="$r/guests/$i"
     if ! systemctl --user is-active --quiet "wa-full-lane-$i"; then
         systemctl --user reset-failed "wa-full-lane-$i" 2>/dev/null || true
@@ -66,6 +82,6 @@ for i in range(90):
 else:raise TimeoutError('Replica did not start')
 PY
 done
-cd "$r/software"
+cd "$software"
 export PYTHONPATH="$PWD"
 "$python" -u -m scripts.experiments.webarena_full_chains.run "$r"

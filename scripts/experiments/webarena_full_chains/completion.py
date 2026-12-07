@@ -6,7 +6,7 @@ import time
 from pathlib import Path
 
 from ..webarena_shopping_rsi.artifacts import SOURCE, digest, identity, read, verify
-from .protocol import ACTOR_OUTPUTS, ROLES, same_roles, validate_manifest
+from .protocol import ACTOR_OUTPUTS, ROLES, same_roles, schedule_limits, validate_manifest
 from .scoring import MODEL
 
 
@@ -111,8 +111,9 @@ def reconcile_finished(root: Path) -> None:
     if marker.is_file():
         manifest = read(root/"manifest.json")
         validate_manifest(manifest)
+        slots, _ = schedule_limits(root, manifest)
         for tid in manifest["tasks"]:
-            for slot in range(1, manifest["chains_per_task"]+1):
+            for slot in range(1, slots+1):
                 if not is_complete(root/f"task-{tid}"/f"chain-{slot:02}", manifest["roles"]):
                     archive = root/"interrupted"/"final"/str(time.time_ns())
                     archive.mkdir(parents=True)
